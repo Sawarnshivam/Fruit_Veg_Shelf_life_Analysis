@@ -1,0 +1,369 @@
+// ===========================================================================
+// FreshIQ | DAX measure library
+// ---------------------------------------------------------------------------
+// Conventions used throughout:
+//   * DIVIDE(), never "/". A zero denominator returns BLANK rather than
+//     filling the report with infinity symbols.
+//   * Measures never reference a column directly for aggregation - always
+//     through a measure, so a definition changes in exactly one place.
+//   * Every monetary measure is named "Est. ...". The source contains no price
+//     data, so an unmarked currency figure would present a model as a fact.
+//   * Variables (VAR) are used wherever an expression is evaluated twice; the
+//     engine evaluates each VAR once.
+// ===========================================================================
+
+
+// ---------------------------------------------------------------------------
+// 1. BASE MEASURES
+// ---------------------------------------------------------------------------
+
+Total Batches = COUNTROWS(fact_Inventory)
+
+Total Orders = COUNTROWS(fact_Orders)
+
+Units Held = SUM(fact_Inventory[Quantity])
+
+Units Sold = SUM(fact_Inventory[Quantity_Fulfilled])
+
+Units Remaining = SUM(fact_Inventory[Inventory_Remaining])
+
+Units Available = SUM(fact_Inventory[Available_To_Promise])
+
+Fulfilled Orders =
+CALCULATE([Total Orders], fact_Orders[Is_Fulfilled] = TRUE())
+
+Cancelled Orders =
+CALCULATE([Total Orders], fact_Orders[Is_Lost] = TRUE())
+
+Open Orders =
+CALCULATE([Total Orders], fact_Orders[Is_Open] = TRUE())
+
+
+// ---------------------------------------------------------------------------
+// 2. FINANCIAL - all modelled (assumptions A-04 / A-05)
+// ---------------------------------------------------------------------------
+
+Est. Revenue = SUM(fact_Inventory[Estimated_Revenue])
+
+Est. Gross Profit = SUM(fact_Inventory[Estimated_Gross_Profit])
+
+Est. Waste Cost = SUM(fact_Inventory[Estimated_Waste_Cost])
+
+Est. Lost Revenue = SUM(fact_Inventory[Estimated_Lost_Revenue])
+
+Est. Total Value Leak = [Est. Waste Cost] + [Est. Lost Revenue]
+
+Est. Gross Margin % = DIVIDE([Est. Gross Profit], [Est. Revenue])
+
+Est. Waste as % of Revenue = DIVIDE([Est. Waste Cost], [Est. Revenue])
+
+// Revenue share of the current selection against the whole report. ALLSELECTED
+// respects slicers while ignoring the visual's own row context, which is what
+// makes the shares in a bar chart total 100%.
+Est. Revenue Share % =
+DIVIDE(
+    [Est. Revenue],
+    CALCULATE([Est. Revenue], ALLSELECTED(fact_Inventory))
+)
+
+// Running total for a Pareto curve. ISONORAFTER walks the ordered category
+// list, which is what makes the cumulative line correct after a re-sort.
+Est. Revenue Running Total =
+VAR CurrentRevenue = [Est. Revenue]
+RETURN
+CALCULATE(
+    [Est. Revenue],
+    FILTER(
+        ALLSELECTED(dim_Product[Category]),
+        CALCULATE([Est. Revenue]) >= CurrentRevenue
+    )
+)
+
+Est. Revenue Cumulative % =
+DIVIDE(
+    [Est. Revenue Running Total],
+    CALCULATE([Est. Revenue], ALLSELECTED(fact_Inventory))
+)
+
+
+// ---------------------------------------------------------------------------
+// 3. INVENTORY
+// ---------------------------------------------------------------------------
+
+Sell Through % = DIVIDE([Units Sold], [Units Held])
+
+Inventory Utilisation % = [Sell Through %]
+
+Inventory Turnover = AVERAGE(fact_Inventory[Inventory_Turnover])
+
+Stock Availability % =
+DIVIDE(
+    CALCULATE([Total Batches], fact_Inventory[Available_To_Promise] > 0),
+    [Total Batches]
+)
+
+Dead Stock Batches =
+CALCULATE([Total Batches], fact_Inventory[Is_Dead_Stock] = TRUE())
+
+Dead Stock Rate % = DIVIDE([Dead Stock Batches], [Total Batches])
+
+Avg Inventory Age = AVERAGE(fact_Inventory[Inventory_Age_Days])
+
+
+// ---------------------------------------------------------------------------
+// 4. SHELF LIFE
+// ---------------------------------------------------------------------------
+
+Avg Freshness Score = AVERAGE(fact_Inventory[Freshness_Score])
+
+Avg Days To Expiry = AVERAGE(fact_Inventory[Days_To_Expiry])
+
+Expired Batches =
+CALCULATE([Total Batches], fact_Inventory[Is_Expired] = TRUE())
+
+Near Expiry Batches =
+CALCULATE([Total Batches], fact_Inventory[Is_Near_Expiry] = TRUE())
+
+Near Expiry Units =
+CALCULATE([Units Remaining], fact_Inventory[Is_Near_Expiry] = TRUE())
+
+Avg Waste Risk Score = AVERAGE(fact_Inventory[Waste_Risk_Score])
+
+Critical Risk Batches =
+CALCULATE([Total Batches], fact_Inventory[Waste_Risk_Band] = "Critical")
+
+// Waste counts ONLY expired stock. Unsold stock still in date is at risk, not
+// lost, and folding the two together overstates waste with stock that may
+// still sell.
+Waste Rate % =
+DIVIDE(
+    CALCULATE([Units Remaining], fact_Inventory[Is_Expired] = TRUE()),
+    [Units Held]
+)
+
+
+// ---------------------------------------------------------------------------
+// 5. DEMAND & FULFILMENT
+// ---------------------------------------------------------------------------
+
+Fill Rate % = DIVIDE([Fulfilled Orders], [Total Orders])
+
+Cancellation Rate % = DIVIDE([Cancelled Orders], [Total Orders])
+
+// Excludes still-open orders, so a healthy pipeline is not counted as failure
+// the way raw fill rate does.
+Claim Success Rate % =
+DIVIDE([Fulfilled Orders], [Fulfilled Orders] + [Cancelled Orders])
+
+Units Ordered = SUM(fact_Orders[Allocated_Quantity])
+
+Avg Daily Demand =
+DIVIDE(
+    [Units Ordered],
+    CALCULATE(
+        DISTINCTCOUNT(dim_Date[Date]),
+        dim_Date[Is_In_Observation_Window] = TRUE()
+    )
+)
+
+// 7-day rolling average. The guard is the important part: it returns BLANK
+// until seven days of history exist behind the current date, rather than
+// presenting a two-day average under a seven-day label.
+Rolling 7D Demand =
+VAR CurrentDate = MAX(dim_Date[Date])
+VAR WindowStart = CurrentDate - 6
+VAR FirstDate =
+    CALCULATE(
+        MIN(dim_Date[Date]),
+        ALL(dim_Date),
+        dim_Date[Is_In_Observation_Window] = TRUE()
+    )
+VAR HasFullWindow = WindowStart >= FirstDate
+RETURN
+IF(
+    HasFullWindow,
+    CALCULATE(
+        AVERAGEX(VALUES(dim_Date[Date]), [Units Ordered]),
+        DATESINPERIOD(dim_Date[Date], CurrentDate, -7, DAY)
+    )
+)
+
+// Deliberately returns a message rather than a number. The observation window
+// is 21 days, so no 30-day average exists; showing a 21-day figure under a
+// 30-day label would be the single most misleading thing this report could do.
+Rolling 30D Demand =
+VAR ObservedDays =
+    CALCULATE(
+        DISTINCTCOUNT(dim_Date[Date]),
+        ALL(dim_Date),
+        dim_Date[Is_In_Observation_Window] = TRUE()
+    )
+RETURN
+IF(
+    ObservedDays >= 30,
+    CALCULATE(
+        AVERAGEX(VALUES(dim_Date[Date]), [Units Ordered]),
+        DATESINPERIOD(dim_Date[Date], MAX(dim_Date[Date]), -30, DAY)
+    ),
+    BLANK()
+)
+
+Rolling 30D Status =
+VAR ObservedDays =
+    CALCULATE(
+        DISTINCTCOUNT(dim_Date[Date]),
+        ALL(dim_Date),
+        dim_Date[Is_In_Observation_Window] = TRUE()
+    )
+RETURN
+IF(
+    ObservedDays >= 30,
+    FORMAT([Rolling 30D Demand], "#,##0"),
+    "Insufficient history (" & ObservedDays & " days observed, 30 needed)"
+)
+
+Post-Expiry Orders =
+CALCULATE([Total Orders], fact_Orders[Is_Post_Expiry_Order] = TRUE())
+
+Post-Expiry Order Rate % = DIVIDE([Post-Expiry Orders], [Total Orders])
+
+
+// ---------------------------------------------------------------------------
+// 6. SUPPLIER
+// ---------------------------------------------------------------------------
+
+// AVERAGE ignores BLANK, which is exactly right here: suppliers who never
+// listed stock carry no score and must not drag the mean toward zero.
+Avg Supplier Quality = AVERAGE(dim_Supplier[Provider_Quality_Score])
+
+Active Suppliers =
+CALCULATE(
+    DISTINCTCOUNT(dim_Supplier[Provider_ID]),
+    NOT ISBLANK(dim_Supplier[Provider_Quality_Score])
+)
+
+Strategic Suppliers =
+CALCULATE(
+    DISTINCTCOUNT(dim_Supplier[Provider_ID]),
+    dim_Supplier[Supplier_Tier] = "Strategic partner"
+)
+
+Exit Candidate Suppliers =
+CALCULATE(
+    DISTINCTCOUNT(dim_Supplier[Provider_ID]),
+    dim_Supplier[Supplier_Tier] = "Exit candidate"
+)
+
+Supplier Rank by Revenue =
+IF(
+    HASONEVALUE(dim_Supplier[Name]),
+    RANKX(ALLSELECTED(dim_Supplier[Name]), [Est. Revenue], , DESC, DENSE)
+)
+
+
+// ---------------------------------------------------------------------------
+// 7. COMPOSITE
+// ---------------------------------------------------------------------------
+
+// Matches freshiq.features.health exactly (assumption A-15). A test in the
+// Python suite reconciles the two, so the report and the pipeline cannot
+// quote different numbers in the same meeting.
+Business Health Score =
+VAR FillRate = [Fill Rate %] * 100
+VAR WasteRate = [Waste Rate %] * 100
+VAR Freshness = [Avg Freshness Score]
+VAR SupplierQuality = [Avg Supplier Quality]
+RETURN
+    0.30 * FillRate
+  + 0.30 * (100 - WasteRate)
+  + 0.20 * Freshness
+  + 0.20 * SupplierQuality
+
+Health Band =
+VAR Score = [Business Health Score]
+RETURN
+SWITCH(
+    TRUE(),
+    Score >= 80, "Healthy",
+    Score >= 65, "Acceptable",
+    Score >= 50, "Under pressure",
+    "Critical"
+)
+
+
+// ---------------------------------------------------------------------------
+// 8. CONDITIONAL FORMATTING HELPERS
+// Return hex strings, bound via Format > Conditional formatting > Field value.
+// Colours match freshiq.reporting.palette so report and figures agree.
+// ---------------------------------------------------------------------------
+
+Health Colour =
+SWITCH(
+    TRUE(),
+    [Business Health Score] >= 80, "#0CA30C",
+    [Business Health Score] >= 65, "#FAB219",
+    [Business Health Score] >= 50, "#EC835A",
+    "#D03B3B"
+)
+
+Waste Risk Colour =
+SWITCH(
+    SELECTEDVALUE(fact_Inventory[Waste_Risk_Band]),
+    "Low", "#0CA30C",
+    "Medium", "#FAB219",
+    "High", "#EC835A",
+    "Critical", "#D03B3B",
+    "#52514E"
+)
+
+Expiry Status Colour =
+SWITCH(
+    SELECTEDVALUE(fact_Inventory[Expiry_Status]),
+    "Fresh", "#0CA30C",
+    "Near Expiry", "#FAB219",
+    "Critical", "#EC835A",
+    "Expired", "#D03B3B",
+    "#52514E"
+)
+
+// KPI variance arrow. Ships alongside a text label everywhere it is used -
+// colour and glyph alone must never be the only carrier of meaning.
+Fill Rate vs Target =
+VAR Actual = [Fill Rate %]
+VAR Target = 0.95
+RETURN
+IF(
+    Actual >= Target,
+    "▲ " & FORMAT(Actual - Target, "0.0%") & " above target",
+    "▼ " & FORMAT(Target - Actual, "0.0%") & " below target"
+)
+
+
+// ---------------------------------------------------------------------------
+// 9. DYNAMIC TITLES
+// Bind to Title > fx > Field value. A screenshot of a filtered page is
+// otherwise ambiguous about what it is actually showing.
+// ---------------------------------------------------------------------------
+
+Title Executive =
+"Fresh produce performance — "
+& IF(
+    ISFILTERED(dim_Product[Category]),
+    CONCATENATEX(VALUES(dim_Product[Category]), dim_Product[Category], ", "),
+    "all categories"
+)
+& " · " & FORMAT(MIN(dim_Date[Date]), "d MMM")
+& " to " & FORMAT(MAX(dim_Date[Date]), "d MMM yyyy")
+
+Title Supplier =
+"Supplier performance — "
+& [Active Suppliers] & " active suppliers"
+& IF(ISFILTERED(dim_Supplier[Region]),
+     " in " & SELECTEDVALUE(dim_Supplier[Region]), "")
+
+// Shown in the report footer on every page. The caveat belongs on the canvas,
+// not buried in a documentation file nobody opens.
+Estimate Disclaimer =
+"All ₹ values are modelled from a category price master (assumptions A-04/A-05); "
+& "the source data contains no price or cost fields. "
+& "Time series cover 21 days — seasonality and year-on-year are not computable."

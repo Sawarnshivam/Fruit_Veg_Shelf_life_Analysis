@@ -1,0 +1,72 @@
+key,name,domain,value,formatted,unit,direction,is_estimated,supported,status,target
+total_estimated_revenue,Total Estimated Revenue,Financial,415208.17,"₹415,208",INR,higher_is_better,True,True,informational,
+estimated_gross_profit,Estimated Gross Profit,Financial,95058.53,"₹95,059",INR,higher_is_better,True,True,informational,
+estimated_margin_pct,Estimated Gross Margin %,Financial,22.89418582490802,22.9%,%,higher_is_better,True,True,informational,
+estimated_inventory_value,Estimated Inventory Value,Financial,1643831.85,"₹1,643,832",INR,neutral,True,True,informational,
+estimated_waste_cost,Estimated Waste Cost,Financial,426492.91000000003,"₹426,493",INR,lower_is_better,True,True,informational,
+estimated_lost_revenue,Estimated Lost Revenue,Financial,484053.94,"₹484,054",INR,lower_is_better,True,True,informational,
+estimated_value_at_risk,Estimated Value at Risk,Financial,347178.06999999995,"₹347,178",INR,lower_is_better,True,True,informational,
+total_value_leak,Estimated Total Value Leak,Financial,910546.8500000001,"₹910,547",INR,lower_is_better,True,True,informational,
+revenue_per_batch,Estimated Revenue per Batch,Financial,415.20817,₹415,INR,higher_is_better,True,True,informational,
+waste_cost_ratio,Waste Cost as % of Revenue,Financial,102.71785114440307,102.7%,%,lower_is_better,True,True,above target,15.0
+total_units_held,Total Units Held,Inventory,25794.0,"25,794",count,neutral,False,True,informational,
+units_sold,Units Sold,Inventory,5298.3,"5,298",count,higher_is_better,False,True,informational,
+inventory_remaining,Inventory Remaining,Inventory,20495.699999999997,"20,496",count,neutral,False,True,informational,
+inventory_utilisation_pct,Inventory Utilisation %,Inventory,20.54082344731333,20.5%,%,higher_is_better,False,True,below target,60.0
+inventory_turnover,Inventory Turnover,Inventory,0.3773537,0.38,ratio,higher_is_better,False,True,informational,
+available_to_promise,Available to Promise,Inventory,15053.266666666666,"15,053",count,higher_is_better,False,True,informational,
+stock_availability_pct,Stock Availability %,Inventory,64.6,64.6%,%,higher_is_better,False,True,below target,90.0
+dead_stock_batches,Dead Stock Batches,Inventory,353.0,353,count,lower_is_better,False,True,informational,
+dead_stock_rate_pct,Dead Stock Rate %,Inventory,35.3,35.3%,%,lower_is_better,False,True,above target,10.0
+avg_inventory_age,Average Inventory Age,Inventory,48.982,49.0 d,days,lower_is_better,False,True,informational,
+avg_days_on_hand,Average Days on Hand,Inventory,4.394320557491289,4.4 d,days,neutral,False,True,informational,
+sell_out_rate_pct,Sell-Out Rate %,Inventory,14.3,14.3%,%,neutral,False,True,informational,
+avg_shelf_life,Average Shelf Life,Shelf Life,50.999,51.0 d,days,neutral,False,True,informational,
+avg_days_to_expiry,Average Days to Expiry,Shelf Life,2.017,2.0 d,days,higher_is_better,False,True,informational,
+avg_freshness_score,Average Freshness Score,Shelf Life,40.583980000000004,40.6,score,higher_is_better,False,True,below target,60.0
+expired_batches,Expired Batches,Shelf Life,339.0,339,count,lower_is_better,False,True,informational,
+near_expiry_batches,Near Expiry Batches,Shelf Life,257.0,257,count,lower_is_better,False,True,informational,
+near_expiry_units,Near Expiry Inventory,Shelf Life,5328.25,"5,328",count,lower_is_better,False,True,informational,
+critical_stock_pct,Critical Stock %,Shelf Life,13.0,13.0%,%,lower_is_better,False,True,informational,
+avg_waste_risk_score,Average Waste Risk Score,Shelf Life,70.3455,70.3,score,lower_is_better,False,True,informational,
+life_consumed_pct,Average Life Consumed %,Shelf Life,59.416019999999996,59.4%,%,lower_is_better,False,True,informational,
+total_orders,Total Orders,Demand,1000.0,"1,000",count,higher_is_better,False,True,informational,
+fulfilled_orders,Fulfilled Orders,Demand,339.0,339,count,higher_is_better,False,True,informational,
+fill_rate_pct,Fill Rate %,Demand,33.9,33.9%,%,higher_is_better,False,True,below target,95.0
+cancellation_rate_pct,Cancellation Rate %,Demand,33.6,33.6%,%,lower_is_better,False,True,above target,5.0
+open_order_rate_pct,Open Order Rate %,Demand,32.5,32.5%,%,neutral,False,True,informational,
+claim_success_rate_pct,Claim Success Rate %,Demand,50.22222222222222,50.2%,%,higher_is_better,False,True,below target,90.0
+avg_orders_per_batch,Average Orders per Batch,Demand,1.545595054095827,1.55,ratio,higher_is_better,False,True,informational,
+avg_demand_score,Average Demand Score,Demand,50.049710000000005,50.0,score,higher_is_better,False,True,informational,
+fast_moving_batches,Fast Moving Items,Demand,254.0,254,count,higher_is_better,False,True,informational,
+slow_moving_batches,Slow Moving Items,Demand,353.0,353,count,lower_is_better,False,True,informational,
+avg_daily_demand,Average Daily Demand,Demand,792.0952380952381,792,count,neutral,False,True,informational,
+peak_daily_demand,Peak Daily Demand,Demand,1256.2833333333333,"1,256",count,neutral,False,True,informational,
+rolling_7d_demand,Rolling 7-Day Demand,Demand,760.39,760,count,neutral,False,True,informational,
+rolling_30d_demand,Rolling 30-Day Demand,Demand,,insufficient history,count,neutral,False,False,unsupported,
+demand_growth_pct,Demand Growth %,Demand,,insufficient history,%,higher_is_better,False,False,unsupported,
+seasonality_index,Seasonality Index,Demand,,insufficient history,ratio,neutral,False,False,unsupported,
+active_suppliers,Active Suppliers,Supplier,637.0,637,count,higher_is_better,False,True,informational,
+inactive_supplier_pct,Inactive Supplier %,Supplier,36.3,36.3%,%,lower_is_better,False,True,informational,
+avg_supplier_quality,Average Provider Quality Score,Supplier,38.001616954474095,38.0,score,higher_is_better,False,True,below target,65.0
+strategic_suppliers,Strategic Partner Suppliers,Supplier,75.0,75,count,higher_is_better,False,True,informational,
+exit_candidate_suppliers,Exit Candidate Suppliers,Supplier,361.0,361,count,lower_is_better,False,True,informational,
+supplier_sell_through_pct,Supplier Sell-Through %,Supplier,21.922872841444267,21.9%,%,higher_is_better,False,True,informational,
+post_expiry_order_count,Post-Expiry Orders,Supplier,38.0,38,count,lower_is_better,False,True,above target,0.0
+post_expiry_rate_pct,Post-Expiry Order Rate %,Supplier,3.8,3.8%,%,lower_is_better,False,True,above target,0.0
+waste_rate_pct,Waste Rate %,Waste,26.921635522472926,26.9%,%,lower_is_better,False,True,above target,10.0
+wasted_units,Units Wasted,Waste,6944.166666666666,"6,944",count,lower_is_better,False,True,informational,
+batches_at_critical_risk,Batches at Critical Waste Risk,Waste,438.0,438,count,lower_is_better,False,True,informational,
+waste_recovery_opportunity_pct,Waste Recovery Opportunity %,Waste,44.874123364430694,44.9%,%,higher_is_better,True,True,informational,
+category_count,Active Categories,Category,10.0,10,count,neutral,False,True,informational,
+top_category_share_pct,Top Category Revenue Share %,Category,22.681311882663582,22.7%,%,neutral,True,True,informational,
+a_class_categories,A-Class Categories,Category,5.0,5,count,neutral,False,True,informational,
+predictable_categories,Predictable (X-Class) Categories,Category,2.0,2,count,higher_is_better,False,True,informational,
+business_health_score,Business Health Score,Operations,47.81,47.8,score,higher_is_better,False,True,below target,75.0
+batches_requiring_action,Batches Requiring Action,Operations,1000.0,"1,000",count,lower_is_better,False,True,informational,
+write_off_queue,Write-Off Queue,Operations,339.0,339,count,lower_is_better,False,True,informational,
+reorder_queue,Reorder Queue,Operations,661.0,661,count,neutral,False,True,informational,
+markdown_queue,Markdown Queue,Operations,0.0,0,count,neutral,False,True,informational,
+dark_store_count,Dark Stores,Operations,64.0,64,count,neutral,False,True,informational,
+active_customers,Active Customers,Operations,624.0,624,count,higher_is_better,False,True,informational,
+dormant_customer_pct,Dormant Customer %,Operations,37.6,37.6%,%,lower_is_better,False,True,informational,

@@ -1,0 +1,1001 @@
+Food_ID,Food_Name,Quantity,Expiry_Date_Raw,Provider_ID,Food_Type,Meal_Type,Expiry_Date_Parsed,Expiry_Date_Key,Expiry_Date,Expiry_Day_Name,Expiry_Week,Expiry_Is_Weekend,Category,Department,Temperature_Regime,Shelf_Life_Days,Near_Expiry_Days,Unit_Price_INR,Unit_Cost_INR,Gross_Margin_Pct,Is_Perishable,Intake_Date,Order_Count,Is_Dead_Stock
+1,Bread,43,3/17/2025,110,Non-Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,2,False
+2,Soup,22,3/24/2025,791,Non-Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,0,True
+3,Fruits,46,3/28/2025,478,Vegan,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-23,1,False
+4,Fruits,15,3/16/2025,930,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,0,True
+5,Soup,14,3/19/2025,279,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,0,True
+6,Vegetables,4,3/24/2025,378,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-20,1,False
+7,Dairy,29,3/25/2025,268,Vegan,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-18,1,False
+8,Rice,49,3/28/2025,343,Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,0,True
+9,Bread,46,3/25/2025,47,Non-Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,2,False
+10,Rice,41,3/20/2025,528,Vegan,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,0,True
+11,Pasta,39,3/17/2025,96,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,1,False
+12,Pasta,15,3/28/2025,899,Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-01,0,True
+13,Fruits,33,3/22/2025,115,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,1,False
+14,Bread,19,3/30/2025,621,Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,0,True
+15,Salad,3,3/22/2025,74,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,0,True
+16,Dairy,6,3/26/2025,862,Vegan,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-19,3,False
+17,Chicken,42,3/22/2025,417,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,1,False
+18,Soup,28,3/27/2025,455,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-22,1,False
+19,Rice,13,3/30/2025,419,Vegan,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,1,False
+20,Pasta,41,3/17/2025,306,Non-Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,0,True
+21,Rice,38,3/26/2025,277,Vegan,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-27,0,True
+22,Chicken,46,3/21/2025,892,Vegan,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-19,2,False
+23,Salad,43,3/26/2025,1,Vegan,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-24,2,False
+24,Bread,20,3/30/2025,897,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,0,True
+25,Rice,48,3/22/2025,898,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,2,False
+26,Vegetables,34,3/27/2025,95,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,0,True
+27,Salad,12,3/23/2025,262,Vegan,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,0,True
+28,Chicken,5,3/22/2025,606,Vegan,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,1,False
+29,Bread,18,3/19/2025,196,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,1,False
+30,Soup,4,3/16/2025,616,Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-11,3,False
+31,Bread,42,3/22/2025,535,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,1,False
+32,Rice,27,3/21/2025,611,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-22,0,True
+33,Salad,9,3/27/2025,798,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,1,False
+34,Bread,3,3/30/2025,396,Vegan,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,1,False
+35,Rice,6,3/23/2025,108,Vegan,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,4,False
+36,Rice,35,3/20/2025,1,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,1,False
+37,Fish,19,3/20/2025,389,Non-Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,2,False
+38,Bread,48,3/22/2025,440,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,0,True
+39,Bread,48,3/22/2025,758,Non-Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,1,False
+40,Fruits,12,3/27/2025,965,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-22,1,False
+41,Chicken,14,3/27/2025,450,Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,1,False
+42,Rice,50,3/16/2025,179,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,0,True
+43,Pasta,44,3/22/2025,29,Vegan,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,1,False
+44,Bread,39,3/22/2025,290,Vegan,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,0,True
+45,Fish,17,3/24/2025,874,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,1,False
+46,Pasta,25,3/28/2025,576,Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-01,1,False
+47,Salad,3,3/17/2025,420,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,1,False
+48,Rice,30,3/16/2025,150,Vegan,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,0,True
+49,Fish,41,3/17/2025,700,Non-Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-15,2,False
+50,Salad,28,3/23/2025,514,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,2,False
+51,Dairy,14,3/27/2025,828,Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,0,True
+52,Vegetables,23,3/29/2025,460,Non-Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,2,False
+53,Fruits,13,3/16/2025,174,Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,0,True
+54,Soup,15,3/17/2025,368,Non-Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,0,True
+55,Vegetables,19,3/17/2025,967,Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,1,False
+56,Vegetables,9,3/23/2025,125,Non-Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,2,False
+57,Chicken,23,3/17/2025,977,Vegan,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-15,0,True
+58,Pasta,39,3/28/2025,270,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-01,3,False
+59,Vegetables,38,3/22/2025,251,Vegan,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-18,2,False
+60,Pasta,49,3/28/2025,153,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-01,0,True
+61,Fruits,33,3/22/2025,243,Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,1,False
+62,Rice,21,3/21/2025,520,Non-Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-22,0,True
+63,Salad,6,3/20/2025,335,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,1,False
+64,Soup,41,3/26/2025,678,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+65,Fruits,45,3/26/2025,602,Non-Vegetarian,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,2,False
+66,Fish,6,3/22/2025,577,Non-Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-20,1,False
+67,Rice,50,3/24/2025,455,Vegan,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,1,False
+68,Rice,15,3/25/2025,113,Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-26,0,True
+69,Bread,47,3/16/2025,504,Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,2,False
+70,Rice,7,3/16/2025,313,Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,1,False
+71,Fish,45,3/19/2025,750,Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,1,False
+72,Dairy,11,3/24/2025,293,Vegan,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,2,False
+73,Soup,48,3/19/2025,485,Vegan,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,2,False
+74,Chicken,12,3/29/2025,387,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-27,1,False
+75,Bread,35,3/24/2025,389,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,0,True
+76,Pasta,40,3/16/2025,905,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-19,0,True
+77,Rice,4,3/19/2025,890,Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,0,True
+78,Chicken,1,3/23/2025,913,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-21,1,False
+79,Rice,25,3/19/2025,100,Vegan,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,1,False
+80,Dairy,36,3/29/2025,434,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,1,False
+81,Fruits,33,3/18/2025,848,Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,1,False
+82,Vegetables,26,3/23/2025,631,Non-Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,0,True
+83,Rice,44,3/28/2025,312,Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,1,False
+84,Rice,25,3/23/2025,967,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,3,False
+85,Pasta,28,3/16/2025,554,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-19,1,False
+86,Soup,13,3/30/2025,288,Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,1,False
+87,Salad,37,3/28/2025,34,Vegan,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,0,True
+88,Vegetables,22,3/21/2025,491,Non-Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-17,1,False
+89,Chicken,3,3/27/2025,844,Vegan,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,2,False
+90,Bread,29,3/23/2025,477,Vegan,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,1,False
+91,Vegetables,9,3/22/2025,275,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-18,0,True
+92,Chicken,42,3/20/2025,752,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,4,False
+93,Salad,49,3/20/2025,264,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,0,True
+94,Rice,35,3/16/2025,722,Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,2,False
+95,Pasta,19,3/24/2025,120,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,1,False
+96,Dairy,5,3/25/2025,656,Non-Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-18,3,False
+97,Rice,44,3/21/2025,346,Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-22,2,False
+98,Salad,26,3/29/2025,632,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,1,False
+99,Bread,8,3/28/2025,162,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,0,True
+100,Vegetables,22,3/18/2025,647,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-14,1,False
+101,Dairy,35,3/23/2025,538,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-16,3,False
+102,Rice,35,3/19/2025,584,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,0,True
+103,Bread,35,3/30/2025,391,Non-Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,0,True
+104,Dairy,3,3/29/2025,468,Non-Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,1,False
+105,Rice,2,3/24/2025,698,Non-Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,0,True
+106,Rice,31,3/19/2025,253,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,1,False
+107,Salad,29,3/25/2025,464,Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-23,3,False
+108,Fruits,22,3/25/2025,835,Non-Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-20,1,False
+109,Fruits,7,3/24/2025,998,Vegan,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,2,False
+110,Salad,49,3/17/2025,354,Vegan,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,2,False
+111,Soup,13,3/17/2025,904,Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,1,False
+112,Chicken,32,3/25/2025,308,Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,0,True
+113,Soup,14,3/16/2025,623,Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-11,1,False
+114,Vegetables,28,3/27/2025,906,Vegan,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,2,False
+115,Pasta,8,3/26/2025,963,Vegan,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,3,False
+116,Soup,32,3/23/2025,570,Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,2,False
+117,Soup,32,3/21/2025,530,Non-Vegetarian,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+118,Dairy,42,3/28/2025,863,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-21,0,True
+119,Bread,49,3/28/2025,135,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,1,False
+120,Rice,30,3/18/2025,785,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-19,1,False
+121,Vegetables,16,3/30/2025,314,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,0,True
+122,Fruits,7,3/20/2025,846,Vegan,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-15,0,True
+123,Soup,11,3/25/2025,148,Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-20,0,True
+124,Salad,50,3/19/2025,909,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,0,True
+125,Rice,21,3/17/2025,982,Vegan,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-18,1,False
+126,Dairy,27,3/18/2025,54,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,1,False
+127,Rice,48,3/30/2025,763,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,0,True
+128,Rice,39,3/22/2025,235,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,2,False
+129,Chicken,26,3/21/2025,798,Vegan,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-19,1,False
+130,Vegetables,47,3/29/2025,997,Vegan,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,0,True
+131,Fish,16,3/18/2025,241,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,1,False
+132,Soup,20,3/19/2025,840,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,1,False
+133,Rice,28,3/19/2025,795,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,1,False
+134,Rice,1,3/16/2025,39,Vegan,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,1,False
+135,Rice,44,3/23/2025,980,Vegan,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,1,False
+136,Bread,29,3/17/2025,723,Vegan,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,1,False
+137,Pasta,29,3/19/2025,87,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-22,1,False
+138,Soup,24,3/18/2025,558,Non-Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,1,False
+139,Rice,3,3/20/2025,446,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,0,True
+140,Chicken,18,3/16/2025,967,Vegan,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-14,0,True
+141,Dairy,33,3/29/2025,702,Non-Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,2,False
+142,Soup,41,3/29/2025,368,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-24,0,True
+143,Fish,18,3/24/2025,938,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,1,False
+144,Bread,18,3/18/2025,810,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-15,1,False
+145,Rice,12,3/29/2025,751,Vegan,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,0,True
+146,Chicken,17,3/25/2025,172,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,0,True
+147,Vegetables,47,3/30/2025,619,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,0,True
+148,Pasta,16,3/18/2025,650,Non-Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,1,False
+149,Fish,18,3/20/2025,816,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,1,False
+150,Fish,50,3/28/2025,332,Vegan,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-26,1,False
+151,Chicken,19,3/23/2025,902,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-21,3,False
+152,Fish,46,3/24/2025,58,Non-Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,3,False
+153,Fish,20,3/21/2025,737,Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-19,2,False
+154,Pasta,46,3/30/2025,4,Vegan,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-03,1,False
+155,Fruits,20,3/20/2025,602,Vegan,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-15,0,True
+156,Fish,24,3/19/2025,970,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,2,False
+157,Chicken,37,3/20/2025,600,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,1,False
+158,Bread,22,3/30/2025,687,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,0,True
+159,Pasta,7,3/27/2025,653,Vegan,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,0,True
+160,Rice,27,3/23/2025,367,Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,2,False
+161,Vegetables,32,3/20/2025,414,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-16,1,False
+162,Pasta,50,3/21/2025,826,Non-Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,1,False
+163,Bread,45,3/16/2025,251,Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,2,False
+164,Dairy,22,3/27/2025,432,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,2,False
+165,Bread,22,3/28/2025,90,Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,2,False
+166,Soup,9,3/17/2025,58,Vegan,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,2,False
+167,Fish,4,3/20/2025,134,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,1,False
+168,Salad,26,3/20/2025,306,Non-Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,2,False
+169,Fruits,18,3/20/2025,336,Vegan,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-15,0,True
+170,Fruits,49,3/17/2025,403,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-12,0,True
+171,Salad,25,3/22/2025,103,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,0,True
+172,Rice,45,3/28/2025,826,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,1,False
+173,Soup,17,3/19/2025,538,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,1,False
+174,Chicken,23,3/22/2025,903,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,3,False
+175,Dairy,26,3/30/2025,465,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,2,False
+176,Fish,19,3/30/2025,316,Non-Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,0,True
+177,Dairy,22,3/22/2025,863,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-15,0,True
+178,Dairy,47,3/21/2025,847,Vegan,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,1,False
+179,Bread,11,3/27/2025,601,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-24,2,False
+180,Salad,35,3/28/2025,7,Vegan,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,2,False
+181,Rice,35,3/16/2025,47,Non-Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,1,False
+182,Soup,29,3/18/2025,247,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,0,True
+183,Salad,15,3/30/2025,730,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-28,1,False
+184,Salad,7,3/29/2025,182,Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,0,True
+185,Soup,19,3/27/2025,498,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-22,0,True
+186,Pasta,48,3/17/2025,306,Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,0,True
+187,Dairy,38,3/21/2025,910,Non-Vegetarian,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,1,False
+188,Soup,4,3/20/2025,55,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-15,3,False
+189,Salad,7,3/20/2025,948,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,1,False
+190,Salad,25,3/22/2025,262,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,4,False
+191,Salad,13,3/22/2025,508,Vegan,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,1,False
+192,Vegetables,5,3/17/2025,320,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,0,True
+193,Pasta,25,3/21/2025,354,Vegan,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,1,False
+194,Chicken,39,3/26/2025,31,Non-Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-24,1,False
+195,Vegetables,31,3/25/2025,847,Non-Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-21,1,False
+196,Fish,27,3/28/2025,989,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-26,0,True
+197,Rice,21,3/24/2025,453,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,1,False
+198,Bread,50,3/23/2025,287,Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,0,True
+199,Vegetables,16,3/17/2025,244,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,2,False
+200,Bread,3,3/24/2025,794,Non-Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,1,False
+201,Soup,35,3/29/2025,330,Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-24,0,True
+202,Dairy,17,3/18/2025,319,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,2,False
+203,Pasta,8,3/24/2025,215,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,2,False
+204,Fish,11,3/26/2025,896,Non-Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-24,0,True
+205,Dairy,13,3/20/2025,22,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-13,1,False
+206,Rice,28,3/29/2025,931,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,2,False
+207,Salad,42,3/23/2025,523,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,2,False
+208,Rice,27,3/26/2025,215,Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-27,1,False
+209,Fish,31,3/26/2025,422,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-24,0,True
+210,Fruits,17,3/28/2025,990,Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-23,2,False
+211,Chicken,37,3/22/2025,242,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,1,False
+212,Salad,33,3/20/2025,228,Non-Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,0,True
+213,Fruits,20,3/26/2025,122,Non-Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,0,True
+214,Soup,9,3/28/2025,24,Vegan,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,3,False
+215,Bread,50,3/30/2025,315,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,3,False
+216,Vegetables,33,3/16/2025,206,Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-12,2,False
+217,Soup,42,3/23/2025,290,Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,4,False
+218,Fish,38,3/24/2025,159,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,0,True
+219,Fish,26,3/18/2025,323,Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,0,True
+220,Pasta,18,3/24/2025,976,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,1,False
+221,Bread,11,3/19/2025,211,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,1,False
+222,Vegetables,23,3/20/2025,333,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-16,0,True
+223,Bread,38,3/17/2025,524,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,2,False
+224,Fruits,29,3/19/2025,556,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-14,3,False
+225,Fish,26,3/24/2025,340,Vegan,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,2,False
+226,Rice,26,3/22/2025,242,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,2,False
+227,Vegetables,25,3/29/2025,923,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,2,False
+228,Rice,12,3/29/2025,98,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,1,False
+229,Pasta,26,3/22/2025,210,Non-Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,1,False
+230,Fruits,17,3/16/2025,596,Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,3,False
+231,Rice,33,3/29/2025,782,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,0,True
+232,Soup,19,3/28/2025,610,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,1,False
+233,Fish,19,3/26/2025,26,Non-Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-24,3,False
+234,Rice,10,3/16/2025,888,Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,1,False
+235,Dairy,38,3/21/2025,170,Vegan,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,0,True
+236,Soup,50,3/21/2025,231,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,1,False
+237,Salad,39,3/27/2025,643,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,1,False
+238,Vegetables,2,3/27/2025,621,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,0,True
+239,Pasta,26,3/17/2025,372,Vegan,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,1,False
+240,Fruits,46,3/26/2025,319,Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,1,False
+241,Fish,4,3/23/2025,135,Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-21,3,False
+242,Soup,17,3/21/2025,655,Vegan,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+243,Fruits,30,3/24/2025,750,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,2,False
+244,Soup,17,3/26/2025,46,Non-Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,0,True
+245,Chicken,5,3/16/2025,48,Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-14,1,False
+246,Salad,50,3/28/2025,768,Non-Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,1,False
+247,Fish,17,3/30/2025,47,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,0,True
+248,Vegetables,32,3/21/2025,960,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-17,0,True
+249,Salad,39,3/28/2025,596,Vegan,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,0,True
+250,Bread,8,3/16/2025,316,Vegan,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,1,False
+251,Dairy,12,3/24/2025,241,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,4,False
+252,Chicken,18,3/19/2025,113,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-17,1,False
+253,Rice,20,3/19/2025,231,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,2,False
+254,Rice,30,3/24/2025,703,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,1,False
+255,Dairy,44,3/24/2025,825,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,0,True
+256,Rice,33,3/28/2025,384,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,3,False
+257,Chicken,41,3/25/2025,344,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,1,False
+258,Fish,24,3/21/2025,101,Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-19,3,False
+259,Rice,44,3/27/2025,815,Non-Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-28,0,True
+260,Fruits,50,3/29/2025,723,Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-24,1,False
+261,Pasta,15,3/21/2025,112,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,1,False
+262,Dairy,47,3/30/2025,693,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,2,False
+263,Salad,21,3/30/2025,408,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-28,0,True
+264,Bread,49,3/24/2025,484,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,0,True
+265,Fruits,32,3/26/2025,862,Non-Vegetarian,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,1,False
+266,Soup,30,3/23/2025,589,Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,0,True
+267,Soup,6,3/30/2025,107,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,0,True
+268,Fish,21,3/29/2025,485,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,0,True
+269,Soup,36,3/28/2025,595,Non-Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,1,False
+270,Pasta,29,3/29/2025,201,Vegan,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,0,True
+271,Rice,22,3/17/2025,254,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-18,3,False
+272,Vegetables,30,3/25/2025,151,Vegan,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-21,1,False
+273,Salad,32,3/16/2025,446,Non-Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-14,1,False
+274,Salad,37,3/29/2025,768,Vegan,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,0,True
+275,Fish,35,3/24/2025,657,Non-Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,2,False
+276,Fruits,47,3/29/2025,839,Vegan,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-24,0,True
+277,Pasta,30,3/22/2025,244,Non-Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,1,False
+278,Soup,35,3/24/2025,66,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,1,False
+279,Chicken,3,3/25/2025,326,Non-Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,1,False
+280,Pasta,44,3/27/2025,393,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,0,True
+281,Rice,28,3/23/2025,356,Non-Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,1,False
+282,Fruits,27,3/25/2025,640,Non-Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-20,1,False
+283,Dairy,7,3/30/2025,312,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,0,True
+284,Vegetables,36,3/27/2025,161,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,2,False
+285,Rice,44,3/19/2025,353,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,1,False
+286,Pasta,37,3/26/2025,43,Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,0,True
+287,Salad,20,3/17/2025,882,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,1,False
+288,Bread,48,3/22/2025,703,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,0,True
+289,Vegetables,31,3/17/2025,237,Non-Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,0,True
+290,Dairy,19,3/19/2025,315,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,2,False
+291,Salad,12,3/19/2025,785,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,2,False
+292,Chicken,16,3/17/2025,906,Non-Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-15,1,False
+293,Rice,32,3/27/2025,276,Non-Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-28,1,False
+294,Bread,40,3/19/2025,113,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,2,False
+295,Soup,39,3/17/2025,344,Non-Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,1,False
+296,Dairy,24,3/19/2025,655,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,0,True
+297,Pasta,46,3/19/2025,409,Non-Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-22,3,False
+298,Chicken,2,3/22/2025,883,Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,1,False
+299,Dairy,14,3/21/2025,718,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,2,False
+300,Pasta,16,3/17/2025,459,Non-Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,1,False
+301,Rice,35,3/24/2025,886,Vegan,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,0,True
+302,Bread,31,3/23/2025,760,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,2,False
+303,Fish,2,3/18/2025,945,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,0,True
+304,Fish,5,3/19/2025,639,Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,2,False
+305,Soup,14,3/30/2025,38,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,0,True
+306,Salad,27,3/22/2025,284,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,0,True
+307,Chicken,20,3/20/2025,384,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,1,False
+308,Soup,11,3/29/2025,973,Vegan,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-24,1,False
+309,Chicken,47,3/27/2025,1000,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,0,True
+310,Rice,13,3/20/2025,528,Vegan,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,1,False
+311,Fish,3,3/18/2025,740,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,0,True
+312,Fruits,11,3/26/2025,238,Non-Vegetarian,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,1,False
+313,Fruits,3,3/26/2025,551,Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,0,True
+314,Fish,27,3/23/2025,387,Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-21,0,True
+315,Salad,47,3/18/2025,761,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-16,1,False
+316,Salad,4,3/28/2025,494,Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,0,True
+317,Dairy,22,3/21/2025,866,Non-Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,1,False
+318,Pasta,48,3/25/2025,946,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,1,False
+319,Chicken,47,3/30/2025,63,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-28,1,False
+320,Vegetables,26,3/20/2025,484,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-16,2,False
+321,Pasta,20,3/18/2025,572,Non-Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,2,False
+322,Chicken,12,3/26/2025,575,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-24,0,True
+323,Dairy,31,3/27/2025,4,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,1,False
+324,Soup,39,3/24/2025,346,Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,1,False
+325,Chicken,32,3/25/2025,365,Vegan,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,1,False
+326,Soup,25,3/29/2025,407,Vegan,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-24,2,False
+327,Dairy,24,3/22/2025,834,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-15,1,False
+328,Chicken,36,3/19/2025,876,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-17,0,True
+329,Rice,42,3/17/2025,716,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-18,1,False
+330,Rice,49,3/19/2025,407,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,1,False
+331,Fish,8,3/22/2025,480,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-20,1,False
+332,Rice,12,3/21/2025,616,Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-22,1,False
+333,Salad,41,3/20/2025,139,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,0,True
+334,Bread,17,3/19/2025,126,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,1,False
+335,Rice,38,3/20/2025,664,Non-Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,3,False
+336,Dairy,36,3/23/2025,101,Non-Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-16,0,True
+337,Vegetables,5,3/24/2025,301,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-20,0,True
+338,Chicken,7,3/19/2025,735,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-17,1,False
+339,Pasta,40,3/29/2025,512,Non-Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,0,True
+340,Fruits,3,3/24/2025,634,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,1,False
+341,Vegetables,48,3/30/2025,908,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,0,True
+342,Vegetables,5,3/27/2025,766,Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,1,False
+343,Bread,40,3/27/2025,563,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-24,0,True
+344,Vegetables,44,3/23/2025,678,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,0,True
+345,Pasta,14,3/20/2025,346,Vegan,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-23,3,False
+346,Chicken,16,3/28/2025,2,Vegan,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,0,True
+347,Chicken,45,3/24/2025,567,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,0,True
+348,Fish,21,3/27/2025,107,Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-25,0,True
+349,Vegetables,33,3/18/2025,766,Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-14,1,False
+350,Pasta,8,3/21/2025,828,Non-Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,0,True
+351,Bread,45,3/25/2025,678,Non-Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,0,True
+352,Vegetables,31,3/28/2025,692,Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-24,1,False
+353,Fruits,5,3/29/2025,418,Non-Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-24,2,False
+354,Pasta,3,3/24/2025,380,Vegan,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,0,True
+355,Pasta,10,3/22/2025,662,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,1,False
+356,Fish,27,3/20/2025,71,Vegan,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,1,False
+357,Chicken,1,3/23/2025,939,Vegan,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-21,0,True
+358,Fruits,41,3/21/2025,810,Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-16,1,False
+359,Bread,6,3/23/2025,811,Non-Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,1,False
+360,Chicken,12,3/18/2025,22,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-16,0,True
+361,Dairy,17,3/16/2025,391,Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-09,0,True
+362,Chicken,29,3/27/2025,785,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,0,True
+363,Bread,24,3/23/2025,770,Non-Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,0,True
+364,Fish,33,3/22/2025,540,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-20,1,False
+365,Fruits,48,3/27/2025,71,Non-Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-22,1,False
+366,Chicken,25,3/24/2025,331,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,0,True
+367,Vegetables,38,3/29/2025,610,Non-Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,1,False
+368,Salad,1,3/16/2025,826,Non-Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-14,0,True
+369,Fruits,23,3/16/2025,523,Vegan,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,0,True
+370,Fruits,35,3/16/2025,783,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,0,True
+371,Bread,34,3/21/2025,154,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-18,2,False
+372,Pasta,11,3/25/2025,138,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,0,True
+373,Rice,39,3/21/2025,252,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-22,2,False
+374,Chicken,44,3/21/2025,709,Vegan,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-19,3,False
+375,Vegetables,15,3/28/2025,569,Vegan,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-24,0,True
+376,Vegetables,47,3/25/2025,41,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-21,0,True
+377,Pasta,22,3/25/2025,737,Non-Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,0,True
+378,Soup,39,3/19/2025,834,Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,1,False
+379,Rice,14,3/18/2025,312,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-19,2,False
+380,Soup,26,3/22/2025,985,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,3,False
+381,Pasta,35,3/18/2025,86,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,2,False
+382,Salad,42,3/20/2025,208,Non-Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,1,False
+383,Vegetables,48,3/19/2025,783,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-15,0,True
+384,Fish,14,3/26/2025,614,Vegan,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-24,1,False
+385,Pasta,7,3/25/2025,885,Non-Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,2,False
+386,Salad,30,3/22/2025,697,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,1,False
+387,Rice,31,3/24/2025,958,Vegan,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,1,False
+388,Soup,41,3/25/2025,858,Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-20,0,True
+389,Vegetables,30,3/18/2025,707,Non-Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-14,1,False
+390,Soup,19,3/27/2025,264,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-22,2,False
+391,Bread,40,3/25/2025,321,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,1,False
+392,Soup,34,3/19/2025,599,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,0,True
+393,Bread,50,3/28/2025,404,Vegan,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,1,False
+394,Fruits,30,3/21/2025,485,Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-16,0,True
+395,Vegetables,36,3/28/2025,717,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-24,1,False
+396,Dairy,5,3/17/2025,726,Non-Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,1,False
+397,Salad,14,3/21/2025,987,Non-Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-19,1,False
+398,Dairy,27,3/20/2025,802,Non-Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-13,3,False
+399,Chicken,16,3/29/2025,593,Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-27,1,False
+400,Rice,42,3/29/2025,897,Vegan,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,1,False
+401,Soup,42,3/18/2025,582,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,1,False
+402,Fish,11,3/29/2025,429,Non-Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,0,True
+403,Bread,25,3/28/2025,133,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,2,False
+404,Salad,10,3/18/2025,691,Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-16,1,False
+405,Bread,16,3/20/2025,241,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,1,False
+406,Salad,28,3/22/2025,222,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,2,False
+407,Chicken,32,3/20/2025,912,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,1,False
+408,Soup,42,3/24/2025,391,Non-Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,1,False
+409,Chicken,46,3/24/2025,898,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,0,True
+410,Salad,21,3/19/2025,273,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,2,False
+411,Soup,39,3/30/2025,419,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,0,True
+412,Chicken,10,3/28/2025,999,Non-Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,1,False
+413,Salad,31,3/24/2025,315,Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,2,False
+414,Vegetables,7,3/21/2025,353,Non-Vegetarian,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-17,0,True
+415,Vegetables,18,3/23/2025,537,Vegan,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,2,False
+416,Soup,49,3/26/2025,888,Vegan,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+417,Soup,49,3/19/2025,196,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,1,False
+418,Vegetables,19,3/30/2025,685,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,2,False
+419,Rice,26,3/19/2025,585,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,2,False
+420,Soup,13,3/26/2025,386,Vegan,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,0,True
+421,Dairy,24,3/17/2025,676,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,1,False
+422,Soup,2,3/20/2025,550,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-15,0,True
+423,Fish,6,3/30/2025,926,Vegan,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,0,True
+424,Pasta,41,3/27/2025,910,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,1,False
+425,Chicken,19,3/24/2025,4,Non-Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,1,False
+426,Bread,6,3/22/2025,461,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,1,False
+427,Soup,34,3/18/2025,338,Non-Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,3,False
+428,Dairy,35,3/16/2025,242,Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-09,0,True
+429,Pasta,34,3/17/2025,178,Non-Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,0,True
+430,Dairy,33,3/28/2025,853,Vegan,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-21,0,True
+431,Pasta,21,3/20/2025,144,Non-Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-23,0,True
+432,Dairy,34,3/17/2025,979,Non-Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,0,True
+433,Dairy,50,3/18/2025,892,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,1,False
+434,Vegetables,20,3/23/2025,460,Non-Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,0,True
+435,Chicken,26,3/30/2025,373,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-28,2,False
+436,Pasta,6,3/26/2025,126,Vegan,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,0,True
+437,Chicken,29,3/16/2025,345,Non-Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-14,1,False
+438,Dairy,46,3/20/2025,84,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-13,2,False
+439,Fruits,41,3/16/2025,986,Vegan,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,0,True
+440,Pasta,34,3/21/2025,499,Vegan,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,0,True
+441,Fruits,2,3/18/2025,919,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,1,False
+442,Fish,20,3/18/2025,905,Non-Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,0,True
+443,Chicken,34,3/22/2025,671,Non-Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,1,False
+444,Dairy,27,3/27/2025,117,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,2,False
+445,Pasta,13,3/18/2025,995,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,0,True
+446,Bread,9,3/24/2025,39,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,2,False
+447,Soup,21,3/26/2025,736,Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+448,Vegetables,25,3/23/2025,221,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,1,False
+449,Dairy,21,3/17/2025,655,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,0,True
+450,Bread,9,3/23/2025,368,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,0,True
+451,Fish,14,3/18/2025,713,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,0,True
+452,Vegetables,47,3/23/2025,871,Vegan,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,0,True
+453,Fish,21,3/21/2025,664,Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-19,1,False
+454,Pasta,4,3/22/2025,189,Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,0,True
+455,Pasta,17,3/27/2025,630,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,0,True
+456,Vegetables,16,3/19/2025,144,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-15,1,False
+457,Soup,30,3/25/2025,347,Non-Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-20,2,False
+458,Dairy,16,3/23/2025,210,Vegan,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-16,1,False
+459,Rice,2,3/22/2025,213,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,1,False
+460,Dairy,45,3/17/2025,202,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,3,False
+461,Pasta,10,3/19/2025,511,Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-22,1,False
+462,Soup,22,3/23/2025,85,Vegan,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,1,False
+463,Soup,36,3/17/2025,384,Vegan,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,5,False
+464,Fish,27,3/20/2025,201,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,1,False
+465,Rice,32,3/19/2025,532,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,3,False
+466,Rice,6,3/30/2025,729,Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,0,True
+467,Dairy,7,3/28/2025,337,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-21,1,False
+468,Fruits,1,3/27/2025,258,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-22,0,True
+469,Vegetables,7,3/30/2025,388,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,1,False
+470,Salad,38,3/17/2025,435,Vegan,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,0,True
+471,Pasta,15,3/30/2025,637,Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-03,0,True
+472,Salad,21,3/20/2025,340,Non-Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,0,True
+473,Chicken,19,3/30/2025,528,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-28,0,True
+474,Rice,5,3/22/2025,215,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,2,False
+475,Pasta,13,3/26/2025,357,Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,2,False
+476,Fruits,2,3/28/2025,993,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-23,2,False
+477,Dairy,40,3/18/2025,262,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,0,True
+478,Soup,43,3/17/2025,928,Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,0,True
+479,Salad,2,3/18/2025,786,Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-16,3,False
+480,Pasta,25,3/24/2025,517,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,1,False
+481,Dairy,16,3/19/2025,705,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,1,False
+482,Salad,32,3/27/2025,912,Non-Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,0,True
+483,Vegetables,36,3/29/2025,933,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,1,False
+484,Bread,15,3/22/2025,133,Vegan,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,0,True
+485,Salad,50,3/18/2025,185,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-16,2,False
+486,Chicken,9,3/25/2025,550,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,5,False
+487,Fruits,43,3/18/2025,499,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,2,False
+488,Fish,22,3/19/2025,527,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,1,False
+489,Fish,39,3/25/2025,705,Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-23,1,False
+490,Salad,3,3/24/2025,563,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,0,True
+491,Fruits,23,3/25/2025,139,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-20,0,True
+492,Pasta,30,3/28/2025,295,Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-01,2,False
+493,Fish,26,3/30/2025,102,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,1,False
+494,Bread,41,3/24/2025,129,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,2,False
+495,Pasta,34,3/22/2025,494,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,1,False
+496,Chicken,22,3/28/2025,552,Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,2,False
+497,Dairy,48,3/27/2025,709,Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,0,True
+498,Rice,28,3/16/2025,507,Non-Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,1,False
+499,Salad,6,3/23/2025,154,Non-Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,1,False
+500,Pasta,14,3/30/2025,230,Vegan,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-03,1,False
+501,Chicken,27,3/24/2025,11,Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,0,True
+502,Dairy,40,3/19/2025,123,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,2,False
+503,Rice,40,3/29/2025,861,Non-Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,0,True
+504,Rice,28,3/30/2025,227,Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,2,False
+505,Pasta,12,3/22/2025,494,Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,3,False
+506,Fruits,37,3/29/2025,793,Non-Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-24,0,True
+507,Chicken,43,3/26/2025,968,Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-24,2,False
+508,Dairy,42,3/18/2025,176,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,2,False
+509,Dairy,18,3/17/2025,980,Non-Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,1,False
+510,Salad,33,3/28/2025,697,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,1,False
+511,Salad,25,3/27/2025,879,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,0,True
+512,Chicken,20,3/27/2025,911,Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,1,False
+513,Fruits,49,3/18/2025,255,Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,0,True
+514,Salad,20,3/24/2025,880,Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,0,True
+515,Dairy,10,3/27/2025,725,Vegan,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,2,False
+516,Fish,24,3/23/2025,846,Non-Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-21,0,True
+517,Dairy,4,3/26/2025,45,Vegan,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-19,1,False
+518,Fruits,46,3/22/2025,210,Vegan,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,1,False
+519,Pasta,43,3/26/2025,7,Non-Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,0,True
+520,Fish,23,3/25/2025,559,Non-Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-23,4,False
+521,Vegetables,23,3/17/2025,792,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,1,False
+522,Rice,7,3/22/2025,783,Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,1,False
+523,Salad,29,3/22/2025,351,Non-Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,1,False
+524,Soup,25,3/18/2025,387,Vegan,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,1,False
+525,Soup,30,3/16/2025,717,Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-11,1,False
+526,Rice,11,3/30/2025,883,Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,1,False
+527,Dairy,3,3/23/2025,674,Non-Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-16,0,True
+528,Chicken,6,3/27/2025,677,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,3,False
+529,Dairy,48,3/17/2025,901,Non-Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,2,False
+530,Soup,32,3/27/2025,583,Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-22,0,True
+531,Salad,42,3/17/2025,57,Vegan,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,2,False
+532,Bread,50,3/20/2025,550,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,1,False
+533,Fruits,25,3/17/2025,273,Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-12,0,True
+534,Vegetables,34,3/30/2025,223,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,2,False
+535,Fish,24,3/29/2025,668,Vegan,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,0,True
+536,Rice,13,3/19/2025,683,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-20,1,False
+537,Salad,9,3/17/2025,949,Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,0,True
+538,Dairy,18,3/29/2025,840,Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,2,False
+539,Vegetables,14,3/22/2025,161,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-18,0,True
+540,Soup,33,3/22/2025,31,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,1,False
+541,Vegetables,12,3/29/2025,549,Vegan,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,0,True
+542,Bread,7,3/26/2025,926,Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-23,0,True
+543,Fruits,9,3/26/2025,526,Vegan,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,1,False
+544,Soup,36,3/30/2025,551,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,2,False
+545,Pasta,23,3/29/2025,984,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,1,False
+546,Pasta,33,3/24/2025,116,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,0,True
+547,Chicken,26,3/23/2025,825,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-21,0,True
+548,Fish,26,3/19/2025,714,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,5,False
+549,Rice,34,3/23/2025,631,Non-Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,0,True
+550,Rice,16,3/29/2025,836,Vegan,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,1,False
+551,Chicken,4,3/26/2025,245,Vegan,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-24,1,False
+552,Dairy,44,3/21/2025,98,Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,0,True
+553,Salad,36,3/24/2025,93,Vegan,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,1,False
+554,Soup,31,3/20/2025,754,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-15,2,False
+555,Dairy,47,3/20/2025,371,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-13,1,False
+556,Fish,48,3/21/2025,938,Vegan,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-19,1,False
+557,Vegetables,20,3/30/2025,169,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,1,False
+558,Chicken,32,3/20/2025,267,Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,3,False
+559,Salad,18,3/22/2025,814,Vegan,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,1,False
+560,Fruits,41,3/18/2025,850,Non-Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,2,False
+561,Pasta,47,3/20/2025,861,Non-Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-23,0,True
+562,Dairy,3,3/30/2025,906,Vegan,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,1,False
+563,Pasta,37,3/19/2025,554,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-22,1,False
+564,Fish,29,3/28/2025,518,Non-Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-26,1,False
+565,Pasta,36,3/24/2025,41,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,2,False
+566,Fish,8,3/17/2025,328,Vegan,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-15,0,True
+567,Bread,3,3/28/2025,234,Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,0,True
+568,Fruits,11,3/29/2025,709,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-24,1,False
+569,Fish,20,3/25/2025,68,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-23,0,True
+570,Vegetables,8,3/16/2025,659,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-12,1,False
+571,Salad,39,3/18/2025,49,Non-Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-16,1,False
+572,Bread,46,3/22/2025,212,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,2,False
+573,Fish,40,3/30/2025,111,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,1,False
+574,Vegetables,17,3/29/2025,239,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,2,False
+575,Pasta,15,3/18/2025,88,Non-Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,0,True
+576,Salad,35,3/24/2025,786,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,0,True
+577,Bread,30,3/29/2025,161,Non-Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-26,1,False
+578,Salad,27,3/29/2025,285,Vegan,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,0,True
+579,Dairy,44,3/24/2025,885,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,3,False
+580,Rice,21,3/24/2025,497,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,1,False
+581,Salad,8,3/20/2025,656,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,0,True
+582,Soup,44,3/20/2025,501,Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-15,1,False
+583,Vegetables,44,3/23/2025,938,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,0,True
+584,Salad,16,3/30/2025,590,Non-Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-28,0,True
+585,Rice,3,3/26/2025,514,Vegetarian,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-27,1,False
+586,Vegetables,37,3/18/2025,54,Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-14,1,False
+587,Fruits,22,3/21/2025,192,Non-Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-16,0,True
+588,Dairy,31,3/27/2025,709,Non-Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,0,True
+589,Rice,49,3/20/2025,20,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,2,False
+590,Fruits,11,3/28/2025,56,Vegan,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-23,1,False
+591,Fruits,19,3/28/2025,154,Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-23,0,True
+592,Rice,13,3/23/2025,341,Vegan,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,1,False
+593,Soup,2,3/23/2025,515,Vegan,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,1,False
+594,Chicken,35,3/28/2025,140,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,2,False
+595,Salad,42,3/19/2025,358,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,0,True
+596,Fish,44,3/29/2025,158,Non-Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,2,False
+597,Dairy,12,3/20/2025,563,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-13,1,False
+598,Rice,19,3/27/2025,981,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-28,1,False
+599,Fruits,19,3/30/2025,232,Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-25,3,False
+600,Rice,39,3/24/2025,505,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,2,False
+601,Vegetables,9,3/27/2025,140,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,1,False
+602,Chicken,15,3/25/2025,913,Non-Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,2,False
+603,Rice,37,3/28/2025,858,Non-Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,1,False
+604,Pasta,47,3/27/2025,578,Vegan,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,0,True
+605,Vegetables,20,3/23/2025,429,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,0,True
+606,Pasta,36,3/22/2025,932,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,3,False
+607,Vegetables,23,3/20/2025,556,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-16,0,True
+608,Vegetables,27,3/28/2025,17,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-24,1,False
+609,Bread,38,3/23/2025,541,Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,3,False
+610,Pasta,13,3/30/2025,477,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-03,1,False
+611,Vegetables,40,3/30/2025,993,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-26,2,False
+612,Vegetables,45,3/17/2025,874,Non-Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,1,False
+613,Bread,42,3/20/2025,592,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,0,True
+614,Salad,43,3/16/2025,146,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-14,1,False
+615,Salad,11,3/23/2025,104,Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,3,False
+616,Fish,35,3/20/2025,735,Non-Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,2,False
+617,Soup,27,3/18/2025,507,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,0,True
+618,Soup,9,3/18/2025,929,Non-Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,0,True
+619,Pasta,46,3/29/2025,725,Vegan,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,1,False
+620,Chicken,7,3/20/2025,497,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,0,True
+621,Soup,23,3/21/2025,979,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+622,Fish,17,3/24/2025,857,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,3,False
+623,Salad,38,3/29/2025,37,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,2,False
+624,Fish,10,3/16/2025,475,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,2,False
+625,Rice,7,3/22/2025,632,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,1,False
+626,Salad,37,3/29/2025,274,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,2,False
+627,Vegetables,26,3/17/2025,890,Non-Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,1,False
+628,Fish,5,3/16/2025,758,Non-Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,0,True
+629,Bread,33,3/20/2025,694,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,1,False
+630,Bread,39,3/25/2025,478,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,0,True
+631,Pasta,49,3/30/2025,232,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-03,0,True
+632,Fruits,45,3/25/2025,850,Vegan,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-20,3,False
+633,Salad,19,3/28/2025,922,Vegan,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,2,False
+634,Bread,40,3/16/2025,205,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,1,False
+635,Pasta,18,3/26/2025,251,Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,1,False
+636,Fish,11,3/25/2025,687,Non-Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-23,3,False
+637,Chicken,49,3/30/2025,873,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-28,1,False
+638,Rice,12,3/21/2025,421,Non-Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-22,0,True
+639,Salad,5,3/20/2025,60,Non-Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,1,False
+640,Pasta,2,3/17/2025,422,Non-Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,2,False
+641,Bread,9,3/30/2025,692,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,1,False
+642,Chicken,38,3/29/2025,365,Non-Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-27,0,True
+643,Salad,8,3/23/2025,240,Vegan,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,1,False
+644,Bread,21,3/18/2025,42,Non-Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-15,1,False
+645,Soup,34,3/21/2025,643,Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+646,Fruits,44,3/17/2025,417,Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-12,0,True
+647,Rice,1,3/18/2025,184,Vegan,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-19,1,False
+648,Rice,42,3/23/2025,904,Non-Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,1,False
+649,Dairy,8,3/30/2025,806,Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,0,True
+650,Soup,40,3/16/2025,288,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-11,1,False
+651,Pasta,36,3/16/2025,72,Non-Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-19,1,False
+652,Fruits,44,3/23/2025,634,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-18,1,False
+653,Soup,50,3/25/2025,573,Non-Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-20,0,True
+654,Bread,2,3/26/2025,765,Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-23,1,False
+655,Salad,46,3/27/2025,491,Non-Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,1,False
+656,Bread,26,3/25/2025,432,Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,0,True
+657,Rice,14,3/28/2025,239,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,2,False
+658,Vegetables,4,3/26/2025,769,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-22,0,True
+659,Salad,4,3/27/2025,707,Non-Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,0,True
+660,Salad,42,3/17/2025,138,Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-15,1,False
+661,Bread,12,3/25/2025,906,Vegan,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,0,True
+662,Soup,47,3/30/2025,498,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,1,False
+663,Dairy,42,3/24/2025,315,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,2,False
+664,Bread,34,3/20/2025,327,Non-Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,1,False
+665,Pasta,7,3/18/2025,142,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,1,False
+666,Vegetables,47,3/21/2025,835,Non-Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-17,0,True
+667,Soup,30,3/21/2025,961,Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+668,Salad,48,3/20/2025,357,Non-Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,1,False
+669,Vegetables,14,3/27/2025,164,Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,1,False
+670,Salad,37,3/24/2025,289,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,3,False
+671,Salad,49,3/24/2025,498,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,1,False
+672,Bread,2,3/24/2025,555,Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,1,False
+673,Rice,28,3/20/2025,677,Vegan,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,2,False
+674,Vegetables,34,3/17/2025,518,Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,4,False
+675,Soup,25,3/26/2025,117,Vegan,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+676,Soup,15,3/23/2025,577,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,1,False
+677,Dairy,43,3/16/2025,672,Vegan,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-09,1,False
+678,Pasta,8,3/24/2025,177,Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-27,0,True
+679,Bread,24,3/24/2025,698,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-21,0,True
+680,Dairy,47,3/23/2025,499,Non-Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-16,1,False
+681,Bread,28,3/27/2025,616,Non-Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-24,1,False
+682,Pasta,30,3/25/2025,87,Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,2,False
+683,Soup,28,3/18/2025,726,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,2,False
+684,Rice,39,3/29/2025,221,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,2,False
+685,Rice,39,3/18/2025,332,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-19,1,False
+686,Salad,15,3/28/2025,707,Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,1,False
+687,Pasta,5,3/29/2025,326,Vegan,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,1,False
+688,Salad,6,3/22/2025,536,Vegan,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-20,0,True
+689,Pasta,34,3/21/2025,350,Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,1,False
+690,Fruits,43,3/16/2025,779,Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,2,False
+691,Rice,21,3/28/2025,65,Vegan,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,0,True
+692,Bread,8,3/17/2025,332,Non-Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,1,False
+693,Chicken,6,3/24/2025,563,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,0,True
+694,Bread,50,3/22/2025,995,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-19,1,False
+695,Fruits,17,3/23/2025,176,Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-18,2,False
+696,Rice,26,3/24/2025,752,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,4,False
+697,Chicken,42,3/21/2025,817,Vegan,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-19,1,False
+698,Rice,16,3/22/2025,872,Non-Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,0,True
+699,Salad,32,3/16/2025,777,Non-Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-14,1,False
+700,Dairy,10,3/17/2025,840,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,0,True
+701,Salad,33,3/19/2025,192,Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,1,False
+702,Bread,6,3/25/2025,806,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,0,True
+703,Salad,35,3/29/2025,784,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,1,False
+704,Chicken,43,3/27/2025,518,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,0,True
+705,Fruits,39,3/30/2025,199,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-25,2,False
+706,Dairy,45,3/22/2025,224,Non-Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-15,0,True
+707,Soup,29,3/22/2025,625,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,2,False
+708,Rice,17,3/22/2025,800,Vegan,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,1,False
+709,Chicken,15,3/20/2025,127,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,0,True
+710,Chicken,41,3/22/2025,970,Non-Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,0,True
+711,Pasta,25,3/17/2025,632,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,0,True
+712,Pasta,31,3/18/2025,263,Non-Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,0,True
+713,Fish,7,3/26/2025,108,Vegan,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-24,1,False
+714,Pasta,5,3/25/2025,928,Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,1,False
+715,Soup,21,3/23/2025,46,Non-Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,2,False
+716,Dairy,29,3/21/2025,237,Vegetarian,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,1,False
+717,Salad,40,3/16/2025,108,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-14,1,False
+718,Vegetables,45,3/28/2025,801,Non-Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-24,0,True
+719,Pasta,44,3/20/2025,701,Vegan,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-23,0,True
+720,Dairy,1,3/27/2025,849,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,1,False
+721,Vegetables,20,3/22/2025,342,Non-Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-18,1,False
+722,Soup,43,3/26/2025,306,Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+723,Pasta,2,3/25/2025,762,Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,1,False
+724,Dairy,44,3/18/2025,459,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,0,True
+725,Soup,47,3/30/2025,846,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,1,False
+726,Soup,27,3/22/2025,719,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,0,True
+727,Chicken,3,3/18/2025,285,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-16,1,False
+728,Dairy,28,3/28/2025,265,Vegetarian,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-21,1,False
+729,Rice,42,3/30/2025,253,Vegan,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,0,True
+730,Soup,15,3/19/2025,372,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,3,False
+731,Fruits,42,3/30/2025,324,Vegetarian,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-25,1,False
+732,Soup,29,3/18/2025,734,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-13,1,False
+733,Pasta,31,3/26/2025,736,Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,1,False
+734,Vegetables,5,3/27/2025,125,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-23,1,False
+735,Fish,2,3/19/2025,459,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,1,False
+736,Fruits,33,3/24/2025,792,Non-Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,0,True
+737,Fish,3,3/16/2025,930,Non-Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,0,True
+738,Fruits,5,3/24/2025,793,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,1,False
+739,Chicken,2,3/28/2025,186,Vegan,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,1,False
+740,Salad,6,3/24/2025,964,Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-22,0,True
+741,Fish,21,3/16/2025,776,Vegan,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,1,False
+742,Dairy,3,3/30/2025,483,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,0,True
+743,Chicken,46,3/29/2025,308,Vegan,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-27,3,False
+744,Fish,13,3/17/2025,456,Non-Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-15,3,False
+745,Fruits,34,3/18/2025,961,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,0,True
+746,Bread,31,3/30/2025,293,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-27,1,False
+747,Dairy,39,3/19/2025,238,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,1,False
+748,Soup,17,3/24/2025,472,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,1,False
+749,Salad,32,3/27/2025,140,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,1,False
+750,Bread,17,3/25/2025,613,Non-Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,0,True
+751,Chicken,18,3/25/2025,720,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,1,False
+752,Soup,12,3/17/2025,460,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,0,True
+753,Fruits,19,3/24/2025,182,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,0,True
+754,Dairy,37,3/30/2025,986,Non-Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,0,True
+755,Soup,4,3/17/2025,195,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-12,1,False
+756,Bread,5,3/19/2025,887,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,1,False
+757,Dairy,42,3/21/2025,282,Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,1,False
+758,Rice,4,3/26/2025,989,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-27,0,True
+759,Chicken,36,3/18/2025,779,Non-Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-16,0,True
+760,Dairy,28,3/26/2025,710,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-19,0,True
+761,Dairy,46,3/24/2025,217,Vegetarian,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,0,True
+762,Soup,4,3/23/2025,76,Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-18,2,False
+763,Fish,33,3/17/2025,846,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-15,1,False
+764,Vegetables,21,3/19/2025,9,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-15,1,False
+765,Soup,1,3/28/2025,161,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,2,False
+766,Chicken,17,3/24/2025,463,Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,1,False
+767,Salad,17,3/27/2025,952,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,1,False
+768,Soup,39,3/28/2025,200,Non-Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,0,True
+769,Chicken,27,3/25/2025,483,Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,1,False
+770,Dairy,30,3/30/2025,770,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,0,True
+771,Chicken,9,3/23/2025,551,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-21,2,False
+772,Salad,37,3/23/2025,609,Vegan,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,0,True
+773,Fish,40,3/20/2025,509,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,0,True
+774,Dairy,2,3/16/2025,788,Vegan,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-09,0,True
+775,Pasta,7,3/17/2025,204,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,1,False
+776,Chicken,33,3/24/2025,249,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,0,True
+777,Fruits,5,3/18/2025,709,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,1,False
+778,Dairy,7,3/21/2025,57,Non-Vegetarian,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-14,2,False
+779,Bread,43,3/27/2025,74,Vegan,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-24,0,True
+780,Dairy,48,3/17/2025,162,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,0,True
+781,Bread,45,3/23/2025,33,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,0,True
+782,Rice,49,3/28/2025,566,Non-Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,2,False
+783,Rice,4,3/20/2025,455,Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-21,0,True
+784,Bread,1,3/26/2025,335,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-23,1,False
+785,Bread,10,3/16/2025,678,Non-Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,0,True
+786,Rice,4,3/30/2025,959,Vegetarian,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,3,False
+787,Fish,48,3/24/2025,355,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-22,1,False
+788,Fish,26,3/30/2025,34,Vegan,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,1,False
+789,Chicken,10,3/26/2025,673,Vegan,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-24,0,True
+790,Chicken,2,3/21/2025,332,Vegan,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-19,1,False
+791,Soup,23,3/29/2025,152,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-24,2,False
+792,Chicken,15,3/17/2025,308,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-15,1,False
+793,Fruits,5,3/24/2025,824,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,0,True
+794,Fruits,21,3/27/2025,380,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-22,1,False
+795,Dairy,3,3/19/2025,911,Non-Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,1,False
+796,Pasta,8,3/27/2025,798,Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,0,True
+797,Dairy,40,3/27/2025,467,Vegan,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,4,False
+798,Fish,3,3/30/2025,413,Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,3,False
+799,Chicken,5,3/17/2025,764,Vegetarian,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-15,1,False
+800,Dairy,15,3/20/2025,193,Vegan,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-13,1,False
+801,Chicken,50,3/18/2025,609,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-16,2,False
+802,Soup,25,3/22/2025,62,Non-Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,0,True
+803,Chicken,13,3/27/2025,714,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,0,True
+804,Fruits,47,3/27/2025,16,Vegan,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-22,1,False
+805,Chicken,1,3/22/2025,235,Non-Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,1,False
+806,Soup,12,3/27/2025,388,Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-22,2,False
+807,Salad,35,3/19/2025,474,Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,2,False
+808,Dairy,7,3/23/2025,868,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-16,0,True
+809,Dairy,48,3/29/2025,292,Vegan,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,0,True
+810,Bread,34,3/16/2025,993,Vegan,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,1,False
+811,Salad,19,3/27/2025,513,Non-Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-25,1,False
+812,Bread,49,3/19/2025,471,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,2,False
+813,Fish,33,3/23/2025,610,Vegetarian,Breakfast,2025-03-23,20250323,2025-03-23,Sunday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-21,2,False
+814,Bread,18,3/17/2025,287,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,0,True
+815,Pasta,50,3/22/2025,157,Vegan,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,0,True
+816,Fruits,2,3/17/2025,965,Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-12,0,True
+817,Rice,23,3/28/2025,363,Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-29,0,True
+818,Fish,50,3/29/2025,248,Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,1,False
+819,Bread,35,3/28/2025,304,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-25,2,False
+820,Fruits,46,3/27/2025,753,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-22,2,False
+821,Chicken,9,3/24/2025,167,Non-Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-22,1,False
+822,Dairy,27,3/25/2025,237,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-18,3,False
+823,Chicken,27,3/21/2025,587,Vegan,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-19,1,False
+824,Bread,12,3/27/2025,993,Vegetarian,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-24,1,False
+825,Salad,25,3/25/2025,995,Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-23,1,False
+826,Bread,39,3/17/2025,50,Vegan,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,2,False
+827,Salad,3,3/23/2025,907,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,0,True
+828,Vegetables,21,3/24/2025,636,Non-Vegetarian,Breakfast,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-20,2,False
+829,Dairy,44,3/18/2025,262,Vegan,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,1,False
+830,Vegetables,3,3/25/2025,847,Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-21,0,True
+831,Pasta,24,3/22/2025,330,Non-Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-25,0,True
+832,Fish,19,3/16/2025,752,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,4,False
+833,Fruits,44,3/17/2025,146,Non-Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-12,1,False
+834,Pasta,43,3/18/2025,531,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,0,True
+835,Vegetables,17,3/29/2025,752,Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,0,True
+836,Salad,49,3/16/2025,685,Vegan,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-14,2,False
+837,Soup,50,3/24/2025,642,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,3,False
+838,Bread,38,3/29/2025,770,Vegetarian,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-26,0,True
+839,Chicken,6,3/17/2025,72,Vegan,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-15,2,False
+840,Dairy,43,3/16/2025,548,Vegan,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-09,1,False
+841,Chicken,15,3/25/2025,532,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,0,True
+842,Bread,40,3/21/2025,205,Vegan,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-18,0,True
+843,Fruits,46,3/24/2025,515,Vegetarian,Dinner,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,0,True
+844,Fish,46,3/29/2025,495,Non-Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,2,False
+845,Bread,14,3/20/2025,718,Non-Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,0,True
+846,Salad,34,3/19/2025,894,Vegan,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,0,True
+847,Pasta,29,3/21/2025,887,Vegan,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,0,True
+848,Dairy,32,3/25/2025,426,Non-Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-18,0,True
+849,Pasta,29,3/21/2025,563,Vegan,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-24,1,False
+850,Dairy,22,3/26/2025,67,Vegan,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-19,0,True
+851,Fruits,35,3/18/2025,516,Non-Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-13,2,False
+852,Vegetables,49,3/20/2025,363,Non-Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-16,1,False
+853,Rice,18,3/27/2025,841,Vegan,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-28,2,False
+854,Fish,33,3/22/2025,804,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-20,1,False
+855,Salad,28,3/25/2025,596,Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-23,2,False
+856,Rice,44,3/23/2025,501,Vegetarian,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,0,True
+857,Pasta,47,3/17/2025,97,Vegetarian,Dinner,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-20,0,True
+858,Fruits,13,3/22/2025,413,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,0,True
+859,Pasta,1,3/26/2025,319,Non-Vegetarian,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-29,0,True
+860,Fish,37,3/17/2025,934,Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-15,0,True
+861,Dairy,45,3/26/2025,937,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-19,4,False
+862,Dairy,4,3/19/2025,237,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-12,1,False
+863,Fruits,30,3/20/2025,57,Vegan,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-15,0,True
+864,Soup,11,3/28/2025,741,Vegetarian,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,1,False
+865,Fish,25,3/20/2025,837,Non-Vegetarian,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,1,False
+866,Fish,7,3/29/2025,169,Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-27,2,False
+867,Soup,1,3/21/2025,870,Vegetarian,Snacks,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+868,Soup,4,3/22/2025,504,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,0,True
+869,Fish,27,3/20/2025,40,Vegan,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,0,True
+870,Fish,3,3/30/2025,653,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,3,False
+871,Chicken,7,3/16/2025,875,Non-Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-14,0,True
+872,Vegetables,50,3/29/2025,717,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-25,0,True
+873,Rice,49,3/29/2025,712,Vegan,Lunch,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,1,False
+874,Bread,45,3/17/2025,655,Non-Vegetarian,Snacks,2025-03-17,20250317,2025-03-17,Monday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-14,0,True
+875,Bread,19,3/29/2025,721,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-26,1,False
+876,Salad,38,3/20/2025,78,Vegan,Snacks,2025-03-20,20250320,2025-03-20,Thursday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-18,0,True
+877,Chicken,8,3/20/2025,374,Non-Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,2,False
+878,Rice,23,3/29/2025,17,Non-Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-30,0,True
+879,Chicken,21,3/25/2025,778,Non-Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-23,2,False
+880,Soup,35,3/25/2025,954,Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-20,0,True
+881,Dairy,43,3/17/2025,655,Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-10,0,True
+882,Salad,43,3/23/2025,138,Vegan,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-21,4,False
+883,Bread,8,3/23/2025,857,Vegetarian,Lunch,2025-03-23,20250323,2025-03-23,Sunday,12,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-20,0,True
+884,Chicken,27,3/28/2025,371,Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,0,True
+885,Rice,44,3/22/2025,503,Vegan,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-23,0,True
+886,Bread,48,3/20/2025,423,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,4,False
+887,Soup,12,3/21/2025,825,Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,0,True
+888,Salad,6,3/25/2025,50,Non-Vegetarian,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-23,1,False
+889,Soup,21,3/16/2025,266,Vegan,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-11,0,True
+890,Chicken,40,3/28/2025,41,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-26,1,False
+891,Chicken,9,3/18/2025,539,Vegetarian,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-16,1,False
+892,Bread,42,3/19/2025,405,Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,2,False
+893,Salad,3,3/28/2025,46,Vegan,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-26,2,False
+894,Pasta,43,3/25/2025,310,Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,0,True
+895,Pasta,38,3/29/2025,888,Vegan,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,1,False
+896,Vegetables,32,3/18/2025,547,Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-14,2,False
+897,Chicken,5,3/20/2025,638,Non-Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-18,1,False
+898,Fish,28,3/27/2025,87,Non-Vegetarian,Breakfast,2025-03-27,20250327,2025-03-27,Thursday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-25,1,False
+899,Pasta,44,3/29/2025,5,Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-02,0,True
+900,Dairy,31,3/29/2025,732,Non-Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,1,False
+901,Vegetables,38,3/26/2025,183,Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-22,1,False
+902,Salad,34,3/30/2025,347,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-28,2,False
+903,Rice,25,3/30/2025,452,Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,1,False
+904,Chicken,40,3/22/2025,709,Vegetarian,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-20,2,False
+905,Bread,37,3/25/2025,2,Vegan,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-22,1,False
+906,Soup,17,3/30/2025,191,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-25,2,False
+907,Chicken,17,3/16/2025,175,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-14,0,True
+908,Rice,16,3/27/2025,463,Non-Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-28,0,True
+909,Fish,10,3/28/2025,831,Vegan,Snacks,2025-03-28,20250328,2025-03-28,Friday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-26,3,False
+910,Salad,37,3/19/2025,533,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,1,False
+911,Fish,5,3/21/2025,124,Vegetarian,Dinner,2025-03-21,20250321,2025-03-21,Friday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-19,2,False
+912,Dairy,6,3/28/2025,334,Non-Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-21,3,False
+913,Fruits,39,3/22/2025,962,Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,2,False
+914,Chicken,18,3/27/2025,995,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,0,True
+915,Vegetables,35,3/22/2025,198,Non-Vegetarian,Snacks,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-18,4,False
+916,Rice,47,3/16/2025,920,Non-Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,1,False
+917,Soup,15,3/28/2025,393,Vegan,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,2,False
+918,Dairy,8,3/29/2025,583,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,1,False
+919,Soup,35,3/26/2025,52,Non-Vegetarian,Dinner,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+920,Soup,2,3/19/2025,691,Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,2,False
+921,Chicken,6,3/26/2025,59,Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-24,2,False
+922,Soup,32,3/22/2025,312,Non-Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-17,1,False
+923,Fruits,42,3/24/2025,161,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-19,0,True
+924,Fish,3,3/20/2025,764,Vegetarian,Dinner,2025-03-20,20250320,2025-03-20,Thursday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-18,2,False
+925,Salad,12,3/26/2025,665,Non-Vegetarian,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-24,4,False
+926,Rice,41,3/16/2025,240,Vegetarian,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-17,2,False
+927,Fruits,39,3/26/2025,261,Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-21,0,True
+928,Bread,20,3/20/2025,852,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-17,1,False
+929,Bread,23,3/26/2025,181,Vegan,Lunch,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-23,2,False
+930,Chicken,33,3/18/2025,983,Vegan,Lunch,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-16,1,False
+931,Vegetables,49,3/23/2025,139,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,1,False
+932,Pasta,11,3/18/2025,857,Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,2,False
+933,Dairy,17,3/30/2025,478,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-23,1,False
+934,Salad,50,3/29/2025,951,Vegan,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,1,False
+935,Vegetables,24,3/25/2025,608,Vegetarian,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-21,2,False
+936,Chicken,32,3/30/2025,381,Non-Vegetarian,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-28,0,True
+937,Bread,18,3/27/2025,916,Non-Vegetarian,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-24,3,False
+938,Vegetables,7,3/22/2025,162,Vegan,Breakfast,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-18,1,False
+939,Rice,45,3/18/2025,983,Non-Vegetarian,Dinner,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-19,1,False
+940,Fish,36,3/27/2025,890,Vegan,Lunch,2025-03-27,20250327,2025-03-27,Thursday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-25,2,False
+941,Fish,1,3/16/2025,745,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,0,True
+942,Rice,44,3/30/2025,591,Vegan,Dinner,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-10-01,0,True
+943,Bread,13,3/19/2025,413,Vegan,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,1,False
+944,Vegetables,41,3/17/2025,807,Vegan,Breakfast,2025-03-17,20250317,2025-03-17,Monday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-13,0,True
+945,Vegetables,16,3/21/2025,351,Vegetarian,Breakfast,2025-03-21,20250321,2025-03-21,Friday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-17,3,False
+946,Vegetables,29,3/26/2025,146,Vegan,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-22,1,False
+947,Bread,29,3/19/2025,176,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,3,False
+948,Fruits,50,3/29/2025,421,Vegan,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-24,0,True
+949,Pasta,15,3/20/2025,632,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-23,2,False
+950,Pasta,3,3/27/2025,619,Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-30,2,False
+951,Vegetables,20,3/16/2025,118,Vegan,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-12,2,False
+952,Pasta,32,3/28/2025,82,Vegan,Dinner,2025-03-28,20250328,2025-03-28,Friday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-01,3,False
+953,Soup,2,3/29/2025,731,Vegetarian,Breakfast,2025-03-29,20250329,2025-03-29,Saturday,13,True,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-24,0,True
+954,Rice,36,3/25/2025,780,Vegan,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-26,1,False
+955,Soup,26,3/26/2025,276,Non-Vegetarian,Snacks,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-21,1,False
+956,Chicken,39,3/30/2025,626,Vegan,Snacks,2025-03-30,20250330,2025-03-30,Sunday,13,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-28,0,True
+957,Fish,39,3/22/2025,10,Vegan,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-20,0,True
+958,Soup,19,3/20/2025,794,Vegetarian,Lunch,2025-03-20,20250320,2025-03-20,Thursday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-15,2,False
+959,Pasta,26,3/18/2025,758,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-21,1,False
+960,Fish,46,3/27/2025,920,Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-25,0,True
+961,Soup,22,3/25/2025,66,Non-Vegetarian,Lunch,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-20,1,False
+962,Soup,13,3/28/2025,62,Vegetarian,Breakfast,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,2,False
+963,Fish,33,3/16/2025,827,Vegan,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-14,0,True
+964,Rice,46,3/25/2025,192,Vegan,Dinner,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-26,3,False
+965,Dairy,44,3/24/2025,791,Vegetarian,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-17,0,True
+966,Dairy,41,3/25/2025,705,Vegan,Snacks,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-18,0,True
+967,Fruits,34,3/16/2025,357,Vegan,Snacks,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,1,False
+968,Rice,45,3/17/2025,789,Non-Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-18,1,False
+969,Soup,50,3/21/2025,208,Non-Vegetarian,Lunch,2025-03-21,20250321,2025-03-21,Friday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-16,2,False
+970,Fruits,26,3/20/2025,62,Vegetarian,Breakfast,2025-03-20,20250320,2025-03-20,Thursday,12,False,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-15,1,False
+971,Fish,7,3/18/2025,751,Vegetarian,Snacks,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,1,False
+972,Vegetables,21,3/23/2025,984,Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-19,1,False
+973,Fruits,7,3/16/2025,519,Non-Vegetarian,Breakfast,2025-03-16,20250316,2025-03-16,Sunday,11,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-11,2,False
+974,Chicken,45,3/17/2025,393,Non-Vegetarian,Lunch,2025-03-17,20250317,2025-03-17,Monday,12,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-15,0,True
+975,Fish,48,3/19/2025,5,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-17,0,True
+976,Vegetables,41,3/19/2025,738,Non-Vegetarian,Lunch,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-15,0,True
+977,Vegetables,12,3/19/2025,514,Vegan,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-15,2,False
+978,Dairy,14,3/27/2025,743,Vegetarian,Snacks,2025-03-27,20250327,2025-03-27,Thursday,13,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-20,0,True
+979,Pasta,43,3/16/2025,584,Vegetarian,Lunch,2025-03-16,20250316,2025-03-16,Sunday,11,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-19,1,False
+980,Chicken,2,3/27/2025,876,Vegan,Dinner,2025-03-27,20250327,2025-03-27,Thursday,13,False,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-25,1,False
+981,Dairy,47,3/18/2025,999,Vegan,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-11,4,False
+982,Soup,36,3/19/2025,7,Vegetarian,Breakfast,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-14,0,True
+983,Fruits,43,3/22/2025,98,Vegetarian,Lunch,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,0,True
+984,Chicken,26,3/23/2025,234,Non-Vegetarian,Dinner,2025-03-23,20250323,2025-03-23,Sunday,12,True,Poultry,Meat & Seafood,CHILLED,2,1,180.0,144.0,0.2,True,2025-03-21,2,False
+985,Bread,31,3/16/2025,935,Vegetarian,Dinner,2025-03-16,20250316,2025-03-16,Sunday,11,True,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-13,1,False
+986,Rice,23,3/24/2025,14,Vegan,Snacks,2025-03-24,20250324,2025-03-24,Monday,13,False,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-25,0,True
+987,Dairy,6,3/29/2025,557,Vegetarian,Dinner,2025-03-29,20250329,2025-03-29,Saturday,13,True,Dairy & Chilled,Dairy & Eggs,CHILLED,7,2,55.0,45.1,0.18,True,2025-03-22,0,True
+988,Soup,44,3/24/2025,517,Vegan,Lunch,2025-03-24,20250324,2025-03-24,Monday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-19,1,False
+989,Bread,31,3/19/2025,557,Non-Vegetarian,Snacks,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Bakery,Bakery,FRESH,3,1,40.0,28.0,0.3,True,2025-03-16,1,False
+990,Pasta,11,3/25/2025,720,Vegetarian,Breakfast,2025-03-25,20250325,2025-03-25,Tuesday,13,False,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-06-28,1,False
+991,Vegetables,7,3/19/2025,432,Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Fresh Vegetables,Fruits & Vegetables,FRESH,4,1,35.0,26.25,0.25,True,2025-03-15,2,False
+992,Salad,25,3/26/2025,257,Vegan,Breakfast,2025-03-26,20250326,2025-03-26,Wednesday,13,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-24,1,False
+993,Soup,8,3/28/2025,470,Vegetarian,Lunch,2025-03-28,20250328,2025-03-28,Friday,13,False,Ready-to-Cook,Packaged Fresh,CHILLED,5,2,70.0,47.6,0.32,True,2025-03-23,0,True
+994,Salad,17,3/29/2025,37,Non-Vegetarian,Snacks,2025-03-29,20250329,2025-03-29,Saturday,13,True,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-27,0,True
+995,Rice,37,3/23/2025,868,Vegan,Snacks,2025-03-23,20250323,2025-03-23,Sunday,12,True,Staples - Rice,Staples,AMBIENT,180,30,65.0,57.2,0.12,False,2024-09-24,1,False
+996,Fish,15,3/30/2025,467,Vegan,Breakfast,2025-03-30,20250330,2025-03-30,Sunday,13,True,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-28,0,True
+997,Fish,22,3/18/2025,35,Vegetarian,Breakfast,2025-03-18,20250318,2025-03-18,Tuesday,12,False,Seafood,Meat & Seafood,CHILLED,2,1,220.0,167.2,0.24,True,2025-03-16,2,False
+998,Fruits,6,3/22/2025,444,Non-Vegetarian,Dinner,2025-03-22,20250322,2025-03-22,Saturday,12,True,Fresh Fruits,Fruits & Vegetables,FRESH,5,2,60.0,46.8,0.22,True,2025-03-17,1,False
+999,Pasta,15,3/30/2025,702,Non-Vegetarian,Lunch,2025-03-30,20250330,2025-03-30,Sunday,13,True,Staples - Pasta,Staples,AMBIENT,270,45,90.0,76.5,0.15,False,2024-07-03,1,False
+1000,Salad,18,3/19/2025,155,Non-Vegetarian,Dinner,2025-03-19,20250319,2025-03-19,Wednesday,12,False,Cut & Ready-to-Eat,Fruits & Vegetables,CHILLED,2,1,45.0,29.25,0.35,True,2025-03-17,0,True

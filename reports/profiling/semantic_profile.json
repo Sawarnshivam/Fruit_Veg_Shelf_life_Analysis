@@ -1,0 +1,139 @@
+{
+  "temporal_coverage": {
+    "claims": {
+      "min": "2025-03-01 00:09:00",
+      "max": "2025-03-21 06:12:00",
+      "span_days": 21,
+      "distinct_days": 21,
+      "unparsed": 0,
+      "format_mix": {
+        "%m-%d-%Y %H:%M": 567,
+        "%m/%d/%Y %H:%M": 433
+      }
+    },
+    "expiry": {
+      "min": "2025-03-16 00:00:00",
+      "max": "2025-03-30 00:00:00",
+      "span_days": 15,
+      "distinct_days": 15,
+      "unparsed": 0,
+      "format_mix": {
+        "%m/%d/%Y": 1000
+      }
+    }
+  },
+  "findings": [
+    {
+      "code": "SEM-01",
+      "severity": "CRITICAL",
+      "title": "Observation window too short for the requested time-series metrics",
+      "detail": "Order activity spans only 21 calendar days (2025-03-01 to 2025-03-21), across 21 distinct days. Expiry dates span 15 days (2025-03-16 to 2025-03-30).",
+      "metric": {
+        "claim_span_days": 21,
+        "expiry_span_days": 15
+      },
+      "implication": "A 30-day rolling demand metric would be undefined for most of the series, and month-over-month, year-over-year and seasonality indicators are not computable at all. Publishing them anyway would present noise as trend.",
+      "resolution": "Scope time-series KPIs to what the window supports: daily and 3/7-day rolling demand only. Build the 14/30-day windows into the code path so they populate when more history arrives, but surface them as 'insufficient history' rather than as zero. Seasonality is reported as a documented limitation, not a chart."
+    },
+    {
+      "code": "SEM-06",
+      "severity": "CRITICAL",
+      "title": "Orders carry no quantity - fulfilled volume is not directly observable",
+      "detail": "claims_data.csv records that an order happened (1000 rows) but not how much was ordered. food_listings_data.csv holds Quantity at the batch level only.",
+      "metric": {
+        "claims_columns": [
+          "Claim_ID",
+          "Food_ID",
+          "Receiver_ID",
+          "Status",
+          "Timestamp"
+        ],
+        "has_claim_quantity": false
+      },
+      "implication": "Fill Rate, Inventory Turnover, Inventory Remaining, Revenue and Waste Cost all require a fulfilled quantity. Without an explicit allocation rule, every one of those KPIs is undefined.",
+      "resolution": "Adopt a declared allocation rule: batch Quantity is divided evenly across the claims raised against that batch, with completed claims consuming stock and cancelled claims releasing it. The rule is implemented in one place, versioned as assumption A-16, and shown on the dashboard so no consumer mistakes it for a measured value."
+    },
+    {
+      "code": "SEM-07",
+      "severity": "CRITICAL",
+      "title": "No price, cost or margin data exists in the source",
+      "detail": "None of the four tables carries a monetary column, yet the brief requires Estimated Revenue, Estimated Waste Cost and Estimated Lost Revenue.",
+      "metric": {
+        "monetary_columns_found": 0
+      },
+      "implication": "Every financial KPI is a modelled figure, not a measured one. Presenting modelled rupees as actuals would be the single most damaging error this project could make.",
+      "resolution": "Maintain an explicit, externally-visible price master keyed on category (freshiq.config.settings.CATEGORY_SPECS, assumptions A-04/A-05). Prefix every derived monetary field with 'Estimated' and repeat the caveat in the dashboard footer."
+    },
+    {
+      "code": "SEM-02",
+      "severity": "HIGH",
+      "title": "Order timestamps arrive in mixed date formats",
+      "detail": "claims.Timestamp mixes %m-%d-%Y %H:%M (567 rows), %m/%d/%Y %H:%M (433 rows).",
+      "metric": {
+        "%m-%d-%Y %H:%M": 567,
+        "%m/%d/%Y %H:%M": 433
+      },
+      "implication": "Any loader that relies on type inference will parse part of the column as month-first and part as day-first, silently relocating orders by up to eleven months.",
+      "resolution": "Parse against an explicit ordered format list and assert a zero unparsed count. Both observed formats are month-first, confirmed by the presence of values with a day component above 12 in the second position."
+    },
+    {
+      "code": "SEM-04",
+      "severity": "HIGH",
+      "title": "Orders raised against stock that had already expired",
+      "detail": "38 of 1000 orders (3.8%) carry a timestamp after the expiry date of the batch they reference, by up to 5 days. Status split: {'Cancelled': 16, 'Pending': 12, 'Completed': 10}.",
+      "metric": {
+        "violation_count": 38,
+        "violation_pct": 3.8,
+        "max_days_past_expiry": 5,
+        "by_status": {
+          "Cancelled": 16,
+          "Pending": 12,
+          "Completed": 10
+        }
+      },
+      "implication": "Either expired stock is reaching customers - a food-safety and quality-cost exposure - or the two date columns are recorded against different clocks. Both readings change the waste and quality KPIs materially, so the ambiguity cannot be ignored.",
+      "resolution": "Retain the rows, flag them with an explicit `Is_Post_Expiry_Order` indicator, and exclude them from freshness-at-fulfilment averages while reporting them as a named quality-leakage KPI. Never silently drop them: the count is itself the business finding."
+    },
+    {
+      "code": "SEM-08",
+      "severity": "HIGH",
+      "title": "No intake date - inventory age and days-on-hand are not directly observable",
+      "detail": "food_listings_data.csv records Expiry_Date but no goods-receipt or listing date, so the age of a batch cannot be measured.",
+      "metric": {
+        "has_intake_date": false
+      },
+      "implication": "Inventory Age, Days on Hand and Freshness Score have no anchor.",
+      "resolution": "Derive intake as Expiry_Date minus the category shelf life (assumption A-02), which makes shelf life the single lever controlling the whole age family and keeps it reviewable."
+    },
+    {
+      "code": "SEM-09",
+      "severity": "HIGH",
+      "title": "Geography does not reconcile between supply and demand",
+      "detail": "Provider city and listing location agree on every row, but receiver cities overlap provider cities on only a small fraction of records, and cities are near-unique across the master data.",
+      "metric": {
+        "note": "quantified in the relationship section"
+      },
+      "implication": "Orders appear to be fulfilled across cities, which is impossible in a ten-minute delivery model, and city is too granular to group on (roughly one city per supplier).",
+      "resolution": "Treat the supply side as the geographic source of truth and derive a Dark Store / Zone / Region hierarchy from provider city via a deterministic hash-based assignment (assumption A-17). Receiver city is retained as a descriptive attribute only and is never used as a fulfilment location."
+    },
+    {
+      "code": "SEM-05",
+      "severity": "INFO",
+      "title": "A third of inventory batches attract no order at all",
+      "detail": "353 of 1000 listings (35.3%) are never referenced by any claim, representing 9,160 units of unsold stock.",
+      "metric": {
+        "unclaimed_listings": 353,
+        "unclaimed_pct": 35.3,
+        "unclaimed_units": 9160
+      },
+      "implication": "This is not a data defect - it is the core business problem the platform exists to measure. It becomes the denominator of the waste rate and the primary driver of Estimated Waste Cost.",
+      "resolution": "Model as dead stock rather than as missing data. Every one of these rows is a real observation of demand failure."
+    }
+  ],
+  "severity_counts": {
+    "CRITICAL": 3,
+    "HIGH": 4,
+    "MEDIUM": 0,
+    "INFO": 1
+  }
+}

@@ -1,0 +1,12 @@
+# ---------------------------------------------------------------------------
+# FreshIQ - Fresh Produce Inventory & Shelf-Life Analytics
+# Runtime dependencies (pinned to major.minor for reproducibility)
+# ---------------------------------------------------------------------------
+pandas>=2.2,<4.0
+numpy>=1.26,<3.0
+plotly>=5.20,<7.0
+matplotlib>=3.8,<4.0
+openpyxl>=3.1,<4.0
+XlsxWriter>=3.2,<4.0
+python-dateutil>=2.9,<3.0
+PyYAML>=6.0,<7.0

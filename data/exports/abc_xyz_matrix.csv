@@ -1,0 +1,6 @@
+ABC_XYZ_Class,Categories,Category_List,Batches,Units_Held,Estimated_Revenue,Estimated_Waste_Cost,Avg_Safety_Stock,Planning_Strategy
+AY,5,"Poultry, Ready-to-Cook, Seafood, Staples - Pasta, Staples - Rice",522,12983,291206.5,302117.48,106.9,"Plan actively - high value, moderate volatility. Moderate buffer."
+BY,2,"Bakery, Cut & Ready-to-Eat",203,5491,57962.51,46336.33,91.3,"Review monthly - mid value, some volatility."
+BX,1,Dairy & Chilled,103,2765,28357.08,36542.28,61.1,Automate - steady mid-value. Reorder-point driven.
+CX,1,Fresh Vegetables,91,2342,21102.08,14555.619999999999,44.3,"Automate fully - low value, predictable. Do not spend planner time here."
+CY,1,Fresh Fruits,81,2213,16580.0,26941.2,72.6,"Minimise handling - low value, some volatility."

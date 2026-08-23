@@ -1,0 +1,35 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Logs (runtime artefacts, not source)
+logs/*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Excel / Power BI lock & temp files
+~$*.xlsx
+~$*.xlsm
+*.pbix.tmp
+
+# Large binary Power BI artefacts are tracked deliberately; temp ones are not
+*.pbi.bak
+
+# Built analytical database - regenerate with `make database`
+data/freshiq.db

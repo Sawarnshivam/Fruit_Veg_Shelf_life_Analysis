@@ -1,0 +1,55 @@
+rule_id,table,column,rule,rows_in,rows_affected,rows_out,assumption_id,note
+C-01,providers,Provider_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-03,providers,Name,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,providers,Type,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,providers,City,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,providers,Contact,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-04,providers,Address,Collapse embedded newlines to single line,1000,1000,1000,-,Original retained in Address_Original
+C-05,providers,Contact,"Normalise phone to digits, split extension, flag validity",1000,919,1000,-,1000 input formats reduced to digit strings; 47 fail the 10-15 digit plausibility check
+C-09,providers,Type,Map to Sourcing_Model,1000,1000,1000,A-06,"4 archetypes: Bulk Kitchen Vendor, Local Kirana Partner, Modern Trade Partner, Prepared-Food Vendor"
+C-12,providers,City,Derive Region / Zone / Dark_Store hierarchy,1000,1000,1000,A-17,"963 cities mapped to 64 dark stores, 16 zones, 4 regions. Deterministic (hashlib), reproducible across runs."
+C-01,providers,Type,Convert to category dtype,1000,1000,1000,-,4 distinct levels
+C-01,providers,Sourcing_Model,Convert to category dtype,1000,1000,1000,-,4 distinct levels
+C-01,receivers,Receiver_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-03,receivers,Name,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,receivers,Type,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,receivers,City,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,receivers,Contact,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-05,receivers,Contact,"Normalise phone to digits, split extension, flag validity",1000,912,1000,-,1000 input formats reduced to digit strings; 0 fail the 10-15 digit plausibility check
+C-09,receivers,Type,Map to Demand_Archetype,1000,1000,1000,A-06,"4 archetypes: Community Bulk Buyer, Dark Store Replenishment, Institutional Bulk Buyer, Retail Consumer"
+C-12,receivers,City,Rename City to Stated_City,1000,1000,1000,A-17,Renamed to signal it is descriptive only. Supply-side geography is authoritative; this column is never a fulfilment location.
+C-01,receivers,Type,Convert to category dtype,1000,1000,1000,-,4 distinct levels
+C-01,receivers,Demand_Archetype,Convert to category dtype,1000,1000,1000,-,4 distinct levels
+C-01,food_listings,Food_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-01,food_listings,Quantity,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-01,food_listings,Provider_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-03,food_listings,Food_Name,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,food_listings,Provider_Type,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,food_listings,Location,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,food_listings,Food_Type,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-03,food_listings,Meal_Type,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-02,food_listings,Expiry_Date,Parse to datetime against explicit formats,1000,1000,1000,-,0 unparsed. Format mix - %m/%d/%Y: 1000 rows
+C-02,food_listings,Expiry_Date,Rename raw string column to Expiry_Date_Raw,1000,1000,1000,-,Raw text retained for traceability; Expiry_Date is now the typed calendar date derived from it.
+C-02,food_listings,Expiry_Date_Parsed,"Derive calendar parts (Expiry_Date_Key, day, week, weekend)",1000,1000,1000,-,Range 2025-03-16 to 2025-03-30
+C-06,food_listings,Provider_Type,Drop denormalised copy of Type,1000,1000,1000,-,Re-verified at runtime: 0 mismatches over 1000 rows. Sourced via join instead.
+C-06,food_listings,Location,Drop denormalised copy of City,1000,1000,1000,-,Re-verified at runtime: 0 mismatches over 1000 rows. Sourced via join instead.
+C-07,food_listings,Food_Name,"Join category taxonomy, shelf life and price master",1000,1000,1000,"A-01, A-02, A-04, A-05","10 categories mapped to department, temperature regime, shelf life and price"
+C-08,food_listings,Intake_Date,Derive Intake_Date = Expiry_Date - Shelf_Life_Days,1000,1000,1000,A-02b,"Range 2024-06-19 to 2025-03-28. Derived, not observed."
+C-01,food_listings,Food_Name,Convert to category dtype,1000,1000,1000,-,10 distinct levels
+C-01,food_listings,Category,Convert to category dtype,1000,1000,1000,-,10 distinct levels
+C-01,food_listings,Department,Convert to category dtype,1000,1000,1000,-,6 distinct levels
+C-01,food_listings,Temperature_Regime,Convert to category dtype,1000,1000,1000,-,3 distinct levels
+C-01,food_listings,Food_Type,Convert to category dtype,1000,1000,1000,-,3 distinct levels
+C-01,food_listings,Meal_Type,Convert to category dtype,1000,1000,1000,-,4 distinct levels
+C-01,claims,Claim_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-01,claims,Food_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-01,claims,Receiver_ID,Coerce to Int64,1000,1000,1000,-,All values parsed
+C-03,claims,Status,Strip leading/trailing whitespace,1000,0,1000,-,No defects found
+C-02,claims,Timestamp,Parse to datetime against explicit formats,1000,1000,1000,-,0 unparsed. Format mix - %m-%d-%Y %H:%M: 567 rows; %m/%d/%Y %H:%M: 433 rows
+C-02,claims,Order_Timestamp,"Derive calendar parts (Order_Date_Key, day, week, weekend)",1000,1000,1000,-,Range 2025-03-01 to 2025-03-21
+C-10,claims,Status,Derive Is_Fulfilled / Is_Lost / Is_Open,1000,1000,1000,A-06,"339 fulfilled, 336 lost, 325 open"
+C-01,claims,Status,Convert to category dtype,1000,1000,1000,-,3 distinct levels
+C-11,claims,Is_Post_Expiry_Order,Flag orders raised against already-expired stock,1000,38,1000,SEM-04,38 orders up to 5 days past expiry. Retained and flagged - the count is the business finding.
+C-11,food_listings,Is_Dead_Stock,Flag batches with no orders against them,1000,353,1000,SEM-05,"353 batches (35.3%) holding 9,160 units. The core waste signal, not a data defect."
+C-11,providers,Is_Inactive_Supplier,Flag unreferenced providers records,1000,363,1000,-,363 of 1000 (36.3%) never referenced
+C-11,receivers,Is_Dormant_Customer,Flag unreferenced receivers records,1000,376,1000,-,376 of 1000 (37.6%) never referenced

@@ -1,0 +1,5 @@
+Waste_Pattern,Batches,Units_Remaining,Estimated_Waste_Cost,Estimated_At_Risk,Pct_Of_Batches
+"Partly sold, expired with stock left",233,4157.166666666667,241680.11000000002,0.0,23.3
+"Never ordered, now expired",106,2787.0,184812.8,0.0,10.6
+"Never ordered, still in date",247,6373.0,0.0,143460.4,24.7
+"Partly sold, still in date",414,7178.533333333334,0.0,203717.67,41.4

@@ -1,0 +1,251 @@
+Provider_ID,Name,Type,Sourcing_Model,Region,Zone,Dark_Store,Batch_Count,Total_Quantity,Total_Fulfilled,Dead_Stock_Batches,Sell_Through_Pct,Waste_Rate_Pct,Mean_Freshness,Estimated_Revenue,Estimated_Waste_Cost,Provider_Quality_Score,Supplier_Rank,Supplier_Tier
+601,Owens-Johnson,Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-04,1,11,11.0,0,100.0,0.0,100.0,440.0,0.0,100.0,1,Strategic partner
+404,Schmidt Ltd,Restaurant,Prepared-Food Vendor,West,West-Z2,DS-West-Z2-03,1,50,50.0,0,100.0,0.0,100.0,2000.0,0.0,100.0,1,Strategic partner
+595,Knox and Sons,Grocery Store,Local Kirana Partner,East,East-Z4,DS-East-Z4-04,1,36,36.0,0,100.0,0.0,100.0,2520.0,0.0,100.0,1,Strategic partner
+396,Chase-Gross,Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-03,1,3,3.0,0,100.0,0.0,100.0,120.0,0.0,100.0,1,Strategic partner
+355,Bowman LLC,Restaurant,Prepared-Food Vendor,East,East-Z2,DS-East-Z2-04,1,48,48.0,0,100.0,0.0,100.0,10560.0,0.0,100.0,1,Strategic partner
+765,Wong-Wilson,Grocery Store,Local Kirana Partner,West,West-Z2,DS-West-Z2-02,1,2,2.0,0,100.0,0.0,100.0,80.0,0.0,100.0,1,Strategic partner
+265,Simmons-Mcdaniel,Catering Service,Bulk Kitchen Vendor,East,East-Z1,DS-East-Z1-03,1,28,28.0,0,100.0,0.0,100.0,1540.0,0.0,100.0,1,Strategic partner
+304,Douglas-Colon,Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-02,1,35,35.0,0,100.0,0.0,100.0,1400.0,0.0,100.0,1,Strategic partner
+784,"Wolfe, Hull and Richardson",Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-01,1,35,35.0,0,100.0,0.0,100.0,1575.0,0.0,100.0,1,Strategic partner
+164,Yu-Rodriguez,Grocery Store,Local Kirana Partner,East,East-Z4,DS-East-Z4-02,1,14,14.0,0,100.0,0.0,100.0,490.0,0.0,100.0,1,Strategic partner
+274,Shields-Moore,Supermarket,Modern Trade Partner,North,North-Z3,DS-North-Z3-03,1,37,37.0,0,100.0,0.0,100.0,1665.0,0.0,100.0,1,Strategic partner
+321,Williams-Boyle,Restaurant,Prepared-Food Vendor,West,West-Z1,DS-West-Z1-03,1,40,40.0,0,100.0,0.0,100.0,1600.0,0.0,100.0,1,Strategic partner
+916,Davis and Sons,Catering Service,Bulk Kitchen Vendor,East,East-Z3,DS-East-Z3-03,1,18,18.0,0,100.0,0.0,100.0,720.0,0.0,100.0,1,Strategic partner
+245,Williams and Sons,Restaurant,Prepared-Food Vendor,North,North-Z3,DS-North-Z3-03,1,4,4.0,0,100.0,0.0,100.0,720.0,0.0,100.0,1,Strategic partner
+167,Thompson-Turner,Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-03,1,9,9.0,0,100.0,0.0,100.0,1620.0,0.0,100.0,1,Strategic partner
+730,Arroyo-Henderson,Supermarket,Modern Trade Partner,South,South-Z4,DS-South-Z4-03,1,15,15.0,0,100.0,0.0,100.0,675.0,0.0,100.0,1,Strategic partner
+990,Jones PLC,Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-03,1,17,17.0,0,100.0,0.0,100.0,1020.0,0.0,100.0,1,Strategic partner
+952,"Harris, Mcdonald and Taylor",Grocery Store,Local Kirana Partner,West,West-Z4,DS-West-Z4-02,1,17,17.0,0,100.0,0.0,100.0,765.0,0.0,100.0,1,Strategic partner
+951,"Hodge, Lee and Washington",Grocery Store,Local Kirana Partner,South,South-Z4,DS-South-Z4-02,1,50,50.0,0,100.0,0.0,100.0,2250.0,0.0,100.0,1,Strategic partner
+63,"Fuller, Vincent and Fernandez",Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-03,1,47,47.0,0,100.0,0.0,100.0,8460.0,0.0,100.0,1,Strategic partner
+849,Brown and Sons,Supermarket,Modern Trade Partner,North,North-Z2,DS-North-Z2-03,1,1,1.0,0,100.0,0.0,85.71,55.0,0.0,97.86,21,Strategic partner
+636,Carroll-Stanley,Grocery Store,Local Kirana Partner,West,West-Z3,DS-West-Z3-04,1,21,21.0,0,100.0,0.0,75.0,735.0,0.0,96.25,22,Strategic partner
+45,"Butler, Kennedy and Cowan",Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-02,1,4,4.0,0,100.0,0.0,71.43,220.0,0.0,95.71,23,Strategic partner
+66,Lambert-Wilson,Restaurant,Prepared-Food Vendor,West,West-Z2,DS-West-Z2-01,2,57,57.0,0,100.0,0.0,70.0,3990.0,0.0,95.5,24,Strategic partner
+811,Hall-Barnett,Grocery Store,Local Kirana Partner,North,North-Z2,DS-North-Z2-03,1,6,6.0,0,100.0,0.0,66.67,240.0,0.0,95.0,25,Strategic partner
+606,"Freeman, Decker and Johnson",Grocery Store,Local Kirana Partner,East,East-Z4,DS-East-Z4-02,1,5,5.0,0,100.0,0.0,50.0,900.0,0.0,92.5,26,Strategic partner
+804,Jackson Ltd,Restaurant,Prepared-Food Vendor,North,North-Z1,DS-North-Z1-04,1,33,33.0,0,100.0,0.0,50.0,7260.0,0.0,92.5,26,Strategic partner
+508,"Goodwin, Acosta and Chan",Restaurant,Prepared-Food Vendor,South,South-Z3,DS-South-Z3-04,1,13,13.0,0,100.0,0.0,50.0,585.0,0.0,92.5,26,Strategic partner
+814,"Scott, Lopez and Baldwin",Grocery Store,Local Kirana Partner,West,West-Z2,DS-West-Z2-03,1,18,18.0,0,100.0,0.0,50.0,810.0,0.0,92.5,26,Strategic partner
+570,"Jones, Calderon and Finley",Supermarket,Modern Trade Partner,South,South-Z3,DS-South-Z3-04,1,32,32.0,0,100.0,0.0,40.0,2240.0,0.0,91.0,30,Strategic partner
+984,Gamble-Davis,Catering Service,Bulk Kitchen Vendor,East,East-Z1,DS-East-Z1-02,2,44,44.0,0,100.0,0.0,26.48,2805.0,0.0,88.97,31,Strategic partner
+342,Smith Inc,Catering Service,Bulk Kitchen Vendor,East,East-Z3,DS-East-Z3-01,1,20,20.0,0,100.0,0.0,25.0,700.0,0.0,88.75,32,Strategic partner
+444,"King, Schneider and Banks",Restaurant,Prepared-Food Vendor,West,West-Z2,DS-West-Z2-01,1,6,6.0,0,100.0,0.0,20.0,360.0,0.0,88.0,33,Strategic partner
+834,Bruce Inc,Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-02,2,63,63.0,0,100.0,0.0,7.145,4050.0,0.0,86.07,34,Strategic partner
+452,"Roberson, Marquez and Mcdowell",Supermarket,Modern Trade Partner,West,West-Z2,DS-West-Z2-04,1,25,25.0,0,100.0,0.0,5.0,1625.0,0.0,85.75,35,Strategic partner
+227,Morse-Hoffman,Grocery Store,Local Kirana Partner,North,North-Z1,DS-North-Z1-01,1,28,28.0,0,100.0,0.0,5.0,1820.0,0.0,85.75,35,Strategic partner
+712,Payne Inc,Restaurant,Prepared-Food Vendor,North,North-Z1,DS-North-Z1-04,1,49,49.0,0,100.0,0.0,4.44,3185.0,0.0,85.67,37,Strategic partner
+576,Townsend Inc,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-01,1,25,25.0,0,100.0,0.0,2.59,2250.0,0.0,85.39,38,Strategic partner
+453,Moore LLC,Grocery Store,Local Kirana Partner,East,East-Z3,DS-East-Z3-02,1,21,21.0,0,100.0,0.0,1.67,1365.0,0.0,85.25,39,Strategic partner
+958,Patel Ltd,Restaurant,Prepared-Food Vendor,North,North-Z2,DS-North-Z2-01,1,31,31.0,0,100.0,0.0,1.67,2015.0,0.0,85.25,39,Strategic partner
+762,Simmons Group,Restaurant,Prepared-Food Vendor,North,North-Z1,DS-North-Z1-02,1,2,2.0,0,100.0,0.0,1.48,180.0,0.0,85.22,41,Strategic partner
+356,Espinoza PLC,Supermarket,Modern Trade Partner,East,East-Z2,DS-East-Z2-02,1,28,28.0,0,100.0,0.0,1.11,1820.0,0.0,85.17,42,Strategic partner
+120,Burns-Davis,Restaurant,Prepared-Food Vendor,South,South-Z4,DS-South-Z4-04,1,19,19.0,0,100.0,0.0,1.11,1710.0,0.0,85.17,42,Strategic partner
+213,"Anderson, Robinson and Phillips",Grocery Store,Local Kirana Partner,West,West-Z3,DS-West-Z3-01,1,2,2.0,0,100.0,0.0,0.56,130.0,0.0,85.08,44,Strategic partner
+9,Nguyen Inc,Supermarket,Modern Trade Partner,West,West-Z4,DS-West-Z4-04,1,21,21.0,0,100.0,0.0,0.0,735.0,0.0,85.0,45,Strategic partner
+948,House-Bates,Supermarket,Modern Trade Partner,South,South-Z3,DS-South-Z3-04,1,7,7.0,0,100.0,0.0,0.0,315.0,0.0,85.0,45,Strategic partner
+48,Conway-Barr,Restaurant,Prepared-Food Vendor,South,South-Z4,DS-South-Z4-03,1,5,5.0,0,100.0,0.0,0.0,900.0,0.0,85.0,45,Strategic partner
+110,Figueroa-Soto,Grocery Store,Local Kirana Partner,West,West-Z2,DS-West-Z2-03,1,43,43.0,0,100.0,0.0,0.0,1720.0,0.0,85.0,45,Strategic partner
+935,Frazier-Sanders,Grocery Store,Local Kirana Partner,South,South-Z1,DS-South-Z1-03,1,31,31.0,0,100.0,0.0,0.0,1240.0,0.0,85.0,45,Strategic partner
+204,Lyons Inc,Supermarket,Modern Trade Partner,East,East-Z3,DS-East-Z3-02,1,7,7.0,0,100.0,0.0,0.0,630.0,0.0,85.0,45,Strategic partner
+761,"Abbott, Brooks and Moreno",Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-01,1,47,47.0,0,100.0,0.0,0.0,2115.0,0.0,85.0,45,Strategic partner
+84,Atkins Group,Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-01,1,46,46.0,0,100.0,0.0,0.0,2530.0,0.0,85.0,45,Strategic partner
+866,Jones-Patterson,Grocery Store,Local Kirana Partner,East,East-Z1,DS-East-Z1-01,1,22,22.0,0,100.0,0.0,0.0,1210.0,0.0,85.0,45,Strategic partner
+142,"Myers, Kelley and Riley",Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-02,1,7,7.0,0,100.0,0.0,0.0,630.0,0.0,85.0,45,Strategic partner
+511,Mitchell PLC,Grocery Store,Local Kirana Partner,West,West-Z4,DS-West-Z4-04,1,10,10.0,0,100.0,0.0,0.0,900.0,0.0,85.0,45,Strategic partner
+516,"Raymond, Kelly and Yates",Catering Service,Bulk Kitchen Vendor,North,North-Z4,DS-North-Z4-03,1,35,35.0,0,100.0,0.0,0.0,2100.0,0.0,85.0,45,Strategic partner
+112,"Webb, Graves and Harrison",Restaurant,Prepared-Food Vendor,South,South-Z2,DS-South-Z2-03,1,15,15.0,0,100.0,0.0,0.0,1350.0,0.0,85.0,45,Strategic partner
+726,Hancock-Jackson,Supermarket,Modern Trade Partner,West,West-Z1,DS-West-Z1-02,2,33,33.0,0,100.0,0.0,0.0,2235.0,0.0,85.0,45,Strategic partner
+582,Wilkerson and Sons,Grocery Store,Local Kirana Partner,East,East-Z1,DS-East-Z1-02,1,42,42.0,0,100.0,0.0,0.0,2940.0,0.0,85.0,45,Strategic partner
+647,Hayes Inc,Restaurant,Prepared-Food Vendor,South,South-Z4,DS-South-Z4-01,1,22,22.0,0,100.0,0.0,0.0,770.0,0.0,85.0,45,Strategic partner
+795,Rollins-Mclaughlin,Catering Service,Bulk Kitchen Vendor,South,South-Z2,DS-South-Z2-01,1,28,28.0,0,100.0,0.0,0.0,1820.0,0.0,85.0,45,Strategic partner
+650,Pugh Group,Restaurant,Prepared-Food Vendor,South,South-Z3,DS-South-Z3-04,1,16,16.0,0,100.0,0.0,0.0,1440.0,0.0,85.0,45,Strategic partner
+676,Osborne LLC,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-04,1,24,24.0,0,100.0,0.0,0.0,1320.0,0.0,85.0,45,Strategic partner
+193,"Chung, Morris and Craig",Restaurant,Prepared-Food Vendor,North,North-Z4,DS-North-Z4-02,1,15,15.0,0,100.0,0.0,0.0,825.0,0.0,85.0,45,Strategic partner
+252,Blair LLC,Grocery Store,Local Kirana Partner,North,North-Z4,DS-North-Z4-02,1,39,39.0,0,100.0,0.0,0.0,2535.0,0.0,85.0,45,Strategic partner
+39,Fernandez-Bridges,Supermarket,Modern Trade Partner,West,West-Z4,DS-West-Z4-04,2,10,9.0,0,90.0,0.0,50.0,360.0,57.2,82.33,66,Strategic partner
+692,"Rocha, Johnson and Dunlap",Supermarket,Modern Trade Partner,North,North-Z3,DS-North-Z3-02,2,40,31.0,0,77.5,0.0,100.0,1085.0,0.0,82.12,67,Strategic partner
+104,Jackson LLC,Catering Service,Bulk Kitchen Vendor,South,South-Z1,DS-South-Z1-03,1,11,7.333333333333333,0,66.67,0.0,100.0,330.0,0.0,81.67,68,Strategic partner
+289,Jenkins-Carpenter,Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-03,1,37,24.666666666666668,0,66.67,0.0,100.0,1110.0,0.0,81.67,68,Strategic partner
+483,Bates-Johnson,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-02,2,30,27.0,1,90.0,50.0,100.0,4860.0,0.0,81.5,70,Strategic partner
+169,Hines-Green,Grocery Store,Local Kirana Partner,East,East-Z3,DS-East-Z3-02,2,27,20.0,0,74.07,0.0,100.0,700.0,0.0,77.59,71,Strategic partner
+335,"Newman, Pearson and Mccarthy",Grocery Store,Local Kirana Partner,South,South-Z1,DS-South-Z1-04,2,7,6.0,0,85.71,0.0,50.0,270.0,0.0,77.5,72,Strategic partner
+750,Barnes and Sons,Supermarket,Modern Trade Partner,South,South-Z3,DS-South-Z3-02,2,75,60.0,0,80.0,0.0,30.0,10800.0,0.0,75.83,73,Strategic partner
+241,"Harper, Blake and Alexander",Catering Service,Bulk Kitchen Vendor,West,West-Z2,DS-West-Z2-03,3,44,38.0,0,86.36,0.0,14.286666666666667,4490.0,0.0,75.7,74,Strategic partner
+691,"Obrien, King and Robinson",Restaurant,Prepared-Food Vendor,West,West-Z1,DS-West-Z1-02,2,12,11.0,0,91.67,0.0,0.0,520.0,47.6,75.42,75,Strategic partner
+538,Beck Inc,Restaurant,Prepared-Food Vendor,East,East-Z2,DS-East-Z2-02,2,52,40.33333333333333,0,77.56,0.0,14.285,2473.33,0.0,74.29,76,Reliable
+231,Jackson-Robinson,Supermarket,Modern Trade Partner,West,West-Z1,DS-West-Z1-01,2,70,60.0,0,85.71,0.0,0.0,4150.0,572.0,73.33,77,Reliable
+993,Mckinney Ltd,Restaurant,Prepared-Food Vendor,East,East-Z4,DS-East-Z4-02,4,88,55.0,0,62.5,0.0,75.0,2120.0,0.0,73.12,78,Reliable
+552,"Schwartz, Holland and Mccarthy",Catering Service,Bulk Kitchen Vendor,West,West-Z3,DS-West-Z3-01,1,22,11.0,0,50.0,0.0,100.0,1980.0,0.0,72.5,79,Reliable
+844,Gallagher-Brown,Grocery Store,Local Kirana Partner,West,West-Z1,DS-West-Z1-01,1,3,1.5,0,50.0,0.0,100.0,270.0,0.0,72.5,79,Reliable
+965,Oconnor Ltd,Restaurant,Prepared-Food Vendor,East,East-Z3,DS-East-Z3-03,2,14,12.0,1,85.71,50.0,50.0,720.0,93.6,72.5,79,Reliable
+373,Avila Group,Grocery Store,Local Kirana Partner,South,South-Z3,DS-South-Z3-03,1,26,13.0,0,50.0,0.0,100.0,2340.0,0.0,72.5,79,Reliable
+158,Shepherd Group,Catering Service,Bulk Kitchen Vendor,South,South-Z4,DS-South-Z4-03,1,44,22.0,0,50.0,0.0,100.0,4840.0,0.0,72.5,79,Reliable
+657,Carpenter-Wright,Supermarket,Modern Trade Partner,North,North-Z2,DS-North-Z2-03,1,35,17.5,0,50.0,0.0,100.0,3850.0,0.0,72.5,79,Reliable
+693,Salazar PLC,Restaurant,Prepared-Food Vendor,North,North-Z4,DS-North-Z4-01,1,47,23.5,0,50.0,0.0,100.0,1292.5,0.0,72.5,79,Reliable
+129,Hicks Ltd,Restaurant,Prepared-Food Vendor,East,East-Z4,DS-East-Z4-02,1,41,20.5,0,50.0,0.0,100.0,820.0,0.0,72.5,79,Reliable
+191,Grant-Davis,Grocery Store,Local Kirana Partner,North,North-Z3,DS-North-Z3-03,1,17,8.5,0,50.0,0.0,100.0,595.0,0.0,72.5,79,Reliable
+181,"Black, Montgomery and Hernandez",Restaurant,Prepared-Food Vendor,South,South-Z4,DS-South-Z4-03,1,23,11.5,0,50.0,0.0,100.0,460.0,0.0,72.5,79,Reliable
+778,Blanchard-Parsons,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-02,1,21,10.5,0,50.0,0.0,100.0,1890.0,0.0,72.5,79,Reliable
+223,Hodges and Sons,Restaurant,Prepared-Food Vendor,West,West-Z1,DS-West-Z1-01,1,34,17.0,0,50.0,0.0,100.0,595.0,0.0,72.5,79,Reliable
+59,"Warner, White and Morris",Grocery Store,Local Kirana Partner,East,East-Z3,DS-East-Z3-03,1,6,3.0,0,50.0,0.0,100.0,540.0,0.0,72.5,79,Reliable
+923,Rodriguez Inc,Supermarket,Modern Trade Partner,West,West-Z3,DS-West-Z3-04,1,25,12.5,0,50.0,0.0,100.0,437.5,0.0,72.5,79,Reliable
+221,Richardson Group,Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-01,2,64,44.5,0,69.53,0.0,27.22,2142.5,0.0,71.75,93,Reliable
+347,"Hood, Hoffman and Wright",Supermarket,Modern Trade Partner,West,West-Z4,DS-West-Z4-02,2,64,32.0,0,50.0,0.0,90.0,1815.0,0.0,71.0,94,Reliable
+937,Taylor Group,Restaurant,Prepared-Food Vendor,South,South-Z4,DS-South-Z4-02,1,45,22.5,0,50.0,0.0,71.43,1237.5,0.0,68.21,95,Reliable
+697,"Rodriguez, Thomas and Foster",Restaurant,Prepared-Food Vendor,West,West-Z2,DS-West-Z2-03,2,63,30.0,0,47.62,0.0,75.0,1350.0,0.0,67.92,96,Reliable
+760,Frederick LLC,Supermarket,Modern Trade Partner,South,South-Z4,DS-South-Z4-01,1,31,15.5,0,50.0,0.0,66.67,620.0,0.0,67.5,97,Reliable
+270,Harrison-Wilson,Catering Service,Bulk Kitchen Vendor,East,East-Z3,DS-East-Z3-02,1,39,26.0,0,66.67,0.0,2.59,2340.0,0.0,67.06,98,Reliable
+82,Carey-Richardson,Supermarket,Modern Trade Partner,South,South-Z2,DS-South-Z2-04,1,32,21.333333333333332,0,66.67,0.0,2.59,1920.0,0.0,67.06,98,Reliable
+517,Porter Inc,Grocery Store,Local Kirana Partner,East,East-Z1,DS-East-Z1-02,2,69,44.0,0,63.77,0.0,30.555,3080.0,0.0,66.9,100,Reliable
+133,Baker LLC,Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-02,2,40,25.0,1,62.5,50.0,66.66499999999999,1000.0,0.0,66.87,101,Reliable
+932,"Jones, Allison and Ellison",Supermarket,Modern Trade Partner,North,North-Z2,DS-North-Z2-02,1,36,24.0,0,66.67,0.0,0.37,2160.0,0.0,66.72,102,Reliable
+55,Wilson-Brown,Grocery Store,Local Kirana Partner,North,North-Z2,DS-North-Z2-02,1,4,2.6666666666666665,0,66.67,0.0,0.0,186.67,63.47,66.67,103,Reliable
+338,Ibarra LLC,Catering Service,Bulk Kitchen Vendor,North,North-Z4,DS-North-Z4-01,1,34,22.666666666666668,0,66.67,0.0,0.0,1586.67,539.47,66.67,103,Reliable
+202,Graham-Peters,Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-04,1,45,30.0,0,66.67,0.0,0.0,1650.0,676.5,66.67,103,Reliable
+354,Rowe-Arias,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-04,2,74,49.0,0,66.22,0.0,0.0,2205.0,0.0,66.51,106,Reliable
+998,Novak Group,Grocery Store,Local Kirana Partner,North,North-Z1,DS-North-Z1-01,1,7,3.5,0,50.0,0.0,60.0,210.0,0.0,66.5,107,Reliable
+967,Miller Inc,Grocery Store,Local Kirana Partner,South,South-Z3,DS-South-Z3-01,3,62,44.0,1,70.97,33.33,0.37000000000000005,2290.0,2592.0,64.9,108,Reliable
+610,"Kelly, Cummings and Ward",Supermarket,Modern Trade Partner,West,West-Z1,DS-West-Z1-03,3,90,38.0,0,42.22,0.0,100.0,1330.0,0.0,64.78,109,Reliable
+735,Koch Inc,Restaurant,Prepared-Food Vendor,South,South-Z3,DS-South-Z3-04,2,42,24.5,0,58.33,0.0,0.0,5110.0,2926.0,63.75,110,Reliable
+154,Smith-Turner,Supermarket,Modern Trade Partner,West,West-Z3,DS-West-Z3-03,3,59,34.0,1,57.63,33.33,66.66666666666667,1360.0,0.0,63.51,111,Reliable
+76,Clark-Estes,Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-01,1,4,2.0,0,50.0,0.0,40.0,140.0,0.0,63.5,112,Reliable
+276,Hodge-Leblanc,Supermarket,Modern Trade Partner,North,North-Z3,DS-North-Z3-03,2,58,26.0,0,44.83,0.0,51.665,1820.0,0.0,63.44,113,Reliable
+831,Figueroa Inc,Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-01,1,10,3.3333333333333335,0,33.33,0.0,100.0,733.33,0.0,63.33,114,Reliable
+24,"Black, Collins and Richard",Supermarket,Modern Trade Partner,North,North-Z3,DS-North-Z3-02,1,9,3.0,0,33.33,0.0,100.0,210.0,0.0,63.33,114,Reliable
+26,Hansen Inc,Grocery Store,Local Kirana Partner,East,East-Z2,DS-East-Z2-04,1,19,6.333333333333333,0,33.33,0.0,100.0,1393.33,0.0,63.33,114,Reliable
+4,"Clark, Prince and Williams",Grocery Store,Local Kirana Partner,West,West-Z1,DS-West-Z1-04,3,96,46.0,0,47.92,0.0,63.01333333333333,4140.0,0.0,62.89,117,Reliable
+388,Rivera Ltd,Supermarket,Modern Trade Partner,East,East-Z3,DS-East-Z3-04,2,19,6.0,0,31.58,0.0,100.0,420.0,0.0,62.72,118,Reliable
+596,"Barnes, Castro and Curtis",Restaurant,Prepared-Food Vendor,East,East-Z4,DS-East-Z4-02,3,84,39.333333333333336,1,46.83,33.33,66.66666666666667,1940.0,265.2,62.39,119,Reliable
+87,"Young, Townsend and Mccarthy",Grocery Store,Local Kirana Partner,East,East-Z1,DS-East-Z1-02,3,87,43.0,0,49.43,0.0,33.82666666666667,7510.0,2218.5,62.37,120,Reliable
+340,"Barry, Powers and White",Grocery Store,Local Kirana Partner,South,South-Z1,DS-South-Z1-02,2,47,26.0,1,55.32,50.0,50.0,5720.0,614.25,61.86,121,Reliable
+707,"Peterson, Lee and Moore",Supermarket,Modern Trade Partner,North,North-Z1,DS-North-Z1-02,3,49,30.0,1,61.22,33.33,66.66666666666667,1050.0,0.0,61.43,122,Reliable
+551,"Holland, Caldwell and Oliver",Restaurant,Prepared-Food Vendor,South,South-Z1,DS-South-Z1-04,3,48,22.5,1,46.88,33.33,100.0,2070.0,0.0,61.41,123,Reliable
+550,"Phelps, Graham and Hayes",Catering Service,Bulk Kitchen Vendor,West,West-Z4,DS-West-Z4-03,3,61,51.8,1,84.92,33.33,33.333333333333336,2324.0,95.2,61.39,124,Reliable
+463,Carey-Ramos,Grocery Store,Local Kirana Partner,North,North-Z3,DS-North-Z3-01,2,33,17.0,1,51.52,50.0,51.665,3060.0,0.0,60.78,125,Reliable
+625,Whitney-Fields,Grocery Store,Local Kirana Partner,South,South-Z1,DS-South-Z1-04,1,29,14.5,0,50.0,0.0,20.0,1015.0,0.0,60.5,126,Reliable
+847,"Pollard, Collins and Watson",Supermarket,Modern Trade Partner,East,East-Z1,DS-East-Z1-01,3,81,47.0,1,58.02,33.33,66.66666666666667,2585.0,0.0,60.31,127,Reliable
+920,"Hudson, Spence and Perez",Restaurant,Prepared-Food Vendor,East,East-Z3,DS-East-Z3-04,2,93,47.0,1,50.54,50.0,50.0,3055.0,0.0,60.19,128,Reliable
+892,Flores-Wade,Grocery Store,Local Kirana Partner,East,East-Z2,DS-East-Z2-01,2,96,46.0,0,47.92,0.0,0.0,8280.0,2255.0,60.11,129,Reliable
+71,Jones-Edwards,Restaurant,Prepared-Food Vendor,South,South-Z1,DS-South-Z1-04,2,75,27.0,0,36.0,0.0,50.0,5940.0,0.0,60.1,130,Reliable
+498,"Jones, Ortega and Rubio",Grocery Store,Local Kirana Partner,North,North-Z1,DS-North-Z1-03,3,115,49.0,1,42.61,33.33,100.0,2205.0,0.0,59.91,131,Needs coaching
+117,"Morales, Wood and Cox",Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-02,2,52,13.5,0,25.96,0.0,92.85499999999999,742.5,0.0,59.68,132,Needs coaching
+50,Perez-Williams,Catering Service,Bulk Kitchen Vendor,West,West-Z4,DS-West-Z4-03,2,45,19.5,0,43.33,0.0,50.0,780.0,546.0,59.33,133,Needs coaching
+363,Henry-Terry,Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-04,2,72,49.0,1,68.06,50.0,1.945,1715.0,0.0,59.11,134,Needs coaching
+315,Nelson LLC,Restaurant,Prepared-Food Vendor,West,West-Z1,DS-West-Z1-04,4,142,53.16666666666667,0,37.44,0.0,60.715,2519.17,856.9,58.88,135,Needs coaching
+491,Wilkerson-Woods,Supermarket,Modern Trade Partner,East,East-Z3,DS-East-Z3-01,2,68,22.0,0,32.35,0.0,50.0,770.0,0.0,58.82,136,Needs coaching
+240,Marshall Ltd,Catering Service,Bulk Kitchen Vendor,North,North-Z1,DS-North-Z1-01,2,49,20.5,0,41.84,0.0,50.0,1332.5,1172.6,58.81,137,Needs coaching
+665,Ortega-Webb,Catering Service,Bulk Kitchen Vendor,South,South-Z2,DS-South-Z2-02,1,12,3.0,0,25.0,0.0,100.0,135.0,0.0,58.75,138,Needs coaching
+559,"Young, Moran and Morris",Catering Service,Bulk Kitchen Vendor,North,North-Z1,DS-North-Z1-04,1,23,5.75,0,25.0,0.0,100.0,1265.0,0.0,58.75,138,Needs coaching
+616,Moore-Flowers,Restaurant,Prepared-Food Vendor,East,East-Z4,DS-East-Z4-01,3,44,14.666666666666666,0,33.33,0.0,33.333333333333336,966.67,63.47,58.67,140,Needs coaching
+541,Lewis-Deleon,Catering Service,Bulk Kitchen Vendor,North,North-Z1,DS-North-Z1-04,1,38,12.666666666666666,0,33.33,0.0,66.67,506.67,0.0,58.33,141,Needs coaching
+931,Phillips-Bradley,Supermarket,Modern Trade Partner,North,North-Z3,DS-North-Z3-04,1,28,14.0,0,50.0,0.0,4.44,910.0,0.0,58.17,142,Needs coaching
+841,Smith Inc,Restaurant,Prepared-Food Vendor,East,East-Z1,DS-East-Z1-02,1,18,9.0,0,50.0,0.0,3.33,585.0,0.0,58.0,143,Needs coaching
+858,"Petersen, Morrison and Woods",Restaurant,Prepared-Food Vendor,East,East-Z4,DS-East-Z4-04,2,78,37.0,1,47.44,50.0,41.945,2405.0,0.0,57.9,144,Needs coaching
+295,"Patterson, Harris and Kelly",Restaurant,Prepared-Food Vendor,South,South-Z2,DS-South-Z2-02,1,30,15.0,0,50.0,0.0,2.59,1350.0,0.0,57.89,145,Needs coaching
+505,"Sutton, Day and Brooks",Restaurant,Prepared-Food Vendor,West,West-Z2,DS-West-Z2-01,1,39,19.5,0,50.0,0.0,1.67,1267.5,0.0,57.75,146,Needs coaching
+700,Webster and Sons,Supermarket,Modern Trade Partner,South,South-Z2,DS-South-Z2-04,1,41,20.5,0,50.0,0.0,0.0,4510.0,3427.6,57.5,147,Needs coaching
+35,Nguyen-Parsons,Grocery Store,Local Kirana Partner,West,West-Z1,DS-West-Z1-01,1,22,11.0,0,50.0,0.0,0.0,2420.0,1839.2,57.5,147,Needs coaching
+124,"Allen, Zimmerman and Harrington",Supermarket,Modern Trade Partner,South,South-Z3,DS-South-Z3-01,1,5,2.5,0,50.0,0.0,0.0,550.0,0.0,57.5,147,Needs coaching
+722,Young-Luna,Restaurant,Prepared-Food Vendor,East,East-Z3,DS-East-Z3-02,1,35,17.5,0,50.0,0.0,0.0,1137.5,1001.0,57.5,147,Needs coaching
+519,"Smith, James and Alvarado",Restaurant,Prepared-Food Vendor,North,North-Z3,DS-North-Z3-01,1,7,3.5,0,50.0,0.0,0.0,210.0,163.8,57.5,147,Needs coaching
+901,Galvan Ltd,Supermarket,Modern Trade Partner,East,East-Z1,DS-East-Z1-02,1,48,24.0,0,50.0,0.0,0.0,1320.0,1082.4,57.5,147,Needs coaching
+474,Gonzalez Inc,Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-03,1,35,17.5,0,50.0,0.0,0.0,787.5,511.88,57.5,147,Needs coaching
+206,Yoder-Murray,Catering Service,Bulk Kitchen Vendor,North,North-Z1,DS-North-Z1-02,1,33,16.5,0,50.0,0.0,0.0,577.5,433.12,57.5,147,Needs coaching
+547,"Walter, Gonzales and Potter",Restaurant,Prepared-Food Vendor,South,South-Z2,DS-South-Z2-02,1,32,16.0,0,50.0,0.0,0.0,560.0,420.0,57.5,147,Needs coaching
+572,Shaw Group,Supermarket,Modern Trade Partner,South,South-Z2,DS-South-Z2-01,1,20,10.0,0,50.0,0.0,0.0,900.0,765.0,57.5,147,Needs coaching
+405,"Mills, Smith and Martin",Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-02,1,42,21.0,0,50.0,0.0,0.0,840.0,588.0,57.5,147,Needs coaching
+374,"Pollard, Yoder and Martin",Grocery Store,Local Kirana Partner,East,East-Z2,DS-East-Z2-01,1,8,4.0,0,50.0,0.0,0.0,720.0,576.0,57.5,147,Needs coaching
+585,Warren Group,Grocery Store,Local Kirana Partner,West,West-Z3,DS-West-Z3-03,1,26,13.0,0,50.0,0.0,0.0,845.0,743.6,57.5,147,Needs coaching
+475,Henderson Group,Catering Service,Bulk Kitchen Vendor,East,East-Z3,DS-East-Z3-03,1,10,5.0,0,50.0,0.0,0.0,1100.0,836.0,57.5,147,Needs coaching
+62,"Mitchell, Campbell and Jones",Grocery Store,Local Kirana Partner,West,West-Z1,DS-West-Z1-02,3,64,32.5,1,50.78,33.33,40.0,2015.0,0.0,57.11,161,Needs coaching
+135,Dyer Group,Catering Service,Bulk Kitchen Vendor,West,West-Z2,DS-West-Z2-01,2,53,2.6666666666666665,0,5.03,0.0,100.0,586.67,0.0,56.76,162,Needs coaching
+709,Barry Group,Restaurant,Prepared-Food Vendor,North,North-Z4,DS-North-Z4-02,6,179,70.66666666666666,2,39.48,33.33,53.56999999999999,10800.0,0.0,56.14,163,Needs coaching
+903,"Galloway, Hall and Oconnell",Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-04,1,23,7.666666666666667,0,33.33,0.0,50.0,1380.0,0.0,55.83,164,Needs coaching
+161,Campbell LLC,Supermarket,Modern Trade Partner,North,North-Z4,DS-North-Z4-02,5,123,48.5,2,39.43,40.0,77.0,1865.0,0.0,55.35,165,Needs coaching
+554,Jackson Ltd,Restaurant,Prepared-Food Vendor,North,North-Z2,DS-North-Z2-02,2,65,28.0,0,43.08,0.0,0.0,2520.0,2830.5,55.08,166,Needs coaching
+906,Wright LLC,Supermarket,Modern Trade Partner,East,East-Z4,DS-East-Z4-04,4,59,19.0,1,32.2,25.0,75.0,3045.0,0.0,55.02,167,Needs coaching
+146,Hampton-Lee,Supermarket,Modern Trade Partner,East,East-Z3,DS-East-Z3-03,3,116,44.0,0,37.93,0.0,33.333333333333336,2640.0,1257.75,54.94,168,Needs coaching
+983,"Munoz, Stone and Wallace",Grocery Store,Local Kirana Partner,South,South-Z2,DS-South-Z2-02,2,78,33.0,0,42.31,0.0,0.0,5940.0,2574.0,54.81,169,Needs coaching
+391,Lambert Ltd,Supermarket,Modern Trade Partner,North,North-Z2,DS-North-Z2-03,3,94,42.0,2,44.68,66.67,53.333333333333336,2940.0,766.7,53.64,170,Needs coaching
+22,Miller-Carter,Catering Service,Bulk Kitchen Vendor,North,North-Z3,DS-North-Z3-02,2,25,13.0,1,52.0,50.0,0.0,715.0,1728.0,53.2,171,Needs coaching
+413,"Davis, Bowen and Miller",Catering Service,Bulk Kitchen Vendor,East,East-Z4,DS-East-Z4-04,3,29,14.0,1,48.28,33.33,40.0,740.0,0.0,52.9,172,Needs coaching
+357,Carey PLC,Supermarket,Modern Trade Partner,East,East-Z2,DS-East-Z2-01,3,95,48.0,0,50.53,0.0,0.6166666666666667,2160.0,1591.2,52.78,173,Needs coaching
+46,"Fisher, Hernandez and Webster",Grocery Store,Local Kirana Partner,East,East-Z3,DS-East-Z3-04,3,41,12.0,1,29.27,33.33,80.0,802.5,0.0,52.25,174,Needs coaching
+460,"Gutierrez, Anthony and Shannon",Grocery Store,Local Kirana Partner,West,West-Z4,DS-West-Z4-02,3,55,23.0,2,41.82,66.67,50.0,805.0,571.2,52.14,175,Needs coaching
+766,Parker Group,Catering Service,Bulk Kitchen Vendor,South,South-Z1,DS-South-Z1-02,2,38,5.0,0,13.16,0.0,50.0,175.0,866.25,52.11,176,Needs coaching
+911,Alexander PLC,Restaurant,Prepared-Food Vendor,South,South-Z3,DS-South-Z3-04,2,23,3.0,0,13.04,0.0,50.0,165.0,0.0,52.06,177,Needs coaching
+351,Berry-Mack,Grocery Store,Local Kirana Partner,South,South-Z2,DS-South-Z2-03,2,45,10.666666666666666,0,23.7,0.0,25.0,373.33,0.0,52.04,178,Needs coaching
+139,Johnson-Ray,Supermarket,Modern Trade Partner,North,North-Z4,DS-North-Z4-01,3,113,49.0,2,43.36,66.67,43.333333333333336,1715.0,1199.25,51.68,179,Needs coaching
+419,"Hanson, Wilkerson and Lee",Supermarket,Modern Trade Partner,West,West-Z1,DS-West-Z1-01,2,52,13.0,1,25.0,50.0,52.5,845.0,0.0,51.62,180,Needs coaching
+985,Frey PLC,Restaurant,Prepared-Food Vendor,North,North-Z3,DS-North-Z3-02,1,26,8.666666666666666,0,33.33,0.0,20.0,606.67,0.0,51.33,181,Needs coaching
+58,"Martin, Tyler and Wilkerson",Grocery Store,Local Kirana Partner,East,East-Z4,DS-East-Z4-02,2,55,15.333333333333334,0,27.88,0.0,50.0,3373.33,428.4,51.26,182,Needs coaching
+703,Pierce Group,Catering Service,Bulk Kitchen Vendor,West,West-Z3,DS-West-Z3-01,2,78,30.0,1,38.46,50.0,17.5,1950.0,0.0,51.09,183,Needs coaching
+239,"Simpson, Thomas and Smith",Grocery Store,Local Kirana Partner,North,North-Z2,DS-North-Z2-04,2,31,7.0,0,22.58,0.0,51.945,455.0,0.0,50.69,184,Needs coaching
+810,"Austin, Griffin and Ward",Catering Service,Bulk Kitchen Vendor,West,West-Z3,DS-West-Z3-04,2,59,18.0,0,30.51,0.0,0.0,720.0,0.0,50.68,185,Needs coaching
+514,Roy-Hancock,Supermarket,Modern Trade Partner,South,South-Z1,DS-South-Z1-04,3,43,14.0,0,32.56,0.0,34.26,630.0,315.0,50.54,186,Needs coaching
+995,Moore Group,Supermarket,Modern Trade Partner,South,South-Z2,DS-South-Z2-01,4,106,50.0,2,47.17,50.0,58.332499999999996,2000.0,994.5,50.26,187,Needs coaching
+862,Obrien-Carr,Grocery Store,Local Kirana Partner,North,North-Z3,DS-North-Z3-01,2,38,2.0,0,5.26,0.0,85.715,110.0,0.0,49.7,188,Needs coaching
+210,Jones-Miller,Grocery Store,Local Kirana Partner,South,South-Z3,DS-South-Z3-03,3,88,26.0,0,29.55,0.0,16.313333333333333,2340.0,0.0,49.46,189,Needs coaching
+959,Stanley PLC,Grocery Store,Local Kirana Partner,East,East-Z3,DS-East-Z3-02,1,4,1.3333333333333333,0,33.33,0.0,5.0,86.67,0.0,49.08,190,Needs coaching
+262,Bradford-Martinez,Supermarket,Modern Trade Partner,North,North-Z4,DS-North-Z4-01,4,121,56.5,2,46.69,50.0,37.5,2982.5,1804.0,48.97,191,Needs coaching
+794,"Coleman, Williams and Nichols",Supermarket,Modern Trade Partner,North,North-Z2,DS-North-Z2-01,2,22,3.0,0,13.64,0.0,50.0,120.0,904.4,48.94,192,Needs coaching
+999,Moody Ltd,Grocery Store,Local Kirana Partner,East,East-Z1,DS-East-Z1-02,2,57,11.75,0,20.61,0.0,50.0,646.25,1589.78,48.71,193,Needs coaching
+963,Johnson PLC,Supermarket,Modern Trade Partner,South,South-Z3,DS-South-Z3-02,1,8,2.6666666666666665,0,33.33,0.0,1.85,240.0,0.0,48.61,194,Needs coaching
+904,Smith-Morales,Grocery Store,Local Kirana Partner,South,South-Z3,DS-South-Z3-04,2,55,13.0,0,23.64,0.0,0.555,910.0,0.0,48.36,195,Needs coaching
+850,"Cooper, Osborn and Clark",Grocery Store,Local Kirana Partner,West,West-Z1,DS-West-Z1-03,2,86,20.5,0,23.84,0.0,40.0,1230.0,959.4,48.34,196,Needs coaching
+456,Simmons PLC,Grocery Store,Local Kirana Partner,North,North-Z1,DS-North-Z1-02,1,13,4.333333333333333,0,33.33,0.0,0.0,953.33,1449.07,48.33,197,Needs coaching
+267,Sherman-Garza,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-01,1,32,10.666666666666666,0,33.33,0.0,0.0,1920.0,3072.0,48.33,197,Needs coaching
+802,Williams Inc,Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-04,1,27,9.0,0,33.33,0.0,0.0,495.0,811.8,48.33,197,Needs coaching
+409,Ayala LLC,Grocery Store,Local Kirana Partner,West,West-Z2,DS-West-Z2-03,1,46,15.333333333333334,0,33.33,0.0,0.0,1380.0,2346.0,48.33,197,Needs coaching
+319,"Davila, Green and Avila",Restaurant,Prepared-Food Vendor,South,South-Z1,DS-South-Z1-03,3,64,17.0,1,26.56,33.33,33.949999999999996,935.0,0.0,47.72,201,Needs coaching
+198,Bowman LLC,Restaurant,Prepared-Food Vendor,South,South-Z3,DS-South-Z3-04,1,35,8.75,0,25.0,0.0,25.0,306.25,0.0,47.5,202,Needs coaching
+685,Scott and Sons,Supermarket,Modern Trade Partner,West,West-Z4,DS-West-Z4-01,2,68,9.5,0,13.97,0.0,50.0,332.5,1433.25,47.39,203,Needs coaching
+857,Holmes-Schaefer,Supermarket,Modern Trade Partner,West,West-Z2,DS-West-Z2-03,3,36,11.166666666666668,1,31.02,33.33,55.55666666666667,1741.67,420.75,47.19,204,Needs coaching
+725,"Nguyen, Chan and Brown",Grocery Store,Local Kirana Partner,North,North-Z4,DS-North-Z4-02,2,56,5.0,0,8.93,0.0,44.334999999999994,275.0,0.0,46.44,205,Needs coaching
+208,"Miller, Johnson and Fernandez",Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-04,2,92,25.0,0,27.17,0.0,0.0,1750.0,1228.5,46.18,206,Needs coaching
+285,Sanchez-Fisher,Restaurant,Prepared-Food Vendor,East,East-Z1,DS-East-Z1-03,2,30,3.0,1,10.0,50.0,50.0,540.0,0.0,46.0,207,Needs coaching
+384,Rogers-Warren,Grocery Store,Local Kirana Partner,South,South-Z2,DS-South-Z2-04,3,89,21.6,0,24.27,0.0,1.2966666666666666,1512.0,3565.44,45.36,208,Needs coaching
+465,Terry Inc,Restaurant,Prepared-Food Vendor,South,South-Z4,DS-South-Z4-03,1,26,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+513,"Cruz, Murphy and Santos",Catering Service,Bulk Kitchen Vendor,East,East-Z3,DS-East-Z3-01,1,19,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+968,"Robinson, Schaefer and Foster",Restaurant,Prepared-Food Vendor,East,East-Z1,DS-East-Z1-03,1,43,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+418,"Schwartz, Odonnell and Padilla",Restaurant,Prepared-Food Vendor,North,North-Z3,DS-North-Z3-02,1,5,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+151,Butler-Newman,Restaurant,Prepared-Food Vendor,West,West-Z1,DS-West-Z1-04,1,30,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+140,Zhang LLC,Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-02,3,76,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+434,Kennedy-Johnston,Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-01,1,36,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+495,"Barker, Gibbs and Lopez",Supermarket,Modern Trade Partner,South,South-Z2,DS-South-Z2-04,1,46,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+93,"Davis, Vaughan and Shepherd",Supermarket,Modern Trade Partner,West,West-Z4,DS-West-Z4-04,1,36,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+450,Gibson and Sons,Catering Service,Bulk Kitchen Vendor,North,North-Z4,DS-North-Z4-02,1,14,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+90,Miller Group,Supermarket,Modern Trade Partner,West,West-Z2,DS-West-Z2-03,1,22,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+873,Parsons and Sons,Catering Service,Bulk Kitchen Vendor,East,East-Z3,DS-East-Z3-01,1,49,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+464,Barber Ltd,Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-02,1,29,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+102,"Hester, Bowers and Carpenter",Grocery Store,Local Kirana Partner,West,West-Z3,DS-West-Z3-02,1,26,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+526,"Harrington, Jimenez and Carr",Supermarket,Modern Trade Partner,West,West-Z2,DS-West-Z2-04,1,9,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+248,"Oliver, Cross and Gilbert",Restaurant,Prepared-Food Vendor,North,North-Z4,DS-North-Z4-01,1,50,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+973,Watson LLC,Supermarket,Modern Trade Partner,East,East-Z2,DS-East-Z2-04,1,11,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+56,Morris Ltd,Catering Service,Bulk Kitchen Vendor,East,East-Z2,DS-East-Z2-01,1,11,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+933,Jimenez-Ramirez,Catering Service,Bulk Kitchen Vendor,South,South-Z4,DS-South-Z4-04,1,36,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+111,Ball-Church,Supermarket,Modern Trade Partner,West,West-Z1,DS-West-Z1-04,1,40,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+913,Crosby Group,Grocery Store,Local Kirana Partner,South,South-Z1,DS-South-Z1-03,2,16,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+16,Brown and Sons,Catering Service,Bulk Kitchen Vendor,West,West-Z2,DS-West-Z2-03,1,47,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+922,Villegas Inc,Restaurant,Prepared-Food Vendor,East,East-Z3,DS-East-Z3-02,1,19,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+902,Parsons Ltd,Supermarket,Modern Trade Partner,East,East-Z1,DS-East-Z1-01,1,19,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+152,Rogers-Shaw,Catering Service,Bulk Kitchen Vendor,North,North-Z1,DS-North-Z1-02,1,23,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+732,Mendoza LLC,Supermarket,Modern Trade Partner,East,East-Z4,DS-East-Z4-04,1,31,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+199,"Clark, Evans and Navarro",Catering Service,Bulk Kitchen Vendor,West,West-Z1,DS-West-Z1-02,1,39,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+721,Randolph-Bauer,Catering Service,Bulk Kitchen Vendor,North,North-Z4,DS-North-Z4-02,1,19,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+52,Buck-Carey,Supermarket,Modern Trade Partner,East,East-Z2,DS-East-Z2-03,1,35,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+741,"Martin, Richardson and Snow",Catering Service,Bulk Kitchen Vendor,North,North-Z1,DS-North-Z1-03,1,11,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+753,Lawrence-Clark,Supermarket,Modern Trade Partner,South,South-Z4,DS-South-Z4-01,1,46,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+468,Alexander-Mendoza,Supermarket,Modern Trade Partner,South,South-Z3,DS-South-Z3-04,1,3,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+555,"Valencia, Floyd and Jordan",Grocery Store,Local Kirana Partner,South,South-Z3,DS-South-Z3-02,1,2,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+593,"Spencer, Gibson and Arias",Grocery Store,Local Kirana Partner,West,West-Z1,DS-West-Z1-03,1,16,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+608,Love-Montgomery,Grocery Store,Local Kirana Partner,North,North-Z3,DS-North-Z3-03,1,24,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+614,"Morris, Mcpherson and Edwards",Supermarket,Modern Trade Partner,West,West-Z3,DS-West-Z3-03,1,14,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+186,Garner PLC,Grocery Store,Local Kirana Partner,North,North-Z4,DS-North-Z4-03,1,2,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+183,Elliott-Stephens,Grocery Store,Local Kirana Partner,North,North-Z4,DS-North-Z4-03,1,38,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+324,Roberts Group,Grocery Store,Local Kirana Partner,South,South-Z3,DS-South-Z3-02,1,42,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+337,Hogan-Oliver,Restaurant,Prepared-Food Vendor,West,West-Z3,DS-West-Z3-02,1,7,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+257,James Group,Supermarket,Modern Trade Partner,North,North-Z2,DS-North-Z2-04,1,25,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching
+334,Cox-Mcintyre,Grocery Store,Local Kirana Partner,North,North-Z1,DS-North-Z1-02,1,6,0.0,0,0.0,0.0,100.0,0.0,0.0,45.0,209,Needs coaching

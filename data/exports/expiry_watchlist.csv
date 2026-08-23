@@ -1,0 +1,201 @@
+Food_ID,Category,Temperature_Regime,Expiry_Date_Parsed,Days_To_Expiry,Expiry_Status,Inventory_Remaining,Freshness_Score,Waste_Risk_Score,Waste_Risk_Band,Reorder_Recommendation,Estimated_Value_At_Risk,Urgency_Rank
+975,Seafood,CHILLED,2025-03-19,-2,Expired,48.0,0.0,100.0,Critical,Write off - expired,8025.6,1
+773,Seafood,CHILLED,2025-03-20,-1,Expired,40.0,0.0,100.0,Critical,Write off - expired,6688.0,1
+974,Poultry,CHILLED,2025-03-17,-4,Expired,45.0,0.0,100.0,Critical,Write off - expired,6480.0,1
+860,Seafood,CHILLED,2025-03-17,-4,Expired,37.0,0.0,100.0,Critical,Write off - expired,6186.4,1
+763,Seafood,CHILLED,2025-03-17,-4,Expired,33.0,0.0,100.0,Critical,Write off - expired,5517.6,1
+963,Seafood,CHILLED,2025-03-16,-5,Expired,33.0,0.0,100.0,Critical,Write off - expired,5517.6,1
+157,Poultry,CHILLED,2025-03-20,-1,Expired,37.0,0.0,100.0,Critical,Write off - expired,5328.0,1
+328,Poultry,CHILLED,2025-03-19,-2,Expired,36.0,0.0,100.0,Critical,Write off - expired,5184.0,1
+759,Poultry,CHILLED,2025-03-18,-3,Expired,36.0,0.0,100.0,Critical,Write off - expired,5184.0,1
+407,Poultry,CHILLED,2025-03-20,-1,Expired,32.0,0.0,100.0,Critical,Write off - expired,4608.0,1
+464,Seafood,CHILLED,2025-03-20,-1,Expired,27.0,0.0,100.0,Critical,Write off - expired,4514.4,1
+869,Seafood,CHILLED,2025-03-20,-1,Expired,27.0,0.0,100.0,Critical,Write off - expired,4514.4,1
+219,Seafood,CHILLED,2025-03-18,-3,Expired,26.0,0.0,100.0,Critical,Write off - expired,4347.2,1
+865,Seafood,CHILLED,2025-03-20,-1,Expired,25.0,0.0,100.0,Critical,Write off - expired,4180.0,1
+437,Poultry,CHILLED,2025-03-16,-5,Expired,29.0,0.0,100.0,Critical,Write off - expired,4176.0,1
+488,Seafood,CHILLED,2025-03-19,-2,Expired,22.0,0.0,100.0,Critical,Write off - expired,3678.4,1
+186,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,48.0,0.0,86.0,Critical,Write off - expired,3672.0,1
+801,Poultry,CHILLED,2025-03-18,-3,Expired,25.0,0.0,85.0,Critical,Write off - expired,3600.0,1
+561,Staples - Pasta,AMBIENT,2025-03-20,-1,Expired,47.0,0.0,86.0,Critical,Write off - expired,3595.5,1
+857,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,47.0,0.0,86.0,Critical,Write off - expired,3595.5,1
+741,Seafood,CHILLED,2025-03-16,-5,Expired,21.0,0.0,100.0,Critical,Write off - expired,3511.2,1
+49,Seafood,CHILLED,2025-03-17,-4,Expired,20.5,0.0,85.0,Critical,Write off - expired,3427.6,1
+719,Staples - Pasta,AMBIENT,2025-03-20,-1,Expired,44.0,0.0,86.0,Critical,Write off - expired,3366.0,1
+442,Seafood,CHILLED,2025-03-18,-3,Expired,20.0,0.0,100.0,Critical,Write off - expired,3344.0,1
+57,Poultry,CHILLED,2025-03-17,-4,Expired,23.0,0.0,100.0,Critical,Write off - expired,3312.0,1
+834,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,43.0,0.0,86.0,Critical,Write off - expired,3289.5,1
+979,Staples - Pasta,AMBIENT,2025-03-16,-5,Expired,43.0,0.0,86.0,Critical,Write off - expired,3289.5,1
+20,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,41.0,0.0,86.0,Critical,Write off - expired,3136.5,1
+558,Poultry,CHILLED,2025-03-20,-1,Expired,21.333333333333336,0.0,90.0,Critical,Write off - expired,3072.0,1
+76,Staples - Pasta,AMBIENT,2025-03-16,-5,Expired,40.0,0.0,86.0,Critical,Write off - expired,3060.0,1
+92,Poultry,CHILLED,2025-03-20,-1,Expired,21.0,0.0,85.0,Critical,Write off - expired,3024.0,1
+149,Seafood,CHILLED,2025-03-20,-1,Expired,18.0,0.0,100.0,Critical,Write off - expired,3009.6,1
+11,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,39.0,0.0,86.0,Critical,Write off - expired,2983.5,1
+616,Seafood,CHILLED,2025-03-20,-1,Expired,17.5,0.0,85.0,Critical,Write off - expired,2926.0,1
+307,Poultry,CHILLED,2025-03-20,-1,Expired,20.0,0.0,100.0,Critical,Write off - expired,2880.0,1
+42,Staples - Rice,AMBIENT,2025-03-16,-5,Expired,50.0,0.0,86.0,Critical,Write off - expired,2860.0,1
+563,Staples - Pasta,AMBIENT,2025-03-19,-2,Expired,37.0,0.0,86.0,Critical,Write off - expired,2830.5,1
+330,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,49.0,0.0,86.0,Critical,Write off - expired,2802.8,1
+589,Staples - Rice,AMBIENT,2025-03-20,-1,Expired,49.0,0.0,86.0,Critical,Write off - expired,2802.8,1
+651,Staples - Pasta,AMBIENT,2025-03-16,-5,Expired,36.0,0.0,86.0,Critical,Write off - expired,2754.0,1
+381,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,35.0,0.0,86.0,Critical,Write off - expired,2677.5,1
+548,Seafood,CHILLED,2025-03-19,-2,Expired,15.6,0.0,88.0,Critical,Write off - expired,2608.32,1
+429,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,34.0,0.0,86.0,Critical,Write off - expired,2601.0,1
+140,Poultry,CHILLED,2025-03-16,-5,Expired,18.0,0.0,100.0,Critical,Write off - expired,2592.0,1
+252,Poultry,CHILLED,2025-03-19,-2,Expired,18.0,0.0,100.0,Critical,Write off - expired,2592.0,1
+939,Staples - Rice,AMBIENT,2025-03-18,-3,Expired,45.0,0.0,86.0,Critical,Write off - expired,2574.0,1
+968,Staples - Rice,AMBIENT,2025-03-17,-4,Expired,45.0,0.0,86.0,Critical,Write off - expired,2574.0,1
+285,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,44.0,0.0,86.0,Critical,Write off - expired,2516.8,1
+907,Poultry,CHILLED,2025-03-16,-5,Expired,17.0,0.0,100.0,Critical,Write off - expired,2448.0,1
+329,Staples - Rice,AMBIENT,2025-03-17,-4,Expired,42.0,0.0,86.0,Critical,Write off - expired,2402.4,1
+832,Seafood,CHILLED,2025-03-16,-5,Expired,14.25,0.0,92.5,Critical,Write off - expired,2382.6,1
+712,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,31.0,0.0,86.0,Critical,Write off - expired,2371.5,1
+297,Staples - Pasta,AMBIENT,2025-03-19,-2,Expired,30.666666666666664,0.0,76.0,High,Write off - expired,2346.0,1
+10,Staples - Rice,AMBIENT,2025-03-20,-1,Expired,41.0,0.0,86.0,Critical,Write off - expired,2345.2,1
+451,Seafood,CHILLED,2025-03-18,-3,Expired,14.0,0.0,100.0,Critical,Write off - expired,2340.8,1
+417,Ready-to-Cook,CHILLED,2025-03-19,-2,Expired,49.0,0.0,100.0,Critical,Write off - expired,2332.4,1
+170,Fresh Fruits,FRESH,2025-03-17,-4,Expired,49.0,0.0,100.0,Critical,Write off - expired,2293.2,1
+513,Fresh Fruits,FRESH,2025-03-18,-3,Expired,49.0,0.0,100.0,Critical,Write off - expired,2293.2,1
+433,Dairy & Chilled,CHILLED,2025-03-18,-3,Expired,50.0,0.0,100.0,Critical,Write off - expired,2255.0,1
+685,Staples - Rice,AMBIENT,2025-03-18,-3,Expired,39.0,0.0,86.0,Critical,Write off - expired,2230.8,1
+137,Staples - Pasta,AMBIENT,2025-03-19,-2,Expired,29.0,0.0,86.0,Critical,Write off - expired,2218.5,1
+780,Dairy & Chilled,CHILLED,2025-03-17,-4,Expired,48.0,0.0,100.0,Critical,Write off - expired,2164.8,1
+709,Poultry,CHILLED,2025-03-20,-1,Expired,15.0,0.0,100.0,Critical,Write off - expired,2160.0,1
+555,Dairy & Chilled,CHILLED,2025-03-20,-1,Expired,47.0,0.0,100.0,Critical,Write off - expired,2119.7,1
+582,Ready-to-Cook,CHILLED,2025-03-20,-1,Expired,44.0,0.0,100.0,Critical,Write off - expired,2094.4,1
+646,Fresh Fruits,FRESH,2025-03-17,-4,Expired,44.0,0.0,100.0,Critical,Write off - expired,2059.2,1
+478,Ready-to-Cook,CHILLED,2025-03-17,-4,Expired,43.0,0.0,100.0,Critical,Write off - expired,2046.8,1
+156,Seafood,CHILLED,2025-03-19,-2,Expired,12.0,0.0,85.0,Critical,Write off - expired,2006.4,1
+36,Staples - Rice,AMBIENT,2025-03-20,-1,Expired,35.0,0.0,86.0,Critical,Write off - expired,2002.0,1
+102,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,35.0,0.0,86.0,Critical,Write off - expired,2002.0,1
+181,Staples - Rice,AMBIENT,2025-03-16,-5,Expired,35.0,0.0,86.0,Critical,Write off - expired,2002.0,1
+239,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,26.0,0.0,86.0,Critical,Write off - expired,1989.0,1
+959,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,26.0,0.0,86.0,Critical,Write off - expired,1989.0,1
+724,Dairy & Chilled,CHILLED,2025-03-18,-3,Expired,44.0,0.0,100.0,Critical,Write off - expired,1984.4,1
+677,Dairy & Chilled,CHILLED,2025-03-16,-5,Expired,43.0,0.0,100.0,Critical,Write off - expired,1939.3,1
+840,Dairy & Chilled,CHILLED,2025-03-16,-5,Expired,43.0,0.0,100.0,Critical,Write off - expired,1939.3,1
+881,Dairy & Chilled,CHILLED,2025-03-17,-4,Expired,43.0,0.0,100.0,Critical,Write off - expired,1939.3,1
+439,Fresh Fruits,FRESH,2025-03-16,-5,Expired,41.0,0.0,100.0,Critical,Write off - expired,1918.8,1
+711,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,25.0,0.0,86.0,Critical,Write off - expired,1912.5,1
+650,Ready-to-Cook,CHILLED,2025-03-16,-5,Expired,40.0,0.0,100.0,Critical,Write off - expired,1904.0,1
+508,Dairy & Chilled,CHILLED,2025-03-18,-3,Expired,42.0,0.0,100.0,Critical,Write off - expired,1894.2,1
+295,Ready-to-Cook,CHILLED,2025-03-17,-4,Expired,39.0,0.0,100.0,Critical,Write off - expired,1856.4,1
+997,Seafood,CHILLED,2025-03-18,-3,Expired,11.0,0.0,85.0,Critical,Write off - expired,1839.2,1
+477,Dairy & Chilled,CHILLED,2025-03-18,-3,Expired,40.0,0.0,100.0,Critical,Write off - expired,1804.0,1
+502,Dairy & Chilled,CHILLED,2025-03-19,-2,Expired,40.0,0.0,100.0,Critical,Write off - expired,1804.0,1
+106,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,31.0,0.0,86.0,Critical,Write off - expired,1773.2,1
+747,Dairy & Chilled,CHILLED,2025-03-19,-2,Expired,39.0,0.0,100.0,Critical,Write off - expired,1758.9,1
+360,Poultry,CHILLED,2025-03-18,-3,Expired,12.0,0.0,100.0,Critical,Write off - expired,1728.0,1
+48,Staples - Rice,AMBIENT,2025-03-16,-5,Expired,30.0,0.0,86.0,Critical,Write off - expired,1716.0,1
+120,Staples - Rice,AMBIENT,2025-03-18,-3,Expired,30.0,0.0,86.0,Critical,Write off - expired,1716.0,1
+982,Ready-to-Cook,CHILLED,2025-03-19,-2,Expired,36.0,0.0,100.0,Critical,Write off - expired,1713.6,1
+370,Fresh Fruits,FRESH,2025-03-16,-5,Expired,35.0,0.0,100.0,Critical,Write off - expired,1638.0,1
+392,Ready-to-Cook,CHILLED,2025-03-19,-2,Expired,34.0,0.0,100.0,Critical,Write off - expired,1618.4,1
+431,Staples - Pasta,AMBIENT,2025-03-20,-1,Expired,21.0,0.0,86.0,Critical,Write off - expired,1606.5,1
+498,Staples - Rice,AMBIENT,2025-03-16,-5,Expired,28.0,0.0,86.0,Critical,Write off - expired,1601.6,1
+673,Staples - Rice,AMBIENT,2025-03-20,-1,Expired,28.0,0.0,86.0,Critical,Write off - expired,1601.6,1
+745,Fresh Fruits,FRESH,2025-03-18,-3,Expired,34.0,0.0,100.0,Critical,Write off - expired,1591.2,1
+967,Fresh Fruits,FRESH,2025-03-16,-5,Expired,34.0,0.0,100.0,Critical,Write off - expired,1591.2,1
+981,Dairy & Chilled,CHILLED,2025-03-18,-3,Expired,35.25,0.0,92.5,Critical,Write off - expired,1589.78,1
+37,Seafood,CHILLED,2025-03-20,-1,Expired,9.5,0.0,85.0,Critical,Write off - expired,1588.4,1
+428,Dairy & Chilled,CHILLED,2025-03-16,-5,Expired,35.0,0.0,100.0,Critical,Write off - expired,1578.5,1
+81,Fresh Fruits,FRESH,2025-03-18,-3,Expired,33.0,0.0,100.0,Critical,Write off - expired,1544.4,1
+432,Dairy & Chilled,CHILLED,2025-03-17,-4,Expired,34.0,0.0,100.0,Critical,Write off - expired,1533.4,1
+554,Ready-to-Cook,CHILLED,2025-03-20,-1,Expired,31.0,0.0,100.0,Critical,Write off - expired,1475.6,1
+124,Cut & Ready-to-Eat,CHILLED,2025-03-19,-2,Expired,50.0,0.0,100.0,Critical,Write off - expired,1462.5,1
+485,Cut & Ready-to-Eat,CHILLED,2025-03-18,-3,Expired,50.0,0.0,100.0,Critical,Write off - expired,1462.5,1
+335,Staples - Rice,AMBIENT,2025-03-20,-1,Expired,25.333333333333336,0.0,76.0,High,Write off - expired,1449.07,1
+744,Seafood,CHILLED,2025-03-17,-4,Expired,8.666666666666668,0.0,90.0,Critical,Write off - expired,1449.07,1
+93,Cut & Ready-to-Eat,CHILLED,2025-03-20,-1,Expired,49.0,0.0,100.0,Critical,Write off - expired,1433.25,1
+836,Cut & Ready-to-Eat,CHILLED,2025-03-16,-5,Expired,49.0,0.0,100.0,Critical,Write off - expired,1433.25,1
+79,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,25.0,0.0,86.0,Critical,Write off - expired,1430.0,1
+525,Ready-to-Cook,CHILLED,2025-03-16,-5,Expired,30.0,0.0,100.0,Critical,Write off - expired,1428.0,1
+863,Fresh Fruits,FRESH,2025-03-20,-1,Expired,30.0,0.0,100.0,Critical,Write off - expired,1404.0,1
+182,Ready-to-Cook,CHILLED,2025-03-18,-3,Expired,29.0,0.0,100.0,Critical,Write off - expired,1380.4,1
+732,Ready-to-Cook,CHILLED,2025-03-18,-3,Expired,29.0,0.0,100.0,Critical,Write off - expired,1380.4,1
+812,Bakery,FRESH,2025-03-19,-2,Expired,49.0,0.0,100.0,Critical,Write off - expired,1372.0,1
+224,Fresh Fruits,FRESH,2025-03-19,-2,Expired,29.0,0.0,100.0,Critical,Write off - expired,1357.2,1
+566,Seafood,CHILLED,2025-03-17,-4,Expired,8.0,0.0,100.0,Critical,Write off - expired,1337.6,1
+891,Poultry,CHILLED,2025-03-18,-3,Expired,9.0,0.0,100.0,Critical,Write off - expired,1296.0,1
+617,Ready-to-Cook,CHILLED,2025-03-18,-3,Expired,27.0,0.0,100.0,Critical,Write off - expired,1285.2,1
+163,Bakery,FRESH,2025-03-16,-5,Expired,45.0,0.0,100.0,Critical,Write off - expired,1260.0,1
+383,Fresh Vegetables,FRESH,2025-03-19,-2,Expired,48.0,0.0,100.0,Critical,Write off - expired,1260.0,1
+874,Bakery,FRESH,2025-03-17,-4,Expired,45.0,0.0,100.0,Critical,Write off - expired,1260.0,1
+271,Staples - Rice,AMBIENT,2025-03-17,-4,Expired,22.0,0.0,86.0,Critical,Write off - expired,1258.4,1
+614,Cut & Ready-to-Eat,CHILLED,2025-03-16,-5,Expired,43.0,0.0,100.0,Critical,Write off - expired,1257.75,1
+382,Cut & Ready-to-Eat,CHILLED,2025-03-20,-1,Expired,42.0,0.0,100.0,Critical,Write off - expired,1228.5,1
+531,Cut & Ready-to-Eat,CHILLED,2025-03-17,-4,Expired,42.0,0.0,100.0,Critical,Write off - expired,1228.5,1
+595,Cut & Ready-to-Eat,CHILLED,2025-03-19,-2,Expired,42.0,0.0,100.0,Critical,Write off - expired,1228.5,1
+660,Cut & Ready-to-Eat,CHILLED,2025-03-17,-4,Expired,42.0,0.0,100.0,Critical,Write off - expired,1228.5,1
+300,Staples - Pasta,AMBIENT,2025-03-17,-4,Expired,16.0,0.0,86.0,Critical,Write off - expired,1224.0,1
+465,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,21.333333333333336,0.0,76.0,High,Write off - expired,1220.27,1
+126,Dairy & Chilled,CHILLED,2025-03-18,-3,Expired,27.0,0.0,100.0,Critical,Write off - expired,1217.7,1
+125,Staples - Rice,AMBIENT,2025-03-17,-4,Expired,21.0,0.0,86.0,Critical,Write off - expired,1201.2,1
+333,Cut & Ready-to-Eat,CHILLED,2025-03-20,-1,Expired,41.0,0.0,100.0,Critical,Write off - expired,1199.25,1
+524,Ready-to-Cook,CHILLED,2025-03-18,-3,Expired,25.0,0.0,100.0,Critical,Write off - expired,1190.0,1
+612,Fresh Vegetables,FRESH,2025-03-17,-4,Expired,45.0,0.0,100.0,Critical,Write off - expired,1181.25,1
+613,Bakery,FRESH,2025-03-20,-1,Expired,42.0,0.0,100.0,Critical,Write off - expired,1176.0,1
+926,Staples - Rice,AMBIENT,2025-03-16,-5,Expired,20.5,0.0,71.0,High,Write off - expired,1172.6,1
+971,Seafood,CHILLED,2025-03-18,-3,Expired,7.0,0.0,100.0,Critical,Write off - expired,1170.4,1
+533,Fresh Fruits,FRESH,2025-03-17,-4,Expired,25.0,0.0,100.0,Critical,Write off - expired,1170.0,1
+717,Cut & Ready-to-Eat,CHILLED,2025-03-16,-5,Expired,40.0,0.0,100.0,Critical,Write off - expired,1170.0,1
+575,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,15.0,0.0,86.0,Critical,Write off - expired,1147.5,1
+73,Ready-to-Cook,CHILLED,2025-03-19,-2,Expired,24.0,0.0,85.0,Critical,Write off - expired,1142.4,1
+138,Ready-to-Cook,CHILLED,2025-03-18,-3,Expired,24.0,0.0,100.0,Critical,Write off - expired,1142.4,1
+571,Cut & Ready-to-Eat,CHILLED,2025-03-18,-3,Expired,39.0,0.0,100.0,Critical,Write off - expired,1140.75,1
+634,Bakery,FRESH,2025-03-16,-5,Expired,40.0,0.0,100.0,Critical,Write off - expired,1120.0,1
+470,Cut & Ready-to-Eat,CHILLED,2025-03-17,-4,Expired,38.0,0.0,100.0,Critical,Write off - expired,1111.5,1
+876,Cut & Ready-to-Eat,CHILLED,2025-03-20,-1,Expired,38.0,0.0,100.0,Critical,Write off - expired,1111.5,1
+296,Dairy & Chilled,CHILLED,2025-03-19,-2,Expired,24.0,0.0,100.0,Critical,Write off - expired,1082.4,1
+529,Dairy & Chilled,CHILLED,2025-03-17,-4,Expired,24.0,0.0,85.0,Critical,Write off - expired,1082.4,1
+910,Cut & Ready-to-Eat,CHILLED,2025-03-19,-2,Expired,37.0,0.0,100.0,Critical,Write off - expired,1082.25,1
+369,Fresh Fruits,FRESH,2025-03-16,-5,Expired,23.0,0.0,100.0,Critical,Write off - expired,1076.4,1
+944,Fresh Vegetables,FRESH,2025-03-17,-4,Expired,41.0,0.0,100.0,Critical,Write off - expired,1076.25,1
+976,Fresh Vegetables,FRESH,2025-03-19,-2,Expired,41.0,0.0,100.0,Critical,Write off - expired,1076.25,1
+345,Staples - Pasta,AMBIENT,2025-03-20,-1,Expired,14.0,0.0,86.0,Critical,Write off - expired,1071.0,1
+223,Bakery,FRESH,2025-03-17,-4,Expired,38.0,0.0,100.0,Critical,Write off - expired,1064.0,1
+620,Poultry,CHILLED,2025-03-20,-1,Expired,7.0,0.0,100.0,Critical,Write off - expired,1008.0,1
+871,Poultry,CHILLED,2025-03-16,-5,Expired,7.0,0.0,100.0,Critical,Write off - expired,1008.0,1
+886,Bakery,FRESH,2025-03-20,-1,Expired,36.0,0.0,92.5,Critical,Write off - expired,1008.0,1
+487,Fresh Fruits,FRESH,2025-03-18,-3,Expired,21.5,0.0,85.0,Critical,Write off - expired,1006.2,1
+690,Fresh Fruits,FRESH,2025-03-16,-5,Expired,21.5,0.0,85.0,Critical,Write off - expired,1006.2,1
+94,Staples - Rice,AMBIENT,2025-03-16,-5,Expired,17.5,0.0,71.0,High,Write off - expired,1001.0,1
+889,Ready-to-Cook,CHILLED,2025-03-16,-5,Expired,21.0,0.0,100.0,Critical,Write off - expired,999.6,1
+445,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,13.0,0.0,86.0,Critical,Write off - expired,994.5,1
+846,Cut & Ready-to-Eat,CHILLED,2025-03-19,-2,Expired,34.0,0.0,100.0,Critical,Write off - expired,994.5,1
+586,Fresh Vegetables,FRESH,2025-03-18,-3,Expired,37.0,0.0,100.0,Critical,Write off - expired,971.25,1
+212,Cut & Ready-to-Eat,CHILLED,2025-03-20,-1,Expired,33.0,0.0,100.0,Critical,Write off - expired,965.25,1
+701,Cut & Ready-to-Eat,CHILLED,2025-03-19,-2,Expired,33.0,0.0,100.0,Critical,Write off - expired,965.25,1
+560,Fresh Fruits,FRESH,2025-03-18,-3,Expired,20.5,0.0,85.0,Critical,Write off - expired,959.4,1
+132,Ready-to-Cook,CHILLED,2025-03-19,-2,Expired,20.0,0.0,100.0,Critical,Write off - expired,952.0,1
+664,Bakery,FRESH,2025-03-20,-1,Expired,34.0,0.0,100.0,Critical,Write off - expired,952.0,1
+449,Dairy & Chilled,CHILLED,2025-03-17,-4,Expired,21.0,0.0,100.0,Critical,Write off - expired,947.1,1
+155,Fresh Fruits,FRESH,2025-03-20,-1,Expired,20.0,0.0,100.0,Critical,Write off - expired,936.0,1
+273,Cut & Ready-to-Eat,CHILLED,2025-03-16,-5,Expired,32.0,0.0,100.0,Critical,Write off - expired,936.0,1
+699,Cut & Ready-to-Eat,CHILLED,2025-03-16,-5,Expired,32.0,0.0,100.0,Critical,Write off - expired,936.0,1
+629,Bakery,FRESH,2025-03-20,-1,Expired,33.0,0.0,100.0,Critical,Write off - expired,924.0,1
+958,Ready-to-Cook,CHILLED,2025-03-20,-1,Expired,19.0,0.0,100.0,Critical,Write off - expired,904.4,1
+989,Bakery,FRESH,2025-03-19,-2,Expired,31.0,0.0,100.0,Critical,Write off - expired,868.0,1
+349,Fresh Vegetables,FRESH,2025-03-18,-3,Expired,33.0,0.0,100.0,Critical,Write off - expired,866.25,1
+839,Poultry,CHILLED,2025-03-17,-4,Expired,6.0,0.0,100.0,Critical,Write off - expired,864.0,1
+290,Dairy & Chilled,CHILLED,2025-03-19,-2,Expired,19.0,0.0,100.0,Critical,Write off - expired,856.9,1
+169,Fresh Fruits,FRESH,2025-03-20,-1,Expired,18.0,0.0,100.0,Critical,Write off - expired,842.4,1
+161,Fresh Vegetables,FRESH,2025-03-20,-1,Expired,32.0,0.0,100.0,Critical,Write off - expired,840.0,1
+304,Seafood,CHILLED,2025-03-19,-2,Expired,5.0,0.0,100.0,Critical,Write off - expired,836.0,1
+624,Seafood,CHILLED,2025-03-16,-5,Expired,5.0,0.0,85.0,Critical,Write off - expired,836.0,1
+628,Seafood,CHILLED,2025-03-16,-5,Expired,5.0,0.0,100.0,Critical,Write off - expired,836.0,1
+289,Fresh Vegetables,FRESH,2025-03-17,-4,Expired,31.0,0.0,100.0,Critical,Write off - expired,813.75,1
+136,Bakery,FRESH,2025-03-17,-4,Expired,29.0,0.0,100.0,Critical,Write off - expired,812.0,1
+398,Dairy & Chilled,CHILLED,2025-03-20,-1,Expired,18.0,0.0,90.0,Critical,Write off - expired,811.8,1
+509,Dairy & Chilled,CHILLED,2025-03-17,-4,Expired,18.0,0.0,100.0,Critical,Write off - expired,811.8,1
+379,Staples - Rice,AMBIENT,2025-03-18,-3,Expired,14.0,0.0,86.0,Critical,Write off - expired,800.8,1
+361,Dairy & Chilled,CHILLED,2025-03-16,-5,Expired,17.0,0.0,100.0,Critical,Write off - expired,766.7,1
+321,Staples - Pasta,AMBIENT,2025-03-18,-3,Expired,10.0,0.0,71.0,High,Write off - expired,765.0,1
+310,Staples - Rice,AMBIENT,2025-03-20,-1,Expired,13.0,0.0,86.0,Critical,Write off - expired,743.6,1
+419,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,13.0,0.0,71.0,High,Write off - expired,743.6,1
+536,Staples - Rice,AMBIENT,2025-03-19,-2,Expired,13.0,0.0,86.0,Critical,Write off - expired,743.6,1
+481,Dairy & Chilled,CHILLED,2025-03-19,-2,Expired,16.0,0.0,100.0,Critical,Write off - expired,721.6,1
+799,Poultry,CHILLED,2025-03-17,-4,Expired,5.0,0.0,100.0,Critical,Write off - expired,720.0,1
+897,Poultry,CHILLED,2025-03-20,-1,Expired,5.0,0.0,100.0,Critical,Write off - expired,720.0,1
+54,Ready-to-Cook,CHILLED,2025-03-17,-4,Expired,15.0,0.0,100.0,Critical,Write off - expired,714.0,1

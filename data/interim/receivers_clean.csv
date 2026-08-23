@@ -1,0 +1,1001 @@
+Receiver_ID,Name,Type,Stated_City,Contact,Contact_Normalised,Contact_Extension,Is_Contact_Valid,Demand_Archetype,Is_Dormant_Customer
+1,Donald Gomez,Shelter,Port Carlburgh,(955)922-5295,9559225295,,True,Dark Store Replenishment,False
+2,Laurie Ramos,Individual,Lewisburgh,761.042.1570,7610421570,,True,Retail Consumer,False
+3,Ashley Mckee,NGO,South Randalltown,691-023-0094x856,6910230094,856,True,Institutional Bulk Buyer,False
+4,Erika Rose,NGO,South Shaneville,8296491111,8296491111,,True,Institutional Bulk Buyer,False
+5,John Romero,Individual,Bakerport,067.491.0154,0674910154,,True,Retail Consumer,True
+6,Mandy Sutton PhD,Shelter,East Sharimouth,682-777-5357,6827775357,,True,Dark Store Replenishment,False
+7,Kenneth Baker,NGO,South Edwinborough,126-645-6386x4071,1266456386,4071,True,Institutional Bulk Buyer,False
+8,James Perez,Charity,Benjaminburgh,+1-986-748-6688,19867486688,,True,Community Bulk Buyer,True
+9,Emily Turner,Shelter,West Robert,001-631-022-6157x520,0016310226157,520,True,Dark Store Replenishment,False
+10,Mary Salazar,NGO,Wrightland,001-187-333-7518x11395,0011873337518,11395,True,Institutional Bulk Buyer,False
+11,Amber Pacheco,Individual,South Gregorymouth,+1-155-960-7276,11559607276,,True,Retail Consumer,True
+12,Jennifer Bishop,NGO,Katherineside,+1-801-363-6355x49805,18013636355,49805,True,Institutional Bulk Buyer,False
+13,Jamie Sutton,Shelter,Lake Matthewstad,001-176-847-8920x2687,0011768478920,2687,True,Dark Store Replenishment,True
+14,Brian Fischer,Shelter,Burkeside,947-041-3246x326,9470413246,326,True,Dark Store Replenishment,False
+15,Donald Kelly,NGO,Port Ronald,(935)798-5303,9357985303,,True,Institutional Bulk Buyer,False
+16,Elizabeth Lewis,NGO,Port Tara,500.386.3867x7565,5003863867,7565,True,Institutional Bulk Buyer,False
+17,Melissa Castillo,NGO,Silvaport,(699)232-9544,6992329544,,True,Institutional Bulk Buyer,True
+18,Lisa Williams,NGO,Moranhaven,360-505-5780x95688,3605055780,95688,True,Institutional Bulk Buyer,True
+19,Courtney Sanders,NGO,North Cynthiaberg,001-083-754-0501,0010837540501,,True,Institutional Bulk Buyer,True
+20,George Palmer,NGO,Sandrahaven,744.838.6083,7448386083,,True,Institutional Bulk Buyer,True
+21,Emily Davidson,NGO,Jonesside,001-893-473-0769x51510,0018934730769,51510,True,Institutional Bulk Buyer,True
+22,Kristina Meza,Shelter,Lake Nicole,+1-125-160-0319,11251600319,,True,Dark Store Replenishment,True
+23,Kurt Ward,Individual,Aliciabury,479-035-9976x19919,4790359976,19919,True,Retail Consumer,True
+24,Tammy Moore,Individual,Monicafort,721.105.5278,7211055278,,True,Retail Consumer,True
+25,Lisa Mcclain,NGO,Lake Elizabeth,292-153-9082x59361,2921539082,59361,True,Institutional Bulk Buyer,True
+26,Kimberly Lindsey,Charity,Port Matthewmouth,+1-979-511-1434x565,19795111434,565,True,Community Bulk Buyer,False
+27,Johnny Page,NGO,Susanfurt,251.922.2940,2519222940,,True,Institutional Bulk Buyer,False
+28,Mary Franklin,Individual,Courtneyfurt,001-046-188-9986x12178,0010461889986,12178,True,Retail Consumer,False
+29,Nicholas Robinson,NGO,Lake Kendra,930-104-8973x8326,9301048973,8326,True,Institutional Bulk Buyer,True
+30,Bruce Sanchez,Shelter,North Heather,598.459.1819x6171,5984591819,6171,True,Dark Store Replenishment,True
+31,Rose Powell,NGO,Spencermouth,247-152-7297x648,2471527297,648,True,Institutional Bulk Buyer,False
+32,Audrey Perez,Individual,Taylorfort,637-025-7736,6370257736,,True,Retail Consumer,False
+33,Anita Kerr,NGO,Walshfort,(568)992-9509,5689929509,,True,Institutional Bulk Buyer,False
+34,Megan Alvarez,Individual,North Robert,6244329386,6244329386,,True,Retail Consumer,False
+35,James Castaneda,Shelter,South Rachaelhaven,932-277-2945x55052,9322772945,55052,True,Dark Store Replenishment,False
+36,Teresa Davis,Charity,Olsonville,001-737-507-3051x34768,0017375073051,34768,True,Community Bulk Buyer,True
+37,Angel Adams,Shelter,West Erik,+1-785-849-9596x994,17858499596,994,True,Dark Store Replenishment,False
+38,Alexander Mullins,Charity,Josephview,(248)481-7680,2484817680,,True,Community Bulk Buyer,False
+39,John Ramirez,Shelter,Moorechester,(859)701-8773,8597018773,,True,Dark Store Replenishment,True
+40,Abigail Davis,Individual,West Carrie,(307)825-3197,3078253197,,True,Retail Consumer,True
+41,Julia Elliott,Shelter,Port Kellyburgh,+1-613-882-6551x33036,16138826551,33036,True,Dark Store Replenishment,True
+42,Maria Jacobs,NGO,Port Dawntown,(225)019-8954,2250198954,,True,Institutional Bulk Buyer,False
+43,Bobby Perry,Charity,Amberfort,(020)628-9733x57055,0206289733,57055,True,Community Bulk Buyer,False
+44,Andrew Lawson,Shelter,Davisborough,622.566.7870,6225667870,,True,Dark Store Replenishment,False
+45,Derek Potter,Charity,South Laurachester,497-372-7517x026,4973727517,026,True,Community Bulk Buyer,False
+46,Kevin Lee,Charity,East Teresahaven,354.253.8089,3542538089,,True,Community Bulk Buyer,True
+47,Taylor Dean,Shelter,Moorechester,297-100-5658,2971005658,,True,Dark Store Replenishment,False
+48,Jennifer Graham,Individual,East Saraport,001-979-746-0394x487,0019797460394,487,True,Retail Consumer,False
+49,Gabriel Nicholson,Charity,South Tonyaborough,030-052-3339x1285,0300523339,1285,True,Community Bulk Buyer,True
+50,Brian Gonzales,NGO,North Sarah,001-241-438-2803x907,0012414382803,907,True,Institutional Bulk Buyer,False
+51,Timothy Clark,Charity,Port Johnchester,217-662-1143x941,2176621143,941,True,Community Bulk Buyer,True
+52,Cheryl Dillon,NGO,Hornemouth,350.146.1578,3501461578,,True,Institutional Bulk Buyer,False
+53,Cassandra Owens,Shelter,Tomburgh,001-813-193-7735x105,0018131937735,105,True,Dark Store Replenishment,False
+54,Veronica Howard,NGO,Higginsmouth,(517)632-2362x07333,5176322362,07333,True,Institutional Bulk Buyer,True
+55,Erika Rodriguez,Shelter,Larastad,001-732-132-0041x81457,0017321320041,81457,True,Dark Store Replenishment,True
+56,Deborah Smith,Individual,Jasonshire,996.039.4276x36961,9960394276,36961,True,Retail Consumer,False
+57,Christopher Lozano,Individual,New Mary,217-827-0862,2178270862,,True,Retail Consumer,False
+58,Julia Madden,Shelter,Michaelton,(321)207-8844,3212078844,,True,Dark Store Replenishment,False
+59,Alicia Thomas,Charity,Lake Mary,(604)320-0347x3019,6043200347,3019,True,Community Bulk Buyer,False
+60,Jessica Rivas,NGO,Phillipborough,351-783-1595x022,3517831595,022,True,Institutional Bulk Buyer,True
+61,John Vazquez,Charity,South Kathleenbury,(237)065-6422x5123,2370656422,5123,True,Community Bulk Buyer,True
+62,Nichole Lewis,NGO,North Catherinefurt,777-445-5269x5255,7774455269,5255,True,Institutional Bulk Buyer,False
+63,David Turner,Charity,East William,4456052297,4456052297,,True,Community Bulk Buyer,False
+64,Debra Sheppard,Shelter,North Darinshire,001-726-678-1689,0017266781689,,True,Dark Store Replenishment,True
+65,Cody Gardner,NGO,Port Belinda,(565)395-0421x232,5653950421,232,True,Institutional Bulk Buyer,False
+66,Jade Jackson,Individual,West Jaclyn,098-158-2253x172,0981582253,172,True,Retail Consumer,False
+67,Rodney Walker,Shelter,Strongshire,001-833-385-7777x5891,0018333857777,5891,True,Dark Store Replenishment,True
+68,Wesley Thompson,Charity,Edwardburgh,+1-901-255-2891x97537,19012552891,97537,True,Community Bulk Buyer,False
+69,Scott Brown,NGO,East Dylan,302-197-9398x95559,3021979398,95559,True,Institutional Bulk Buyer,False
+70,Carolyn Whitaker,Individual,Gregoryville,6651783261,6651783261,,True,Retail Consumer,True
+71,Timothy Daniel,Charity,New Gloriaburgh,001-562-181-9662x9861,0015621819662,9861,True,Community Bulk Buyer,True
+72,Charles Davidson,Shelter,West Angelatown,+1-294-698-2957,12946982957,,True,Dark Store Replenishment,False
+73,Kimberly Mills,NGO,Christineton,288-821-5439,2888215439,,True,Institutional Bulk Buyer,True
+74,Patricia Smith,NGO,Laurafurt,(220)453-5600,2204535600,,True,Institutional Bulk Buyer,False
+75,Nicholas Smith,Charity,Manningtown,+1-605-970-1115,16059701115,,True,Community Bulk Buyer,False
+76,Anna Lopez,Individual,North Jenniferside,001-805-624-5306,0018056245306,,True,Retail Consumer,True
+77,Juan Spencer,Individual,North David,+1-144-242-7963x89583,11442427963,89583,True,Retail Consumer,False
+78,Aaron Davis,Shelter,Marshallton,231.082.0755,2310820755,,True,Dark Store Replenishment,True
+79,Meagan Ramirez,Charity,Angelaville,001-671-666-7691x55556,0016716667691,55556,True,Community Bulk Buyer,True
+80,Eric Jackson,Individual,Knightburgh,7326023388,7326023388,,True,Retail Consumer,True
+81,Theresa Ramirez,NGO,Port Gregoryport,+1-582-895-7478x325,15828957478,325,True,Institutional Bulk Buyer,True
+82,Laura Bennett,NGO,Evansside,(379)719-1693x40160,3797191693,40160,True,Institutional Bulk Buyer,True
+83,Julie Hines,NGO,Davidview,143-601-6545x48405,1436016545,48405,True,Institutional Bulk Buyer,True
+84,Deanna Lewis,NGO,East Kelli,0938550061,0938550061,,True,Institutional Bulk Buyer,True
+85,Jeffery Mueller,Charity,Lake John,3024932900,3024932900,,True,Community Bulk Buyer,True
+86,Jessica Grant,Charity,Smithshire,601.132.1809x716,6011321809,716,True,Community Bulk Buyer,False
+87,Tammy Walker MD,Charity,West Ronaldland,(982)044-7177,9820447177,,True,Community Bulk Buyer,False
+88,Eric Ryan DDS,NGO,Lake Daniel,001-677-794-6847x02126,0016777946847,02126,True,Institutional Bulk Buyer,False
+89,Mr. David Lambert,Individual,Robinsonside,(929)841-1999,9298411999,,True,Retail Consumer,True
+90,Alvin West,Shelter,Kellybury,(417)314-8724,4173148724,,True,Dark Store Replenishment,False
+91,Ashley James,Charity,Garrettborough,192-784-7581x225,1927847581,225,True,Community Bulk Buyer,True
+92,Bridget Peterson,NGO,Greenton,(509)037-6331x927,5090376331,927,True,Institutional Bulk Buyer,True
+93,Allison Bray,Individual,Alexatown,001-122-277-3588,0011222773588,,True,Retail Consumer,False
+94,Timothy Patel DVM,Charity,New Jessica,+1-046-832-9667x841,10468329667,841,True,Community Bulk Buyer,False
+95,Anthony Green,NGO,Laurafort,001-706-024-9230x5313,0017060249230,5313,True,Institutional Bulk Buyer,True
+96,Michael Walls,Individual,Carterside,650-930-7741,6509307741,,True,Retail Consumer,False
+97,Nathan May,Charity,South Veronicaburgh,(808)784-9354,8087849354,,True,Community Bulk Buyer,False
+98,Brian Cowan,Individual,Henryhaven,(234)142-1265x21005,2341421265,21005,True,Retail Consumer,False
+99,Nancy Silva,Individual,Russellville,929.221.3591x105,9292213591,105,True,Retail Consumer,False
+100,Melissa Little,NGO,Robertaborough,(250)263-7746x235,2502637746,235,True,Institutional Bulk Buyer,False
+101,Nicole Reid,Shelter,Hollytown,808.564.6895,8085646895,,True,Dark Store Replenishment,False
+102,Daniel Burton,Individual,North Matthewhaven,972.284.4190x487,9722844190,487,True,Retail Consumer,False
+103,Karen Cruz,Individual,West Justin,(500)583-5978,5005835978,,True,Retail Consumer,False
+104,Victor Reyes,Charity,North Joshuafort,+1-411-230-8872x5335,14112308872,5335,True,Community Bulk Buyer,False
+105,Trevor Wilson,NGO,North Pamela,001-651-719-1403x4050,0016517191403,4050,True,Institutional Bulk Buyer,False
+106,David Johnson,Individual,Lake Rebecca,035-019-0294,0350190294,,True,Retail Consumer,True
+107,Jessica Morris,NGO,Port Elizabethton,(137)776-1761,1377761761,,True,Institutional Bulk Buyer,False
+108,Suzanne Dawson,NGO,East Josephstad,+1-682-159-2143x3841,16821592143,3841,True,Institutional Bulk Buyer,True
+109,Rachel Nguyen,NGO,Theresamouth,(040)545-2043,0405452043,,True,Institutional Bulk Buyer,False
+110,Karla Castillo,NGO,Lake Michaelton,192-811-2685x97518,1928112685,97518,True,Institutional Bulk Buyer,True
+111,Deanna Flores,NGO,West Johnny,6692949581,6692949581,,True,Institutional Bulk Buyer,True
+112,Brady Lopez,Individual,Michaeltown,831.275.5906x807,8312755906,807,True,Retail Consumer,False
+113,Jonathan Young,Shelter,Georgeborough,164-864-1786x77029,1648641786,77029,True,Dark Store Replenishment,False
+114,John Chase,NGO,Meganton,530.424.6470x4854,5304246470,4854,True,Institutional Bulk Buyer,True
+115,Anthony Carter,Shelter,Scottmouth,(499)726-7360,4997267360,,True,Dark Store Replenishment,True
+116,Mark Lee,Individual,Port Teresa,001-983-757-6830x086,0019837576830,086,True,Retail Consumer,False
+117,Kelly Pierce,Shelter,East Heatherborough,517.232.1717,5172321717,,True,Dark Store Replenishment,True
+118,Matthew Tran,Charity,South Franciscoport,583.144.1560x457,5831441560,457,True,Community Bulk Buyer,False
+119,Jasmine Robertson,Individual,Deanview,001-388-078-6769x4237,0013880786769,4237,True,Retail Consumer,False
+120,Matthew Ramos,Shelter,Kennethberg,(503)563-9703x9449,5035639703,9449,True,Dark Store Replenishment,True
+121,Gavin Freeman,NGO,Ayalamouth,7826814168,7826814168,,True,Institutional Bulk Buyer,True
+122,Drew Cline,NGO,Port Patriciachester,517-828-7715,5178287715,,True,Institutional Bulk Buyer,False
+123,Teresa Williams,Charity,South Alexandraport,(673)228-8829x64732,6732288829,64732,True,Community Bulk Buyer,True
+124,Marie Andrade,Charity,Meghanfort,314-096-2823,3140962823,,True,Community Bulk Buyer,False
+125,Tammy Smith,Individual,Campbellchester,001-668-537-1925x410,0016685371925,410,True,Retail Consumer,False
+126,Heather Brown,NGO,North Lori,(836)116-1365x8718,8361161365,8718,True,Institutional Bulk Buyer,False
+127,Hayden Hill,NGO,North Roger,1431125754,1431125754,,True,Institutional Bulk Buyer,False
+128,Sarah Carter,Charity,New Benjamin,001-513-018-5852,0015130185852,,True,Community Bulk Buyer,False
+129,Denise Martinez,Charity,Drakeburgh,(463)887-8557x617,4638878557,617,True,Community Bulk Buyer,False
+130,Matthew Hughes,Charity,Marieview,468-431-4471,4684314471,,True,Community Bulk Buyer,False
+131,Shawn Mills,Charity,Jeffhaven,+1-951-192-1790,19511921790,,True,Community Bulk Buyer,False
+132,Katherine Gomez,Charity,South Jasonberg,(609)802-2108x3673,6098022108,3673,True,Community Bulk Buyer,False
+133,Robert Johnson,NGO,West James,301-749-5770,3017495770,,True,Institutional Bulk Buyer,True
+134,Emily Christian,Individual,Marcusberg,(724)629-2189x533,7246292189,533,True,Retail Consumer,False
+135,Jeanne Spencer,Shelter,Huntermouth,987-474-6001x775,9874746001,775,True,Dark Store Replenishment,True
+136,Katherine Murphy,NGO,New Elaine,0675064790,0675064790,,True,Institutional Bulk Buyer,True
+137,James Jones,NGO,Bakerfort,1224216342,1224216342,,True,Institutional Bulk Buyer,True
+138,Christina Potter,NGO,Phillipsbury,+1-366-144-4542x657,13661444542,657,True,Institutional Bulk Buyer,False
+139,Charles Martin,NGO,New Christopher,(586)009-0817x964,5860090817,964,True,Institutional Bulk Buyer,False
+140,Kristin Scott,Shelter,North Christina,598.905.9117,5989059117,,True,Dark Store Replenishment,False
+141,Christine Gray,Individual,Dawnview,001-466-538-0401,0014665380401,,True,Retail Consumer,True
+142,Melody Good,NGO,Wilsonfort,8802732716,8802732716,,True,Institutional Bulk Buyer,True
+143,Amanda Hendricks,Shelter,Nancyshire,009.494.1313,0094941313,,True,Dark Store Replenishment,True
+144,Jennifer Nelson,Individual,North Paul,(613)802-7241x644,6138027241,644,True,Retail Consumer,False
+145,David Hull,Shelter,Tanyachester,139.804.6633,1398046633,,True,Dark Store Replenishment,False
+146,John Cummings,Individual,Joshuamouth,1344646051,1344646051,,True,Retail Consumer,True
+147,Sara Wise,NGO,New Shannonbury,086-773-6881x8590,0867736881,8590,True,Institutional Bulk Buyer,True
+148,Robert Simon,NGO,North Amandafort,(172)646-7107x977,1726467107,977,True,Institutional Bulk Buyer,True
+149,Nathan Willis,NGO,Danielfort,830.318.9696x322,8303189696,322,True,Institutional Bulk Buyer,False
+150,Kelly Howe,Charity,Davidmouth,096.059.3098x621,0960593098,621,True,Community Bulk Buyer,False
+151,Lisa Eaton,Shelter,New Aimeemouth,342.869.6733,3428696733,,True,Dark Store Replenishment,False
+152,Jasmine Miranda,Individual,Caseyland,913.509.4800x3395,9135094800,3395,True,Retail Consumer,False
+153,Jason Holmes,Individual,Williamtown,+1-865-533-0612x9768,18655330612,9768,True,Retail Consumer,True
+154,Thomas Johnson,Shelter,Lake Victoriaport,6267945876,6267945876,,True,Dark Store Replenishment,False
+155,Christopher Kennedy,Shelter,Patriciaton,509-179-8044,5091798044,,True,Dark Store Replenishment,True
+156,Corey Mitchell,Charity,Jacobsmouth,001-392-115-8557x9367,0013921158557,9367,True,Community Bulk Buyer,False
+157,Jason Davis,Individual,Charleston,523-114-6883,5231146883,,True,Retail Consumer,True
+158,Gregory Murphy,Individual,South Ashley,(090)319-2480,0903192480,,True,Retail Consumer,False
+159,Angela Cortez,NGO,Lisaton,+1-685-216-4851x71780,16852164851,71780,True,Institutional Bulk Buyer,False
+160,Tracy Hartman,Charity,South Jill,+1-947-203-9101,19472039101,,True,Community Bulk Buyer,False
+161,Mary Nguyen,Charity,Mcclurestad,+1-453-182-2743x789,14531822743,789,True,Community Bulk Buyer,False
+162,Douglas Baxter,Individual,Amandaville,+1-139-598-2308x18363,11395982308,18363,True,Retail Consumer,False
+163,Jennifer Anderson,Charity,Daleshire,+1-073-375-4139,10733754139,,True,Community Bulk Buyer,True
+164,Aaron Scott,Charity,Heatherfurt,(075)863-3168x28937,0758633168,28937,True,Community Bulk Buyer,False
+165,Danielle Bailey,Shelter,East Sarahtown,(326)806-0927x09574,3268060927,09574,True,Dark Store Replenishment,True
+166,Danielle Willis,Charity,Ginamouth,870.458.3747x34840,8704583747,34840,True,Community Bulk Buyer,True
+167,Erica Fox,Charity,West Shawn,001-029-918-8786x2118,0010299188786,2118,True,Community Bulk Buyer,True
+168,Kayla Johnson,Shelter,East Timhaven,786.534.5065,7865345065,,True,Dark Store Replenishment,False
+169,Jon Stanton,Charity,Nguyenfurt,467-723-2786x8881,4677232786,8881,True,Community Bulk Buyer,True
+170,Adam Browning,Charity,Port Erica,196.596.9067,1965969067,,True,Community Bulk Buyer,False
+171,Suzanne Velasquez,NGO,Joanchester,(305)672-4633x961,3056724633,961,True,Institutional Bulk Buyer,False
+172,Nicole Brown,Charity,Thomaston,216-121-6760,2161216760,,True,Community Bulk Buyer,False
+173,Jason Moore,NGO,West Courtneyport,913.468.5154x18139,9134685154,18139,True,Institutional Bulk Buyer,False
+174,Matthew Johnson,Individual,Smithstad,285.859.0597,2858590597,,True,Retail Consumer,False
+175,Stephanie Hoffman,Individual,New Tiffany,(972)598-5363x199,9725985363,199,True,Retail Consumer,True
+176,Brendan Farley,NGO,Nicoleport,376.330.3007,3763303007,,True,Institutional Bulk Buyer,False
+177,Tonya Lucas,NGO,Robertsonchester,+1-913-542-6523x9521,19135426523,9521,True,Institutional Bulk Buyer,True
+178,Deanna Jarvis,Shelter,Port Emilymouth,(799)565-8611,7995658611,,True,Dark Store Replenishment,True
+179,Adam Hodge,Charity,West Krystalview,+1-163-751-5462x947,11637515462,947,True,Community Bulk Buyer,True
+180,Michelle Cook,Shelter,Peterhaven,(412)902-4858,4129024858,,True,Dark Store Replenishment,False
+181,Paul Evans,NGO,Smithshire,3222400397,3222400397,,True,Institutional Bulk Buyer,False
+182,Troy Miller,Charity,Seanside,8901485867,8901485867,,True,Community Bulk Buyer,True
+183,Nicole Walker,Individual,Thomasland,001-617-475-6913x02561,0016174756913,02561,True,Retail Consumer,False
+184,Matthew Sanchez,Individual,Port Melissa,001-715-920-1622x23981,0017159201622,23981,True,Retail Consumer,False
+185,Shannon Pineda,Individual,Lake Amanda,129-249-0893x786,1292490893,786,True,Retail Consumer,False
+186,John Massey,Shelter,Heathertown,4995907798,4995907798,,True,Dark Store Replenishment,True
+187,Amy Thomas,Shelter,Lake Erica,+1-215-295-0597x4795,12152950597,4795,True,Dark Store Replenishment,False
+188,Tina Ingram,Charity,Angelicatown,+1-967-134-3646x12054,19671343646,12054,True,Community Bulk Buyer,True
+189,Stephen Smith,Individual,Maxberg,(690)326-1349x605,6903261349,605,True,Retail Consumer,False
+190,Maria Jackson,Charity,North Shelby,016.041.6963x060,0160416963,060,True,Community Bulk Buyer,False
+191,Brent Anderson,Shelter,New Seanburgh,2254787600,2254787600,,True,Dark Store Replenishment,False
+192,Rhonda King,Individual,Toddborough,367-958-5492,3679585492,,True,Retail Consumer,False
+193,Jesse Brown,Charity,Figueroaport,001-481-425-0706x82893,0014814250706,82893,True,Community Bulk Buyer,False
+194,Alan Campbell,NGO,Shawmouth,(942)807-0793x71978,9428070793,71978,True,Institutional Bulk Buyer,False
+195,John Martin,Charity,New Jason,581-174-6644x358,5811746644,358,True,Community Bulk Buyer,False
+196,Tara Bauer,Charity,Port Dustin,(709)935-2878,7099352878,,True,Community Bulk Buyer,False
+197,Deanna James,Shelter,East Tinamouth,839-100-6940x3681,8391006940,3681,True,Dark Store Replenishment,True
+198,Scott Anderson,Individual,East Teresamouth,733.296.8887,7332968887,,True,Retail Consumer,True
+199,Ashley Rivers,Individual,East Sharon,+1-988-051-2193x6577,19880512193,6577,True,Retail Consumer,False
+200,Nicole Williams,NGO,East Jillian,+1-785-780-7784x633,17857807784,633,True,Institutional Bulk Buyer,True
+201,Calvin Lucas,Individual,Corybury,4177309502,4177309502,,True,Retail Consumer,False
+202,Veronica Coleman,NGO,North Mario,(096)512-5528x76619,0965125528,76619,True,Institutional Bulk Buyer,False
+203,Vincent Matthews,Shelter,Allenmouth,0335998576,0335998576,,True,Dark Store Replenishment,False
+204,Rachel Thomas,Individual,North Lindachester,(417)873-5848x16786,4178735848,16786,True,Retail Consumer,False
+205,Kimberly Wilkins,Charity,West Casey,3783162949,3783162949,,True,Community Bulk Buyer,False
+206,Ashley Brooks,Individual,Ramseystad,428.820.9314,4288209314,,True,Retail Consumer,True
+207,Nicholas Holloway,Shelter,South Kendraville,719-821-9201,7198219201,,True,Dark Store Replenishment,True
+208,Michael Flores,Charity,Andrewmouth,+1-972-682-8043x628,19726828043,628,True,Community Bulk Buyer,True
+209,Gina Payne,Individual,Steveberg,(960)884-6634x1029,9608846634,1029,True,Retail Consumer,True
+210,Tara Mcmahon,NGO,South Anna,283-528-8473,2835288473,,True,Institutional Bulk Buyer,True
+211,Judy Griffith,Charity,Baileyville,+1-255-391-6382x12809,12553916382,12809,True,Community Bulk Buyer,False
+212,Ronald Gonzalez,Shelter,Stevenmouth,+1-946-378-3210x0415,19463783210,0415,True,Dark Store Replenishment,False
+213,Kelly Barber,NGO,Emilymouth,259-420-4088x04690,2594204088,04690,True,Institutional Bulk Buyer,False
+214,Corey Rodriguez,NGO,New Roseville,+1-866-544-7425x907,18665447425,907,True,Institutional Bulk Buyer,False
+215,Mr. Matthew Johnson DDS,Charity,Port Stephen,1733110659,1733110659,,True,Community Bulk Buyer,False
+216,Morgan Massey,Charity,West Amybury,929-286-6902,9292866902,,True,Community Bulk Buyer,False
+217,Kelsey Holloway DDS,Charity,Ashleyborough,(300)705-1978x78749,3007051978,78749,True,Community Bulk Buyer,True
+218,Corey Lamb,Charity,New Daniel,882-893-9920,8828939920,,True,Community Bulk Buyer,False
+219,Alex Rogers,Charity,Lake Austinmouth,+1-017-613-1019,10176131019,,True,Community Bulk Buyer,False
+220,Cassandra Mendoza,NGO,Dantown,2612673922,2612673922,,True,Institutional Bulk Buyer,False
+221,Rebecca Goodman,Shelter,Robinsonland,(392)221-8538x523,3922218538,523,True,Dark Store Replenishment,False
+222,Stephanie Jones,Shelter,West Aaronport,001-029-940-1111,0010299401111,,True,Dark Store Replenishment,False
+223,David Henderson,Charity,Hallside,(976)946-9613,9769469613,,True,Community Bulk Buyer,False
+224,Franklin Kelley,Charity,East Jacob,2077678809,2077678809,,True,Community Bulk Buyer,True
+225,Joseph Bowman,NGO,West Jessica,001-363-434-2847x24463,0013634342847,24463,True,Institutional Bulk Buyer,False
+226,Daniel Kerr,Charity,Fergusonton,(548)955-9384x8406,5489559384,8406,True,Community Bulk Buyer,False
+227,Samuel Hodge,NGO,Port Maria,302-463-7516,3024637516,,True,Institutional Bulk Buyer,False
+228,Joanna Wilkins,Charity,Singletonview,(796)888-1488,7968881488,,True,Community Bulk Buyer,False
+229,Tina Watkins,Shelter,Bushview,7774795306,7774795306,,True,Dark Store Replenishment,False
+230,Nathaniel Moreno,NGO,Poolestad,(816)818-9063x631,8168189063,631,True,Institutional Bulk Buyer,True
+231,Christopher Barrett,Charity,Port Brianville,+1-099-740-1254x66035,10997401254,66035,True,Community Bulk Buyer,True
+232,David Smith,Charity,Davidshire,106.465.7709,1064657709,,True,Community Bulk Buyer,True
+233,Alicia Porter,Charity,Port Ericmouth,001-652-614-2884x66578,0016526142884,66578,True,Community Bulk Buyer,False
+234,Keith Atkinson,Charity,Lake Julia,686-968-4161x069,6869684161,069,True,Community Bulk Buyer,True
+235,Megan Freeman,NGO,Rogerburgh,+1-510-274-6183x0559,15102746183,0559,True,Institutional Bulk Buyer,False
+236,Duane Burnett,Charity,New Derek,001-590-114-4533x323,0015901144533,323,True,Community Bulk Buyer,True
+237,Cathy Adams,Shelter,West Josephshire,269-061-4726,2690614726,,True,Dark Store Replenishment,False
+238,Kendra Krause,NGO,Davisburgh,(450)032-0502,4500320502,,True,Institutional Bulk Buyer,True
+239,Lindsay Garcia,NGO,North Kimberlyport,0722151225,0722151225,,True,Institutional Bulk Buyer,False
+240,Ronald Miller,Shelter,Edwardsside,0180633263,0180633263,,True,Dark Store Replenishment,False
+241,Elizabeth Dunn,Charity,Wilsonfurt,(069)221-0114,0692210114,,True,Community Bulk Buyer,False
+242,Matthew Pearson,NGO,Garciaview,6212235497,6212235497,,True,Institutional Bulk Buyer,False
+243,Alexis Smith,NGO,West Vickie,001-272-079-3939x93350,0012720793939,93350,True,Institutional Bulk Buyer,True
+244,Jason Ramos,Shelter,Carolhaven,146.014.0992x777,1460140992,777,True,Dark Store Replenishment,True
+245,Rebecca Sanchez,Shelter,New Craig,586-413-7361,5864137361,,True,Dark Store Replenishment,False
+246,Kristi Wagner,Shelter,Lake Darrellburgh,264-255-1562,2642551562,,True,Dark Store Replenishment,False
+247,John Mitchell,Charity,Aaronshire,001-095-184-7835,0010951847835,,True,Community Bulk Buyer,True
+248,Victoria Lee,Charity,New Abigail,979-786-2359x15290,9797862359,15290,True,Community Bulk Buyer,True
+249,Zachary Lewis,Charity,Lake Kelli,0318694632,0318694632,,True,Community Bulk Buyer,False
+250,Jamie Ferguson,Charity,Jenniferberg,001-052-150-4048x243,0010521504048,243,True,Community Bulk Buyer,False
+251,Sarah Hodges,NGO,Martinland,001-016-163-1445,0010161631445,,True,Institutional Bulk Buyer,True
+252,Angela Dunlap,Individual,New Julian,854.203.2129,8542032129,,True,Retail Consumer,True
+253,Adam Pittman,NGO,West Christiantown,455.915.1588x8706,4559151588,8706,True,Institutional Bulk Buyer,True
+254,Felicia Wilkinson,Shelter,Williamsfort,4034230469,4034230469,,True,Dark Store Replenishment,False
+255,Walter Myers,Individual,New Tina,+1-285-278-8381x0454,12852788381,0454,True,Retail Consumer,False
+256,Derek Wilson,Individual,Christopherland,+1-963-859-7585x002,19638597585,002,True,Retail Consumer,False
+257,David Bryant,Shelter,South Amy,434-290-3119x1927,4342903119,1927,True,Dark Store Replenishment,True
+258,Scott Grant,Individual,Port Samantha,001-691-849-8860x97955,0016918498860,97955,True,Retail Consumer,False
+259,Aimee Stone,NGO,Barnesport,104-394-7041x83013,1043947041,83013,True,Institutional Bulk Buyer,False
+260,Patricia White,Charity,Lake Jessicaborough,(434)635-4716x587,4346354716,587,True,Community Bulk Buyer,True
+261,Maria Lang,NGO,East Moniquemouth,(795)261-1223x445,7952611223,445,True,Institutional Bulk Buyer,True
+262,Autumn Reed,NGO,East John,+1-001-202-0048,10012020048,,True,Institutional Bulk Buyer,False
+263,Ann Mcclure,Shelter,West Johnmouth,335.776.9231,3357769231,,True,Dark Store Replenishment,True
+264,Sandra Townsend DVM,NGO,West Kelly,+1-135-886-0842x42924,11358860842,42924,True,Institutional Bulk Buyer,True
+265,Rebecca May,Individual,Murrayview,(783)144-3726,7831443726,,True,Retail Consumer,True
+266,Stacy Mayo,Shelter,Bauerton,+1-364-925-2936x855,13649252936,855,True,Dark Store Replenishment,False
+267,Randall Robbins,Shelter,Dylanton,+1-382-112-6000,13821126000,,True,Dark Store Replenishment,False
+268,Steven Morton Jr.,Shelter,Kellybury,(884)503-7406,8845037406,,True,Dark Store Replenishment,True
+269,Mrs. Paula Jones,Individual,Emilymouth,(935)377-2742x36543,9353772742,36543,True,Retail Consumer,False
+270,Darlene Fernandez,Shelter,Monicaton,0792874429,0792874429,,True,Dark Store Replenishment,True
+271,Mark Hartman,Individual,East Ashleyshire,818-015-1582,8180151582,,True,Retail Consumer,False
+272,Walter Carter,Shelter,Brianchester,(170)734-4123x02001,1707344123,02001,True,Dark Store Replenishment,False
+273,Jonathan Soto,Charity,Autumnbury,247-993-8111x9057,2479938111,9057,True,Community Bulk Buyer,True
+274,Robin Ross,Individual,East Williamborough,(780)754-0093,7807540093,,True,Retail Consumer,False
+275,Michael Johnson,Individual,Longmouth,081.042.8712,0810428712,,True,Retail Consumer,False
+276,Scott Hunter,Individual,Greenton,074.305.5053x60975,0743055053,60975,True,Retail Consumer,False
+277,Austin Jones,Charity,Brandonside,(601)474-8397x472,6014748397,472,True,Community Bulk Buyer,True
+278,Jay Roberts,Shelter,West Christopher,(435)815-1380x935,4358151380,935,True,Dark Store Replenishment,True
+279,Angela Wyatt,Charity,Port Jessica,592.913.1646x3179,5929131646,3179,True,Community Bulk Buyer,False
+280,Jesse Miller,Shelter,Port Samanthamouth,142.076.4130x9854,1420764130,9854,True,Dark Store Replenishment,True
+281,Mrs. Kristin Adams DDS,Charity,Lake Christychester,073-764-3235,0737643235,,True,Community Bulk Buyer,False
+282,Lisa Pitts,Shelter,Lake Stephenport,001-709-342-3522,0017093423522,,True,Dark Store Replenishment,False
+283,Edward Cook,Charity,Isaiahtown,990-534-5202x158,9905345202,158,True,Community Bulk Buyer,False
+284,Beth Sanchez,NGO,Dustinfurt,896.737.8178x2821,8967378178,2821,True,Institutional Bulk Buyer,True
+285,Derrick Curtis,NGO,Stephaniechester,140-095-1639x5596,1400951639,5596,True,Institutional Bulk Buyer,False
+286,Travis Hughes,Shelter,Castilloland,(905)976-6704x97813,9059766704,97813,True,Dark Store Replenishment,True
+287,Jennifer Johnson,Charity,Burnettton,7970971389,7970971389,,True,Community Bulk Buyer,False
+288,Christopher Larsen,NGO,Susanview,146-422-6270,1464226270,,True,Institutional Bulk Buyer,True
+289,Nathan Reynolds,Shelter,Lake Tina,0295226591,0295226591,,True,Dark Store Replenishment,True
+290,Karen Brennan,Shelter,Hannahside,6935324960,6935324960,,True,Dark Store Replenishment,True
+291,Dawn Thompson,Charity,North Josephland,141.973.6585,1419736585,,True,Community Bulk Buyer,True
+292,Mrs. Emily Smith DVM,NGO,Shermantown,(348)542-4932x868,3485424932,868,True,Institutional Bulk Buyer,False
+293,Randy Roach,Charity,East Bryan,888-534-4534,8885344534,,True,Community Bulk Buyer,False
+294,Cynthia Horton,NGO,Jamesstad,535.576.5970x774,5355765970,774,True,Institutional Bulk Buyer,False
+295,Joseph Williams,Individual,East Dale,001-112-513-9413,0011125139413,,True,Retail Consumer,False
+296,Pamela Santos,Shelter,Lake Michael,865.186.5350x045,8651865350,045,True,Dark Store Replenishment,True
+297,Deanna Daniels,Individual,Aguilarstad,001-436-929-2288,0014369292288,,True,Retail Consumer,False
+298,Robert Burke,NGO,Marksmouth,995.297.8023x0932,9952978023,0932,True,Institutional Bulk Buyer,False
+299,Michael Curtis,Shelter,Alexanderbury,+1-523-687-8881x66849,15236878881,66849,True,Dark Store Replenishment,False
+300,Jeanne Benjamin,NGO,North Alexander,595.000.7971x3446,5950007971,3446,True,Institutional Bulk Buyer,False
+301,Kristina Simpson,NGO,Melissaport,3752453906,3752453906,,True,Institutional Bulk Buyer,False
+302,Daniel Moore,Charity,Port Richard,176-809-8232x828,1768098232,828,True,Community Bulk Buyer,False
+303,Joseph Davis,NGO,Millerport,779.802.6319x67760,7798026319,67760,True,Institutional Bulk Buyer,False
+304,Jennifer Ayala,NGO,Edwardshaven,(929)015-8411x75681,9290158411,75681,True,Institutional Bulk Buyer,True
+305,Brendan Vargas,NGO,Kellyville,981.660.6741x707,9816606741,707,True,Institutional Bulk Buyer,False
+306,Donna Williams,Charity,Calebview,083-313-0990x09518,0833130990,09518,True,Community Bulk Buyer,False
+307,Logan Becker,Charity,North Patriciamouth,+1-226-239-1432,12262391432,,True,Community Bulk Buyer,True
+308,Robin Pena,NGO,Cynthiashire,691-775-8145,6917758145,,True,Institutional Bulk Buyer,False
+309,Bryan Smith,Individual,New Julia,001-127-550-6441x5817,0011275506441,5817,True,Retail Consumer,True
+310,Gary Adams,Individual,New Sara,001-323-823-4026x61837,0013238234026,61837,True,Retail Consumer,False
+311,Tina Jackson,Charity,Geraldchester,103-002-5677,1030025677,,True,Community Bulk Buyer,True
+312,Pamela Morales,NGO,Schaeferfort,(791)624-2530x9708,7916242530,9708,True,Institutional Bulk Buyer,True
+313,David Marsh,Shelter,North Kimberlyfort,(498)526-5768x31348,4985265768,31348,True,Dark Store Replenishment,True
+314,Kelsey Smith,Shelter,Haleymouth,(764)989-3036x77897,7649893036,77897,True,Dark Store Replenishment,False
+315,Anthony Harris,Individual,West Aaronberg,811-306-2805,8113062805,,True,Retail Consumer,True
+316,Jacob Montoya,NGO,Meganmouth,609.858.6366x85166,6098586366,85166,True,Institutional Bulk Buyer,True
+317,Martha Flores,NGO,Lake Glenview,568.426.0750,5684260750,,True,Institutional Bulk Buyer,False
+318,Michael Carter,Charity,Danielborough,+1-149-468-9647x5327,11494689647,5327,True,Community Bulk Buyer,False
+319,Donald Bender,Charity,Andersenfort,(262)899-6349x569,2628996349,569,True,Community Bulk Buyer,False
+320,Carmen Barker,Shelter,North Williamview,001-151-284-3163,0011512843163,,True,Dark Store Replenishment,False
+321,Wanda Wise,Shelter,South Bethanyport,(940)028-0493x49472,9400280493,49472,True,Dark Store Replenishment,False
+322,Stephanie Mathews,Shelter,North Ashleymouth,+1-852-242-7762x49312,18522427762,49312,True,Dark Store Replenishment,False
+323,Linda Banks,Individual,New Sarahmouth,323-540-9403x92583,3235409403,92583,True,Retail Consumer,False
+324,Kristine Martin,NGO,Thompsonhaven,444.954.4127x16438,4449544127,16438,True,Institutional Bulk Buyer,False
+325,Lawrence Owens,Individual,South Amybury,+1-565-748-7655,15657487655,,True,Retail Consumer,True
+326,Douglas Jacobs,NGO,East Gina,819-072-2490x353,8190722490,353,True,Institutional Bulk Buyer,True
+327,Aaron Keller,Shelter,Melissaview,799.568.0302,7995680302,,True,Dark Store Replenishment,False
+328,Carlos Lawrence,Individual,New Justinhaven,272.580.3538,2725803538,,True,Retail Consumer,False
+329,Christine Patterson,Individual,Edwardfort,001-270-907-0981x5520,0012709070981,5520,True,Retail Consumer,False
+330,Kimberly Hamilton,Individual,North Bruce,398-486-8232x9944,3984868232,9944,True,Retail Consumer,False
+331,Shane Stein,Individual,Reidton,(086)799-6277x14274,0867996277,14274,True,Retail Consumer,False
+332,Raymond Harris,Charity,Hammondfort,173.185.2783,1731852783,,True,Community Bulk Buyer,True
+333,Gabriel Vargas,Charity,Chaseview,001-343-254-2598,0013432542598,,True,Community Bulk Buyer,True
+334,Gina Wu DDS,Shelter,Lake Melindaside,(484)350-0946,4843500946,,True,Dark Store Replenishment,True
+335,Deborah Sexton,Shelter,Victoriastad,899-936-4720x6569,8999364720,6569,True,Dark Store Replenishment,True
+336,Laura Marshall,Charity,East Lisafurt,+1-389-167-7916x81453,13891677916,81453,True,Community Bulk Buyer,False
+337,Jennifer Schmidt,Individual,South Michelleshire,007-561-4094x27296,0075614094,27296,True,Retail Consumer,False
+338,Patrick Zimmerman,Shelter,Thomasberg,(913)638-9318x024,9136389318,024,True,Dark Store Replenishment,True
+339,Dustin Johnson,Individual,Gomezmouth,001-171-995-2815x84366,0011719952815,84366,True,Retail Consumer,False
+340,John Baxter,NGO,New William,894-441-9136x66913,8944419136,66913,True,Institutional Bulk Buyer,True
+341,Anna Buckley,Individual,Murphyfort,421.281.9097x013,4212819097,013,True,Retail Consumer,False
+342,Kristina Vargas,Charity,Lake Rebeccaton,364.779.6707x066,3647796707,066,True,Community Bulk Buyer,False
+343,Roberto Stanley,Shelter,Melindaview,(273)299-4177x0763,2732994177,0763,True,Dark Store Replenishment,True
+344,Barbara Velasquez,Charity,Priceborough,(669)247-4183,6692474183,,True,Community Bulk Buyer,False
+345,Eric Ramos,Individual,Rushfurt,515.928.1587x32812,5159281587,32812,True,Retail Consumer,False
+346,Mr. Mark Knight DVM,Charity,East Joseph,757-796-7872x2411,7577967872,2411,True,Community Bulk Buyer,True
+347,Michael Keller,Individual,New Derek,(000)572-1246x444,0005721246,444,True,Retail Consumer,False
+348,Donna Hughes,Individual,Maryfort,352-520-3779x375,3525203779,375,True,Retail Consumer,False
+349,Gwendolyn Johnson,Individual,West James,649.714.9926,6497149926,,True,Retail Consumer,True
+350,Sylvia Stanley,Shelter,Jenniferbury,065-230-0281,0652300281,,True,Dark Store Replenishment,False
+351,Kerry Jones,Charity,New Christopher,725-779-5651,7257795651,,True,Community Bulk Buyer,False
+352,Cody Martin,Individual,Angelamouth,(239)678-6580x09652,2396786580,09652,True,Retail Consumer,False
+353,Mrs. Stacey Morales MD,Individual,Juliastad,866.050.9817,8660509817,,True,Retail Consumer,False
+354,Kimberly Nelson,Charity,Lake Lesliemouth,(009)475-3945,0094753945,,True,Community Bulk Buyer,False
+355,Brian Hoffman,Shelter,Lake Dillonborough,(718)753-5421x7242,7187535421,7242,True,Dark Store Replenishment,False
+356,Brian Cherry,Charity,Swansonport,+1-673-372-2010,16733722010,,True,Community Bulk Buyer,True
+357,Jacob Orozco,Individual,West Jeffrey,787-834-8225,7878348225,,True,Retail Consumer,False
+358,Brian Davis,Charity,Williamsfort,(750)646-5852,7506465852,,True,Community Bulk Buyer,False
+359,Travis Walker,NGO,West Dan,(843)905-0785,8439050785,,True,Institutional Bulk Buyer,True
+360,Tammy Boone,Shelter,New Christopher,301.713.7646x501,3017137646,501,True,Dark Store Replenishment,False
+361,Samuel Lewis,Individual,North Nicole,001-381-807-5033x358,0013818075033,358,True,Retail Consumer,False
+362,Elizabeth Collins,Shelter,Johnland,(601)532-8275x383,6015328275,383,True,Dark Store Replenishment,False
+363,Stephanie West,Charity,North Jamesfurt,001-794-254-5542,0017942545542,,True,Community Bulk Buyer,True
+364,Keith Gray,Charity,New Corey,001-297-087-3713x91812,0012970873713,91812,True,Community Bulk Buyer,True
+365,Melissa Green,Shelter,South John,621.698.0426x1205,6216980426,1205,True,Dark Store Replenishment,True
+366,Tony Holmes,NGO,Jaredport,623.131.4040x0485,6231314040,0485,True,Institutional Bulk Buyer,True
+367,Ricardo Roberts,Individual,West Matthewborough,(371)857-1738x24461,3718571738,24461,True,Retail Consumer,False
+368,Debra Murray,NGO,Duncanchester,566-832-5437,5668325437,,True,Institutional Bulk Buyer,False
+369,Sherry Hall,NGO,Davidmouth,256-166-3623x2267,2561663623,2267,True,Institutional Bulk Buyer,True
+370,Tara Johns,Individual,Paulmouth,374.171.5991x58449,3741715991,58449,True,Retail Consumer,False
+371,William Frederick,NGO,Port Dean,001-228-551-9866,0012285519866,,True,Institutional Bulk Buyer,False
+372,Harold Bowen,Charity,South Barbaraburgh,732.692.1653x04238,7326921653,04238,True,Community Bulk Buyer,False
+373,Seth Esparza,Shelter,Port Brandonberg,2597616873,2597616873,,True,Dark Store Replenishment,False
+374,Ricky Walker,Individual,Port Johnstad,001-066-700-7862x511,0010667007862,511,True,Retail Consumer,False
+375,Melissa Smith,Shelter,Lake Stevenburgh,+1-616-230-5539,16162305539,,True,Dark Store Replenishment,False
+376,John Reeves,NGO,Jamieview,+1-050-306-9244x20943,10503069244,20943,True,Institutional Bulk Buyer,False
+377,Patrick Campbell,NGO,Leeton,7058064686,7058064686,,True,Institutional Bulk Buyer,False
+378,Brandi Buckley,Shelter,Lawrencechester,518-742-2945x12087,5187422945,12087,True,Dark Store Replenishment,False
+379,Tara Graham,Shelter,Lake Cory,617.869.7697,6178697697,,True,Dark Store Replenishment,False
+380,Heather Silva,Charity,Lake Ryan,1340826530,1340826530,,True,Community Bulk Buyer,False
+381,Yvette Huffman,Charity,Reevestown,8398518386,8398518386,,True,Community Bulk Buyer,False
+382,Patricia Stevens,Shelter,Perezport,001-628-479-0049x980,0016284790049,980,True,Dark Store Replenishment,False
+383,Melissa Kennedy,Individual,West Tina,(129)335-4916x24644,1293354916,24644,True,Retail Consumer,True
+384,Anthony Guerra,Charity,North Michelle,102.222.7070x5313,1022227070,5313,True,Community Bulk Buyer,False
+385,William Barnes,Shelter,Kellyfurt,(257)241-0749x262,2572410749,262,True,Dark Store Replenishment,False
+386,Mary Hopkins,Individual,Tiffanyport,001-476-350-8465x7500,0014763508465,7500,True,Retail Consumer,False
+387,Michael Proctor,Charity,Lisafurt,(119)549-4969,1195494969,,True,Community Bulk Buyer,True
+388,Nicole Mueller,Charity,Rachelberg,241-269-1178,2412691178,,True,Community Bulk Buyer,False
+389,Kelly Buchanan,Charity,Lake Jonathanchester,106-927-5178x0789,1069275178,0789,True,Community Bulk Buyer,False
+390,Victor Crawford,NGO,New Brandonton,+1-389-087-5252x62752,13890875252,62752,True,Institutional Bulk Buyer,False
+391,Regina Munoz,NGO,Lake Clinton,585.955.3149,5859553149,,True,Institutional Bulk Buyer,False
+392,Tracy Douglas,NGO,Gordonstad,+1-084-522-8932x8580,10845228932,8580,True,Institutional Bulk Buyer,False
+393,Dana Simmons,Shelter,West Jorge,005-720-2323x75794,0057202323,75794,True,Dark Store Replenishment,True
+394,Kyle Kerr,Charity,Sarahville,(065)853-7158x4157,0658537158,4157,True,Community Bulk Buyer,False
+395,Joseph Davis,Charity,Sherryhaven,426-870-2757x6102,4268702757,6102,True,Community Bulk Buyer,False
+396,Allison Martinez,NGO,New Amy,(945)511-1142x655,9455111142,655,True,Institutional Bulk Buyer,False
+397,Mr. Robert Rivera II,Individual,Bergerport,+1-470-154-5478x4289,14701545478,4289,True,Retail Consumer,False
+398,Alex White,Charity,Port Carmen,(226)363-8449,2263638449,,True,Community Bulk Buyer,False
+399,Jennifer Hughes,Charity,West Donnaton,001-147-430-1204x8556,0011474301204,8556,True,Community Bulk Buyer,False
+400,John Byrd,Shelter,West Randall,(219)313-6702x212,2193136702,212,True,Dark Store Replenishment,False
+401,Leslie Acevedo,Charity,Lake Matthew,(028)737-3556x89803,0287373556,89803,True,Community Bulk Buyer,False
+402,Nicholas Mosley MD,Individual,North Manuel,+1-759-332-7128,17593327128,,True,Retail Consumer,True
+403,John Collins,Shelter,New Deborahville,001-237-766-3335,0012377663335,,True,Dark Store Replenishment,True
+404,Marissa Fischer,Shelter,New Kevin,(454)463-8142x8597,4544638142,8597,True,Dark Store Replenishment,False
+405,David Evans,Shelter,Chambersmouth,(316)221-9715,3162219715,,True,Dark Store Replenishment,True
+406,Ashley Martinez,NGO,Lake Crystal,151-521-2736,1515212736,,True,Institutional Bulk Buyer,False
+407,Arthur Thomas,Charity,Clarkhaven,001-797-615-8560x7849,0017976158560,7849,True,Community Bulk Buyer,False
+408,Jennifer Mccoy,Individual,Morganville,(430)171-1148x1808,4301711148,1808,True,Retail Consumer,False
+409,Matthew Simmons PhD,Shelter,Brandonhaven,001-040-668-4559x58950,0010406684559,58950,True,Dark Store Replenishment,False
+410,Betty Reid,Charity,North Abigail,001-526-626-7117x20926,0015266267117,20926,True,Community Bulk Buyer,False
+411,Eric Kaiser,Shelter,West Mikayla,001-493-969-0455x844,0014939690455,844,True,Dark Store Replenishment,True
+412,David Carney,NGO,Port Dianemouth,001-710-732-1565x428,0017107321565,428,True,Institutional Bulk Buyer,False
+413,Dennis Schultz,NGO,New Natalieland,(348)049-0216,3480490216,,True,Institutional Bulk Buyer,False
+414,Dr. Matthew Hughes DDS,NGO,Christopherchester,+1-126-714-2290x91321,11267142290,91321,True,Institutional Bulk Buyer,False
+415,Kevin Blair,Individual,Lake Laurenburgh,(887)033-5757x4595,8870335757,4595,True,Retail Consumer,False
+416,Ernest Cox,Shelter,Christinaland,(061)462-4166,0614624166,,True,Dark Store Replenishment,False
+417,Justin Santos,NGO,Rayfurt,953.221.6291x3146,9532216291,3146,True,Institutional Bulk Buyer,False
+418,Miss Mary Turner,Charity,North Holly,899-330-2450,8993302450,,True,Community Bulk Buyer,False
+419,Teresa Jackson,Shelter,Port Thomasstad,001-620-115-6715x07034,0016201156715,07034,True,Dark Store Replenishment,False
+420,Susan Green,Charity,Josephborough,+1-716-778-7428x09975,17167787428,09975,True,Community Bulk Buyer,False
+421,Jonathan Copeland,Shelter,Jonathanview,836.048.1897x257,8360481897,257,True,Dark Store Replenishment,True
+422,Tina Bean,Charity,South Tyler,001-877-090-0264x425,0018770900264,425,True,Community Bulk Buyer,True
+423,Christine Bell,Individual,South Edwardburgh,(172)033-3196x74489,1720333196,74489,True,Retail Consumer,False
+424,Pamela Harris,Charity,Lewisfort,320-562-3060,3205623060,,True,Community Bulk Buyer,False
+425,Robert Chavez,NGO,Chadport,(886)049-9104x019,8860499104,019,True,Institutional Bulk Buyer,False
+426,Jose Rivas,Shelter,Rosaleschester,001-411-455-9848x386,0014114559848,386,True,Dark Store Replenishment,False
+427,Toni Johnson,NGO,Lake Steven,(045)229-8601,0452298601,,True,Institutional Bulk Buyer,True
+428,Elizabeth Galvan,NGO,Lake Karen,+1-896-018-1230,18960181230,,True,Institutional Bulk Buyer,True
+429,Daniel Williams,Shelter,Russellburgh,2886093038,2886093038,,True,Dark Store Replenishment,False
+430,April Johnson,NGO,Pagemouth,(540)486-0312,5404860312,,True,Institutional Bulk Buyer,True
+431,Mr. Gregory Thompson,Charity,East Douglas,725.348.5813x15130,7253485813,15130,True,Community Bulk Buyer,True
+432,Julie Brown,NGO,East Melissaport,(544)200-6673x39918,5442006673,39918,True,Institutional Bulk Buyer,False
+433,Michael Dunn,Individual,Lake Kyleside,001-263-994-2712,0012639942712,,True,Retail Consumer,True
+434,Jason Alvarez,NGO,South Connorview,(107)164-5994,1071645994,,True,Institutional Bulk Buyer,True
+435,Whitney Evans,Shelter,Martinezside,001-355-911-9659,0013559119659,,True,Dark Store Replenishment,False
+436,Jacqueline Turner,NGO,Robertsport,937.841.8251,9378418251,,True,Institutional Bulk Buyer,False
+437,Lindsey Lewis,Shelter,West Rogerview,001-610-209-8312,0016102098312,,True,Dark Store Replenishment,False
+438,Jane Davis,Individual,Lake Joshuaville,001-480-554-8487x778,0014805548487,778,True,Retail Consumer,False
+439,Erika Lopez,Shelter,North Margarethaven,117.027.1702,1170271702,,True,Dark Store Replenishment,False
+440,Alexander Walsh,Individual,Troyshire,001-443-638-7858x7009,0014436387858,7009,True,Retail Consumer,False
+441,Cynthia Johnson,Charity,West Cherylland,716.098.0270x507,7160980270,507,True,Community Bulk Buyer,True
+442,Natasha Harper,NGO,Port Sara,(474)763-3272x81635,4747633272,81635,True,Institutional Bulk Buyer,False
+443,Brittany Anderson,Individual,Port Michaelmouth,610-921-4134x12104,6109214134,12104,True,Retail Consumer,True
+444,Michael Simmons,Individual,Coreymouth,427-237-3480x5364,4272373480,5364,True,Retail Consumer,True
+445,Christopher Williams,NGO,North Kathryn,(304)550-4023x26262,3045504023,26262,True,Institutional Bulk Buyer,True
+446,Eric Mays,NGO,Port Deborahbury,555-698-7496x465,5556987496,465,True,Institutional Bulk Buyer,False
+447,Erika West,Individual,Mikemouth,409.663.4270x89860,4096634270,89860,True,Retail Consumer,True
+448,Nicholas Harrison,Shelter,New Timothymouth,0155752106,0155752106,,True,Dark Store Replenishment,False
+449,Mrs. Valerie Hartman,NGO,Port Jenniferborough,1271218776,1271218776,,True,Institutional Bulk Buyer,False
+450,Russell Smith,Charity,New Rebecca,+1-581-575-6141x390,15815756141,390,True,Community Bulk Buyer,True
+451,Marcus Gregory,Shelter,Hollyside,(452)490-4054x2105,4524904054,2105,True,Dark Store Replenishment,False
+452,Tina Banks,Charity,Port Judith,986-535-7620,9865357620,,True,Community Bulk Buyer,False
+453,Kristen Alvarado,NGO,Davidport,001-965-776-9092x06414,0019657769092,06414,True,Institutional Bulk Buyer,True
+454,Steven Griffin,NGO,Cruzborough,511.595.0189,5115950189,,True,Institutional Bulk Buyer,False
+455,Jennifer Kennedy,Individual,Port Deborah,9581893095,9581893095,,True,Retail Consumer,False
+456,Rodney Perkins,Charity,Lake Christina,2914238876,2914238876,,True,Community Bulk Buyer,True
+457,Ryan Cole,Charity,Sandratown,001-477-548-6956x3901,0014775486956,3901,True,Community Bulk Buyer,True
+458,Michael Vargas,Charity,East Andrewhaven,(932)466-1933x7047,9324661933,7047,True,Community Bulk Buyer,False
+459,Brandon Riley,NGO,Powerston,742-364-6134,7423646134,,True,Institutional Bulk Buyer,False
+460,Karen Stafford,Shelter,West Justinberg,(040)774-3704,0407743704,,True,Dark Store Replenishment,False
+461,Tonya Lewis,NGO,Edwardport,9693197491,9693197491,,True,Institutional Bulk Buyer,True
+462,Timothy Martin,Charity,Lake Adriennechester,0686804383,0686804383,,True,Community Bulk Buyer,False
+463,Frank Jackson,Charity,North Jeffreychester,441.504.6385x08595,4415046385,08595,True,Community Bulk Buyer,True
+464,Richard Parsons,Shelter,Bushbury,+1-781-993-1106x42127,17819931106,42127,True,Dark Store Replenishment,True
+465,Makayla Davis,Shelter,Chrisport,282.929.9573,2829299573,,True,Dark Store Replenishment,True
+466,Christine Ashley,Individual,South William,(067)618-4352x8380,0676184352,8380,True,Retail Consumer,True
+467,Nathan Gonzales,Charity,East Daniel,543.908.4807x329,5439084807,329,True,Community Bulk Buyer,False
+468,David Castro,Shelter,Heatherhaven,701.529.8611x3352,7015298611,3352,True,Dark Store Replenishment,False
+469,Steven Martinez,Individual,Johnsonberg,(772)398-6224,7723986224,,True,Retail Consumer,True
+470,Edwin Osborne,NGO,North Robinville,160-605-7945,1606057945,,True,Institutional Bulk Buyer,True
+471,David Fuentes,NGO,North Kimberlyland,767.966.0659x378,7679660659,378,True,Institutional Bulk Buyer,True
+472,Brian Hill,Charity,Port Dominique,001-468-666-0994x3200,0014686660994,3200,True,Community Bulk Buyer,False
+473,Justin Powell,Shelter,Port Sarah,001-823-112-3947x46965,0018231123947,46965,True,Dark Store Replenishment,False
+474,Christine Lawrence,Charity,Bobbyfort,(936)378-6017,9363786017,,True,Community Bulk Buyer,True
+475,Kim Gamble,Individual,East Ginafort,(076)275-8691,0762758691,,True,Retail Consumer,False
+476,Jennifer Baker,Shelter,Castilloshire,+1-340-509-3899x3380,13405093899,3380,True,Dark Store Replenishment,True
+477,Jorge Young,Shelter,Lake Rebeccaton,208.678.3432,2086783432,,True,Dark Store Replenishment,False
+478,Benjamin Wilson,NGO,West Aliciaburgh,(522)862-6624,5228626624,,True,Institutional Bulk Buyer,True
+479,Karen Reeves MD,NGO,Lake Mitchellbury,365-174-3809,3651743809,,True,Institutional Bulk Buyer,False
+480,Michael Roberson,NGO,South Davidstad,821.945.1712x4447,8219451712,4447,True,Institutional Bulk Buyer,False
+481,Heather Brown,Shelter,New Michaelport,001-137-622-5038x219,0011376225038,219,True,Dark Store Replenishment,False
+482,Timothy Garrett,NGO,Andersonview,9075323328,9075323328,,True,Institutional Bulk Buyer,False
+483,Emily Sandoval,Charity,Port Gregory,076-207-0611,0762070611,,True,Community Bulk Buyer,False
+484,Mary Harrington,Shelter,Port Jason,(773)159-6013x005,7731596013,005,True,Dark Store Replenishment,False
+485,Debbie Cox,Charity,Christopherchester,001-858-989-1478x60960,0018589891478,60960,True,Community Bulk Buyer,False
+486,Ronald Brown,Shelter,New Dustin,(768)201-4672,7682014672,,True,Dark Store Replenishment,True
+487,Micheal Peterson,NGO,West Jeffreyfurt,094.330.4095,0943304095,,True,Institutional Bulk Buyer,False
+488,Patrick Jenkins,Charity,West Richard,(117)098-8608x39905,1170988608,39905,True,Community Bulk Buyer,False
+489,Erin Foster,Charity,Jessicatown,104-981-9543x8798,1049819543,8798,True,Community Bulk Buyer,False
+490,Tiffany Smith,NGO,Port Brandon,150.954.1064x502,1509541064,502,True,Institutional Bulk Buyer,True
+491,Molly Edwards,Charity,Rodriguezborough,3469124779,3469124779,,True,Community Bulk Buyer,True
+492,Julie Lewis,NGO,South Steven,(557)352-3497x4606,5573523497,4606,True,Institutional Bulk Buyer,False
+493,Chelsea Powell,Charity,Lake Rachelburgh,001-527-059-4168x72504,0015270594168,72504,True,Community Bulk Buyer,False
+494,Timothy Chavez,Individual,Brooksmouth,(939)046-4362x26066,9390464362,26066,True,Retail Consumer,False
+495,Andrea Meyer,Individual,Christophertown,001-579-575-4238x796,0015795754238,796,True,Retail Consumer,False
+496,Kristina Park,Charity,Langburgh,001-608-542-0101,0016085420101,,True,Community Bulk Buyer,True
+497,Miss Jamie Gonzalez DDS,Charity,Proctorville,(011)132-1619x1390,0111321619,1390,True,Community Bulk Buyer,False
+498,Dennis Ford,Charity,Port Derekland,560-838-8104,5608388104,,True,Community Bulk Buyer,True
+499,Ricky Harmon,Individual,Port Chaseport,817.399.8610x569,8173998610,569,True,Retail Consumer,False
+500,Richard Patterson,Charity,Huynhmouth,1091960030,1091960030,,True,Community Bulk Buyer,False
+501,William Davila,Individual,Gilbertborough,632-044-8155,6320448155,,True,Retail Consumer,True
+502,Carly Austin,Charity,Connerland,588.696.9694x7636,5886969694,7636,True,Community Bulk Buyer,True
+503,Eileen Scott,Charity,Lewismouth,(834)331-4178x57771,8343314178,57771,True,Community Bulk Buyer,False
+504,Michael Williams,Shelter,Matthewhaven,001-511-204-6271,0015112046271,,True,Dark Store Replenishment,True
+505,Alexandra Owens,NGO,Bradleyland,927.996.1259,9279961259,,True,Institutional Bulk Buyer,False
+506,Mrs. Kim Blackwell,NGO,Port Margaretport,(978)017-2536,9780172536,,True,Institutional Bulk Buyer,True
+507,Destiny Maldonado,Charity,Carlosfurt,264-754-6432x2877,2647546432,2877,True,Community Bulk Buyer,False
+508,Kimberly Wilson,Individual,Susanville,9903662975,9903662975,,True,Retail Consumer,False
+509,Drew Edwards,Charity,Huffmouth,+1-910-217-0650x58040,19102170650,58040,True,Community Bulk Buyer,False
+510,Jeremy Christensen,Individual,Ashleyborough,678-777-3829,6787773829,,True,Retail Consumer,False
+511,Kimberly Cox,NGO,Lake Gloria,628-904-6503,6289046503,,True,Institutional Bulk Buyer,False
+512,Anne Stone,Shelter,Pittsville,(468)482-9531x7575,4684829531,7575,True,Dark Store Replenishment,False
+513,Dr. Ryan Gilbert,Individual,Sarahaven,527.386.4611x5297,5273864611,5297,True,Retail Consumer,True
+514,Ashley Bell,Shelter,Olsonland,+1-733-905-4924x97502,17339054924,97502,True,Dark Store Replenishment,False
+515,Misty Downs,NGO,Robertview,064.359.6470,0643596470,,True,Institutional Bulk Buyer,True
+516,Gary Myers,Shelter,Turnerhaven,001-669-919-8102,0016699198102,,True,Dark Store Replenishment,True
+517,Taylor Wolfe,Individual,New Travisland,516.367.4140,5163674140,,True,Retail Consumer,False
+518,Katrina Smith,NGO,Stephanieberg,577.112.9949x6527,5771129949,6527,True,Institutional Bulk Buyer,True
+519,Elizabeth Salazar,Shelter,Paynestad,(655)147-4123x411,6551474123,411,True,Dark Store Replenishment,True
+520,Alexandra Jones,NGO,Lisaborough,925.839.2741,9258392741,,True,Institutional Bulk Buyer,True
+521,David Robinson,NGO,Carolinebury,+1-225-576-9253,12255769253,,True,Institutional Bulk Buyer,True
+522,Veronica Robinson,NGO,East Cynthiahaven,(108)881-7279,1088817279,,True,Institutional Bulk Buyer,True
+523,William Fox,NGO,Port Angelafurt,228-002-6281,2280026281,,True,Institutional Bulk Buyer,False
+524,Tiffany Rodriguez,Charity,Ramirezhaven,+1-976-624-2718x90881,19766242718,90881,True,Community Bulk Buyer,False
+525,Michael Dixon,Charity,Rebeccaview,579.632.5450x933,5796325450,933,True,Community Bulk Buyer,False
+526,Brian Morales,NGO,Darinland,409-939-7232x9674,4099397232,9674,True,Institutional Bulk Buyer,False
+527,Kelli Fuentes,NGO,East Peter,001-579-200-2768x448,0015792002768,448,True,Institutional Bulk Buyer,True
+528,Alexander Dean,Charity,New Robert,+1-291-500-3349x3774,12915003349,3774,True,Community Bulk Buyer,False
+529,Amy Perez,Charity,West Jacquelineland,001-692-634-3701x202,0016926343701,202,True,Community Bulk Buyer,False
+530,Lindsay Yates,Individual,Diazshire,+1-988-586-7568x1040,19885867568,1040,True,Retail Consumer,True
+531,Alexandra Rogers,Charity,Paulaburgh,911-326-3274x85954,9113263274,85954,True,Community Bulk Buyer,False
+532,David Sellers DVM,Individual,South Michaelfurt,492.321.3443,4923213443,,True,Retail Consumer,False
+533,Joseph Knapp,Shelter,New Michael,117.096.9114,1170969114,,True,Dark Store Replenishment,False
+534,Megan Miller,Individual,Anthonyport,252.665.5472,2526655472,,True,Retail Consumer,True
+535,Jane Avila,Shelter,Christinahaven,0329872893,0329872893,,True,Dark Store Replenishment,True
+536,Margaret Lloyd,Shelter,Phillipston,+1-551-266-7292x92504,15512667292,92504,True,Dark Store Replenishment,False
+537,Earl Eaton,Shelter,Port Michaelport,0764237778,0764237778,,True,Dark Store Replenishment,False
+538,Ronald Norton,Individual,Carterton,+1-311-060-5846x0735,13110605846,0735,True,Retail Consumer,False
+539,Jessica Lee,NGO,Vasquezberg,129.597.1071,1295971071,,True,Institutional Bulk Buyer,True
+540,Cristina Curtis,Individual,East Davidbury,504-722-0994,5047220994,,True,Retail Consumer,True
+541,Amy Brown,NGO,Shelbyland,752.956.3208x04024,7529563208,04024,True,Institutional Bulk Buyer,False
+542,Savannah Neal,Individual,Ashleeside,(750)257-4736x9555,7502574736,9555,True,Retail Consumer,False
+543,Brenda Green,Charity,Jacobmouth,001-344-515-4579x388,0013445154579,388,True,Community Bulk Buyer,False
+544,Matthew Wright,NGO,Port Traci,001-782-074-4708,0017820744708,,True,Institutional Bulk Buyer,False
+545,Peter Allen,Individual,Port Kristinechester,+1-487-877-1518,14878771518,,True,Retail Consumer,False
+546,Meagan Hughes,Charity,Lake Lance,(109)364-9434,1093649434,,True,Community Bulk Buyer,False
+547,James Kennedy,Charity,South Donaldshire,543.901.8742x48816,5439018742,48816,True,Community Bulk Buyer,False
+548,Gary Andrews,NGO,Gonzalezstad,+1-115-368-3340,11153683340,,True,Institutional Bulk Buyer,False
+549,Trevor Lam,NGO,New Alexismouth,726-277-0665,7262770665,,True,Institutional Bulk Buyer,False
+550,Shawn Gibson,Individual,South Eric,001-268-793-0427x33000,0012687930427,33000,True,Retail Consumer,False
+551,Kyle Vega,Shelter,West Alexandra,+1-239-355-7045,12393557045,,True,Dark Store Replenishment,True
+552,Jeremiah Jones,NGO,Shaneport,322.311.4182,3223114182,,True,Institutional Bulk Buyer,True
+553,Scott Proctor,Shelter,Adamland,(998)282-2315x7499,9982822315,7499,True,Dark Store Replenishment,False
+554,Margaret Mccullough,Charity,Ortizmouth,888-890-3956,8888903956,,True,Community Bulk Buyer,False
+555,Mary Lewis,Individual,Port Richard,+1-443-680-8966,14436808966,,True,Retail Consumer,False
+556,James Wolfe,NGO,Woodsfurt,(337)791-7990x5443,3377917990,5443,True,Institutional Bulk Buyer,True
+557,Andrea Mcdaniel,NGO,Kingville,(938)395-0602x60948,9383950602,60948,True,Institutional Bulk Buyer,True
+558,Samantha Salinas,Charity,Rayberg,001-301-396-8153x96235,0013013968153,96235,True,Community Bulk Buyer,False
+559,Randy Martinez,Shelter,Brownville,001-788-451-1379x961,0017884511379,961,True,Dark Store Replenishment,False
+560,Matthew Mendez,Shelter,South Meganland,+1-406-192-3141x20799,14061923141,20799,True,Dark Store Replenishment,False
+561,Andrea Morris,NGO,Hallton,(151)391-8350x82191,1513918350,82191,True,Institutional Bulk Buyer,False
+562,Antonio Murphy,NGO,West Kevin,+1-177-564-0300x9110,11775640300,9110,True,Institutional Bulk Buyer,False
+563,Brandon Johnson,Charity,Randyville,150.160.9543x250,1501609543,250,True,Community Bulk Buyer,True
+564,Justin Smith,Individual,Pottertown,+1-588-874-3231,15888743231,,True,Retail Consumer,True
+565,Brian Blankenship,Charity,East Jordanborough,+1-450-291-6223x9898,14502916223,9898,True,Community Bulk Buyer,False
+566,Michael Lewis,Individual,East Kimberlymouth,072-078-1249x988,0720781249,988,True,Retail Consumer,False
+567,Peggy Knight,Shelter,North Michaelville,293-241-7469x5110,2932417469,5110,True,Dark Store Replenishment,False
+568,Melissa Mclaughlin,Charity,Roberttown,671-908-7777x08364,6719087777,08364,True,Community Bulk Buyer,False
+569,Danny Randolph,Shelter,South Yolanda,029.011.8582,0290118582,,True,Dark Store Replenishment,False
+570,Anthony Cochran,Individual,Port Todd,+1-960-253-0828x4007,19602530828,4007,True,Retail Consumer,False
+571,Lydia Phillips,Shelter,North Hollyland,(704)162-2429,7041622429,,True,Dark Store Replenishment,False
+572,Diana Blair,Shelter,Murrayside,001-632-774-3398x50003,0016327743398,50003,True,Dark Store Replenishment,False
+573,William Clark,Shelter,Port Courtneyland,4689527647,4689527647,,True,Dark Store Replenishment,True
+574,Mr. William Hunt,Shelter,Barreratown,564.854.6978x7462,5648546978,7462,True,Dark Store Replenishment,False
+575,Jennifer Davila,Shelter,Hollandburgh,+1-401-371-8447x5866,14013718447,5866,True,Dark Store Replenishment,True
+576,Justin Lopez,Individual,East Stephenton,(526)153-8449x436,5261538449,436,True,Retail Consumer,False
+577,Thomas Burch,Charity,North Lori,3908825868,3908825868,,True,Community Bulk Buyer,True
+578,Larry Bradshaw,NGO,Lake Cody,001-843-597-3151,0018435973151,,True,Institutional Bulk Buyer,True
+579,Nancy Guerrero,Individual,South Elizabeth,(891)381-7696,8913817696,,True,Retail Consumer,True
+580,Yesenia Solomon,Charity,Port Paulaton,7765870514,7765870514,,True,Community Bulk Buyer,True
+581,April Mcintosh,Charity,North Sherribury,925-387-5931x9388,9253875931,9388,True,Community Bulk Buyer,True
+582,Douglas Cook,Shelter,Hunterbury,872.454.8537,8724548537,,True,Dark Store Replenishment,True
+583,Sean Henderson,NGO,Lake Gregory,553.326.4934x118,5533264934,118,True,Institutional Bulk Buyer,True
+584,Austin Vance,Shelter,Whiteside,(074)087-1962x83029,0740871962,83029,True,Dark Store Replenishment,True
+585,Mark Lewis,NGO,Lisaview,+1-894-554-0220x5777,18945540220,5777,True,Institutional Bulk Buyer,False
+586,Amy Barker,Shelter,North Nathanville,001-806-821-3010x5044,0018068213010,5044,True,Dark Store Replenishment,False
+587,Jennifer Clark,NGO,Spencermouth,+1-862-196-7109x9671,18621967109,9671,True,Institutional Bulk Buyer,False
+588,Laurie Alvarez,Shelter,North Raymond,(463)392-9887x42698,4633929887,42698,True,Dark Store Replenishment,False
+589,Nicole Williams,NGO,West Richard,727.771.3700,7277713700,,True,Institutional Bulk Buyer,False
+590,Terry Fernandez,Shelter,Mooreburgh,506.052.7523x43392,5060527523,43392,True,Dark Store Replenishment,False
+591,Susan Clark,NGO,Beckville,(020)435-7439,0204357439,,True,Institutional Bulk Buyer,True
+592,Michael Pennington,Charity,South Gabrielmouth,(905)420-9084,9054209084,,True,Community Bulk Buyer,True
+593,Douglas Mann MD,NGO,North Lisaburgh,3180399487,3180399487,,True,Institutional Bulk Buyer,True
+594,Sheri Johnson,Shelter,North Christopher,253.920.0751,2539200751,,True,Dark Store Replenishment,False
+595,Courtney Whitney,Individual,West Mariashire,001-528-446-7897,0015284467897,,True,Retail Consumer,False
+596,Natalie Navarro,Shelter,West Carrieberg,001-433-742-6627x972,0014337426627,972,True,Dark Store Replenishment,False
+597,Willie Nichols,Charity,Jonesland,001-117-609-7351x313,0011176097351,313,True,Community Bulk Buyer,True
+598,Alexa Guerra,NGO,Ariasbury,7691923865,7691923865,,True,Institutional Bulk Buyer,True
+599,Christopher Davis,NGO,South Yvettestad,+1-496-952-5072x2056,14969525072,2056,True,Institutional Bulk Buyer,True
+600,Bruce Alexander,Individual,New Tammyhaven,376.501.2938,3765012938,,True,Retail Consumer,False
+601,Peter Gonzalez,Shelter,Biancaton,(112)578-4601x9811,1125784601,9811,True,Dark Store Replenishment,False
+602,Paul Carter,Individual,Kinghaven,(108)002-5301x83445,1080025301,83445,True,Retail Consumer,False
+603,Christina Caldwell,Shelter,New Christopherburgh,(457)874-5807x7325,4578745807,7325,True,Dark Store Replenishment,False
+604,Ashley Hall,Individual,Butlerborough,+1-547-344-3774,15473443774,,True,Retail Consumer,True
+605,Tara Johnson,NGO,East Nathan,9017973598,9017973598,,True,Institutional Bulk Buyer,True
+606,Jenna Bowen,Shelter,Nicoleside,(682)183-9790x650,6821839790,650,True,Dark Store Replenishment,True
+607,Sean Wolf,NGO,Mcfarlandhaven,(490)913-7034x400,4909137034,400,True,Institutional Bulk Buyer,False
+608,Oscar Bauer,Charity,South Nicoleberg,001-874-507-6783,0018745076783,,True,Community Bulk Buyer,False
+609,Brian Riddle,Shelter,Jenniferbury,1493189525,1493189525,,True,Dark Store Replenishment,True
+610,Jimmy Morton,Charity,New Carrie,001-721-348-0570x6158,0017213480570,6158,True,Community Bulk Buyer,False
+611,Jeff Rivas,Charity,Mcdanielmouth,675.065.4290x4573,6750654290,4573,True,Community Bulk Buyer,True
+612,Meredith Griffin,NGO,Patriciamouth,(330)818-7400,3308187400,,True,Institutional Bulk Buyer,False
+613,Renee Campbell,Shelter,North Tiffanyfort,199.375.0653x151,1993750653,151,True,Dark Store Replenishment,False
+614,Peggy Parker,Shelter,South Waynefurt,(643)518-3066,6435183066,,True,Dark Store Replenishment,True
+615,Rachel Carson,NGO,Robertside,001-910-852-2109x575,0019108522109,575,True,Institutional Bulk Buyer,False
+616,Christopher Wright,Shelter,New Kellytown,+1-631-074-8622x827,16310748622,827,True,Dark Store Replenishment,False
+617,Justin Lee,Individual,Shelleyburgh,199.646.5303x65771,1996465303,65771,True,Retail Consumer,False
+618,Samuel Mendez,Individual,Andersonland,(064)431-0381,0644310381,,True,Retail Consumer,False
+619,Taylor Estrada,NGO,Nguyenview,001-351-556-5960x359,0013515565960,359,True,Institutional Bulk Buyer,False
+620,Cassandra Foster,Individual,West Danielview,(283)047-5421x9049,2830475421,9049,True,Retail Consumer,False
+621,David Jordan,Individual,Mendozabury,(705)816-8331x096,7058168331,096,True,Retail Consumer,True
+622,Gary Torres,Charity,Kimberlyview,(816)141-2613x8114,8161412613,8114,True,Community Bulk Buyer,False
+623,Phillip Rogers,Individual,Keithstad,626.554.6466x12045,6265546466,12045,True,Retail Consumer,True
+624,Alvin Day Jr.,NGO,East Heatherbury,722.127.8600,7221278600,,True,Institutional Bulk Buyer,False
+625,Paul Lee,NGO,Stephenchester,+1-874-157-5024x3157,18741575024,3157,True,Institutional Bulk Buyer,False
+626,Theresa Gonzalez,Charity,Port David,050.568.6038x358,0505686038,358,True,Community Bulk Buyer,True
+627,Beth Chavez,Shelter,East Nicole,+1-249-991-1004x0285,12499911004,0285,True,Dark Store Replenishment,True
+628,James Gardner,NGO,Morenoborough,405.211.3183x136,4052113183,136,True,Institutional Bulk Buyer,False
+629,Andrea Hansen,NGO,Lake Mary,407.525.5651x8151,4075255651,8151,True,Institutional Bulk Buyer,False
+630,Sarah Ochoa,Charity,Vancebury,9182551669,9182551669,,True,Community Bulk Buyer,True
+631,Diana Fisher,Shelter,New Daryl,974.391.4500x152,9743914500,152,True,Dark Store Replenishment,False
+632,Austin Smith,NGO,North Marcusbury,219-381-8831x93973,2193818831,93973,True,Institutional Bulk Buyer,False
+633,Jay Higgins,NGO,Perezhaven,880.990.8313,8809908313,,True,Institutional Bulk Buyer,True
+634,Jessica Watkins,Charity,Robertton,368.959.4075x9286,3689594075,9286,True,Community Bulk Buyer,True
+635,Lisa Marshall,Charity,Johnville,375.423.1187,3754231187,,True,Community Bulk Buyer,True
+636,Devon Burton,Charity,Blakehaven,907.108.9325x817,9071089325,817,True,Community Bulk Buyer,True
+637,Benjamin Soto,NGO,West Garretthaven,8693958395,8693958395,,True,Institutional Bulk Buyer,False
+638,Timothy Browning,Charity,Moralesfort,001-836-247-3024,0018362473024,,True,Community Bulk Buyer,False
+639,Jeffrey Vaughan,Charity,Cameronfurt,129-365-7408x619,1293657408,619,True,Community Bulk Buyer,True
+640,Joseph Smith,NGO,Anthonystad,716-698-3766x7391,7166983766,7391,True,Institutional Bulk Buyer,False
+641,Robert Jones,Shelter,East Antoniobury,001-480-168-1124x978,0014801681124,978,True,Dark Store Replenishment,True
+642,Sarah Rose,NGO,New Ryanmouth,247-388-0838x6557,2473880838,6557,True,Institutional Bulk Buyer,True
+643,Mary Morrow,NGO,Melaniehaven,001-995-921-9720x7901,0019959219720,7901,True,Institutional Bulk Buyer,False
+644,Deanna Brown DDS,Individual,Fowlerburgh,(695)147-4833,6951474833,,True,Retail Consumer,True
+645,Steven Armstrong,NGO,Robertfurt,2161559564,2161559564,,True,Institutional Bulk Buyer,False
+646,Maria Lee,Individual,West Juanchester,(433)729-7840,4337297840,,True,Retail Consumer,True
+647,Christine Davis,Charity,Josephton,144.359.7605,1443597605,,True,Community Bulk Buyer,False
+648,Heather Stewart,NGO,South Lucasview,518-936-4091x169,5189364091,169,True,Institutional Bulk Buyer,False
+649,Cory Schmidt MD,Individual,Johnsonville,001-915-535-6309x779,0019155356309,779,True,Retail Consumer,False
+650,Nicholas Peterson,NGO,West Troyview,001-528-783-1533x9196,0015287831533,9196,True,Institutional Bulk Buyer,False
+651,Rebecca Mcbride,Charity,Port Timothymouth,(159)421-4100x43055,1594214100,43055,True,Community Bulk Buyer,False
+652,Sandy Ward,Shelter,North Michael,+1-532-646-0437x1719,15326460437,1719,True,Dark Store Replenishment,False
+653,Jason Garcia,Shelter,Port Mariemouth,229-688-4610x87983,2296884610,87983,True,Dark Store Replenishment,True
+654,John Murray,Shelter,Fernandezberg,001-664-004-0117x5796,0016640040117,5796,True,Dark Store Replenishment,False
+655,Lauren Golden,NGO,Michealstad,(509)120-3093,5091203093,,True,Institutional Bulk Buyer,False
+656,Christopher Clark,NGO,Port Peggyshire,+1-020-961-4423,10209614423,,True,Institutional Bulk Buyer,True
+657,Patricia Salas,Individual,Port Maryshire,569.514.7193,5695147193,,True,Retail Consumer,True
+658,Frank Olson,Shelter,South Anthonyside,001-996-747-5678x5051,0019967475678,5051,True,Dark Store Replenishment,False
+659,Elizabeth Stewart,NGO,Kempstad,(659)731-0182x7759,6597310182,7759,True,Institutional Bulk Buyer,True
+660,James Hernandez II,Charity,Kenthaven,001-036-235-2960,0010362352960,,True,Community Bulk Buyer,False
+661,Robert White,Charity,Petersonmouth,982.838.9359,9828389359,,True,Community Bulk Buyer,True
+662,Gabriel Harris,Individual,Port Shannonhaven,(853)034-2142x599,8530342142,599,True,Retail Consumer,True
+663,Michael English,NGO,Lake Daniel,612.320.3740,6123203740,,True,Institutional Bulk Buyer,False
+664,Joseph Nelson,Individual,Phillipston,7800327079,7800327079,,True,Retail Consumer,True
+665,Felicia Collier,NGO,Toddstad,+1-113-202-4089x101,11132024089,101,True,Institutional Bulk Buyer,False
+666,Meredith Hull,NGO,Markfurt,575-879-8768x33505,5758798768,33505,True,Institutional Bulk Buyer,False
+667,Christine Beasley,Individual,Jensenland,(667)729-4034,6677294034,,True,Retail Consumer,True
+668,Maria Singh,NGO,Brandonhaven,+1-353-127-1876x477,13531271876,477,True,Institutional Bulk Buyer,False
+669,Karen Cox,Charity,Davidland,791-759-9054x23904,7917599054,23904,True,Community Bulk Buyer,True
+670,Amber Hobbs,NGO,Rogersfort,914.864.5127x8523,9148645127,8523,True,Institutional Bulk Buyer,False
+671,Cindy Green PhD,NGO,Sharpfurt,6744184457,6744184457,,True,Institutional Bulk Buyer,False
+672,Janice Thornton,Charity,Allenmouth,(646)735-9177x4671,6467359177,4671,True,Community Bulk Buyer,True
+673,Shelly Castillo,Charity,Chenview,001-984-641-2359x15247,0019846412359,15247,True,Community Bulk Buyer,False
+674,Stephen Harris,Charity,Port Seanshire,+1-163-880-7237x908,11638807237,908,True,Community Bulk Buyer,False
+675,Robert Day,NGO,Goodmanfort,001-284-742-4202x15864,0012847424202,15864,True,Institutional Bulk Buyer,True
+676,John Williams,Charity,Brooksborough,(057)537-1761x52273,0575371761,52273,True,Community Bulk Buyer,False
+677,Joshua Rush,Charity,New Mark,602-694-4031x226,6026944031,226,True,Community Bulk Buyer,True
+678,Joseph Johnson,NGO,South Jasminechester,412.202.8352x6950,4122028352,6950,True,Institutional Bulk Buyer,False
+679,Alexis Rodriguez,Shelter,South Shirleymouth,(748)827-8108x926,7488278108,926,True,Dark Store Replenishment,False
+680,James Lewis,NGO,Richardton,001-151-287-1850,0011512871850,,True,Institutional Bulk Buyer,False
+681,Becky Hernandez,Shelter,Jeanshire,001-950-510-9795x700,0019505109795,700,True,Dark Store Replenishment,False
+682,Paige Lewis,Shelter,Karenfort,(150)608-5231x697,1506085231,697,True,Dark Store Replenishment,False
+683,Mark Williams,NGO,Taylorport,001-520-963-8410,0015209638410,,True,Institutional Bulk Buyer,True
+684,Kiara Martinez,Individual,Ellisborough,829-939-8804,8299398804,,True,Retail Consumer,False
+685,Angela Knight,Individual,Port Joshua,491-330-2377x936,4913302377,936,True,Retail Consumer,False
+686,Spencer Roberts,Charity,East Sheenahaven,074-920-1029x14932,0749201029,14932,True,Community Bulk Buyer,False
+687,Danny Palmer,NGO,North Erikhaven,+1-931-315-8378x838,19313158378,838,True,Institutional Bulk Buyer,False
+688,Jeffrey Turner,Charity,East Tiffanyview,001-321-160-3094x50214,0013211603094,50214,True,Community Bulk Buyer,False
+689,Michael Murphy,NGO,Lake Sheilaland,+1-887-843-6402x64812,18878436402,64812,True,Institutional Bulk Buyer,True
+690,Jeffrey Knight,Individual,Wardshire,(207)794-8313,2077948313,,True,Retail Consumer,True
+691,Brittany Williams,Individual,Christinehaven,078.314.8173x43041,0783148173,43041,True,Retail Consumer,False
+692,Christopher Stokes,Individual,Joshuahaven,001-305-048-7931x49531,0013050487931,49531,True,Retail Consumer,True
+693,Carl Brewer,Individual,Nelsonbury,846-764-5157x7104,8467645157,7104,True,Retail Consumer,False
+694,Rachel Arnold,Shelter,New James,001-087-674-1329x05614,0010876741329,05614,True,Dark Store Replenishment,False
+695,Janet Newton,Individual,West Amandaport,930-590-8261,9305908261,,True,Retail Consumer,False
+696,Kellie Hart,Charity,Changview,+1-235-589-9126x33112,12355899126,33112,True,Community Bulk Buyer,False
+697,Laura Leach,Charity,Davidtown,5465940771,5465940771,,True,Community Bulk Buyer,False
+698,Dawn Rodriguez MD,Charity,New Shauntown,+1-083-624-3293x3668,10836243293,3668,True,Community Bulk Buyer,True
+699,Sabrina Johnson,Charity,East Emily,001-552-124-3791,0015521243791,,True,Community Bulk Buyer,True
+700,Kimberly Duncan,Shelter,West Monica,001-851-158-2436x740,0018511582436,740,True,Dark Store Replenishment,False
+701,Amber Arellano,NGO,South Marymouth,+1-718-425-8787x628,17184258787,628,True,Institutional Bulk Buyer,False
+702,Rebecca Chan,Charity,West Brittany,(279)707-3052,2797073052,,True,Community Bulk Buyer,False
+703,Mr. Jonathan Williams,Individual,Bruceburgh,(606)010-6061,6060106061,,True,Retail Consumer,False
+704,Jason Lowe,NGO,Sarahside,063.115.0253,0631150253,,True,Institutional Bulk Buyer,False
+705,Christopher Sellers,Charity,East Nathanstad,(570)957-6832,5709576832,,True,Community Bulk Buyer,False
+706,Shannon Jensen,Shelter,Lake Kevinport,001-378-570-1120x234,0013785701120,234,True,Dark Store Replenishment,False
+707,Jason Martin,Charity,New Frederickfort,001-501-877-7120x4743,0015018777120,4743,True,Community Bulk Buyer,True
+708,Jacob Mendez,Individual,South Jason,(818)358-6757,8183586757,,True,Retail Consumer,True
+709,Matthew Sanchez,Individual,New Stephanie,131.083.4622x013,1310834622,013,True,Retail Consumer,False
+710,Eric Carrillo,Shelter,Nicholsonland,001-905-007-8793x1997,0019050078793,1997,True,Dark Store Replenishment,False
+711,Mark Carroll,Shelter,Lovestad,+1-762-369-5612x249,17623695612,249,True,Dark Store Replenishment,True
+712,Laura Graham,NGO,Mercerport,096.804.5311x455,0968045311,455,True,Institutional Bulk Buyer,True
+713,Robert Moses,Shelter,Port Terry,(629)870-5299x9094,6298705299,9094,True,Dark Store Replenishment,False
+714,Adam Phelps,Individual,North Amanda,001-586-612-6376,0015866126376,,True,Retail Consumer,True
+715,Tyler Christensen,Charity,Lake Douglas,306-691-2501,3066912501,,True,Community Bulk Buyer,False
+716,Angela Gregory,Individual,Lake Tracytown,(817)856-6676x112,8178566676,112,True,Retail Consumer,True
+717,Jonathon Gregory,Individual,Shortfort,040-511-7461x377,0405117461,377,True,Retail Consumer,False
+718,Matthew Brown,Individual,Port Amberfurt,785-336-0978,7853360978,,True,Retail Consumer,False
+719,Brian Oneill,NGO,East Stephaniefort,(423)691-4227,4236914227,,True,Institutional Bulk Buyer,True
+720,Jeremiah Terry,Individual,Nicoleberg,+1-095-501-3103x762,10955013103,762,True,Retail Consumer,True
+721,Ashley Ramirez,Charity,Heatherburgh,604-382-3103,6043823103,,True,Community Bulk Buyer,True
+722,Deanna Owens,NGO,South Mark,(865)410-9397,8654109397,,True,Institutional Bulk Buyer,True
+723,Lisa Kim,Individual,New Brandyhaven,+1-465-856-2095,14658562095,,True,Retail Consumer,False
+724,Randall Ford,Shelter,East Tasha,(072)037-8421x0768,0720378421,0768,True,Dark Store Replenishment,True
+725,Edward Lopez,NGO,New Matthewton,683-591-7229,6835917229,,True,Institutional Bulk Buyer,False
+726,Tammy Brown,Shelter,Victorton,+1-244-569-1621x3556,12445691621,3556,True,Dark Store Replenishment,False
+727,Troy Jimenez,Shelter,Port Marc,829.246.2756x7494,8292462756,7494,True,Dark Store Replenishment,True
+728,Dustin Stark,Charity,Kimberlymouth,(716)950-4574x79791,7169504574,79791,True,Community Bulk Buyer,False
+729,David Spence,Charity,Port Curtisside,+1-843-006-1807,18430061807,,True,Community Bulk Buyer,False
+730,Felicia Glover,Shelter,East Michael,982-844-2370,9828442370,,True,Dark Store Replenishment,False
+731,Jacob Scott,Charity,South Jenniferburgh,001-857-216-8483,0018572168483,,True,Community Bulk Buyer,True
+732,Jessica Shields,Shelter,South Richard,519.092.5018x2511,5190925018,2511,True,Dark Store Replenishment,True
+733,David Fox,Individual,Longmouth,001-542-800-4782x916,0015428004782,916,True,Retail Consumer,True
+734,Amanda Buchanan,NGO,Perryton,121-718-4571x61884,1217184571,61884,True,Institutional Bulk Buyer,True
+735,Kyle Scott,Individual,Reedview,001-980-204-3107x974,0019802043107,974,True,Retail Consumer,False
+736,Damon Schmidt,Charity,Cummingschester,001-695-722-3687x35864,0016957223687,35864,True,Community Bulk Buyer,True
+737,James Brown,Shelter,Lake Catherine,(152)508-8754x91151,1525088754,91151,True,Dark Store Replenishment,False
+738,Matthew Morgan,Charity,Robertton,(535)512-2781,5355122781,,True,Community Bulk Buyer,False
+739,Nancy Jones,Shelter,West Bradley,806.457.8047x368,8064578047,368,True,Dark Store Replenishment,False
+740,Denise Lucas,Charity,East Jamesmouth,006.775.8489x1702,0067758489,1702,True,Community Bulk Buyer,True
+741,Amber Burnett,Charity,Garciashire,901-355-9555,9013559555,,True,Community Bulk Buyer,True
+742,Matthew Webb,Charity,West David,001-998-341-9445x0465,0019983419445,0465,True,Community Bulk Buyer,False
+743,Nicholas Tucker,Charity,Port Samantha,(290)071-2070,2900712070,,True,Community Bulk Buyer,False
+744,Matthew Deleon,Individual,Danielsview,006.940.9278x989,0069409278,989,True,Retail Consumer,True
+745,Jose Vance,NGO,Lake Heatherberg,216.620.7837x2021,2166207837,2021,True,Institutional Bulk Buyer,False
+746,Kenneth Barnes,NGO,South Lindsay,(868)434-0244,8684340244,,True,Institutional Bulk Buyer,False
+747,Vanessa Johnson,Shelter,Wilsonshire,(151)347-7079x5528,1513477079,5528,True,Dark Store Replenishment,False
+748,Bridget Williams,Charity,South Williamview,001-079-347-2416x344,0010793472416,344,True,Community Bulk Buyer,False
+749,Michael Craig,Individual,Moralesburgh,131-489-9950x8143,1314899950,8143,True,Retail Consumer,True
+750,Levi Lucas,Charity,North Vanessamouth,095-763-5392x058,0957635392,058,True,Community Bulk Buyer,True
+751,Travis Johnson,Shelter,South Edward,785-640-1614,7856401614,,True,Dark Store Replenishment,True
+752,Cassidy Alvarado,Individual,Leahchester,+1-825-364-4624,18253644624,,True,Retail Consumer,True
+753,Samantha Potter,Charity,Aguilarbury,+1-541-434-4196x086,15414344196,086,True,Community Bulk Buyer,True
+754,Michael Ford,Individual,New Sean,389-988-8452,3899888452,,True,Retail Consumer,False
+755,Eugene Beltran,Shelter,South Samanthaburgh,001-696-616-2431x933,0016966162431,933,True,Dark Store Replenishment,False
+756,Emma Anderson,NGO,Lake Michelle,001-369-347-5266,0013693475266,,True,Institutional Bulk Buyer,False
+757,Christopher Garcia,Charity,North Danielchester,+1-837-555-5633x0883,18375555633,0883,True,Community Bulk Buyer,False
+758,Jennifer Lucero,NGO,South Theresaberg,(386)105-5091x35748,3861055091,35748,True,Institutional Bulk Buyer,True
+759,Kathleen Watkins,Shelter,Hardyberg,(435)788-4119x238,4357884119,238,True,Dark Store Replenishment,False
+760,Gina Blankenship,Shelter,Brittanyborough,001-318-721-7199x01418,0013187217199,01418,True,Dark Store Replenishment,True
+761,Douglas Roberts,Shelter,Deanstad,+1-988-077-7950x039,19880777950,039,True,Dark Store Replenishment,True
+762,Donna Chang,NGO,East Stevenborough,9564962501,9564962501,,True,Institutional Bulk Buyer,False
+763,Karen Williamson,Shelter,Sandovalmouth,857-588-4472x78504,8575884472,78504,True,Dark Store Replenishment,False
+764,Krista Williams,Shelter,Oliverberg,4814373776,4814373776,,True,Dark Store Replenishment,True
+765,Joshua Hooper,Shelter,Buchananton,+1-013-463-1430x05130,10134631430,05130,True,Dark Store Replenishment,False
+766,John Reynolds,Shelter,Grahambury,001-062-085-9402x6875,0010620859402,6875,True,Dark Store Replenishment,False
+767,Jordan Hart,Shelter,East Julietown,+1-161-753-6365x946,11617536365,946,True,Dark Store Replenishment,False
+768,Mary Wilson,Charity,Lake Kimberlyton,484-336-3858x53588,4843363858,53588,True,Community Bulk Buyer,False
+769,John Warner,Shelter,Cookhaven,+1-003-320-5395,10033205395,,True,Dark Store Replenishment,False
+770,Jacob Gibbs,Charity,New Jesus,(806)265-1675,8062651675,,True,Community Bulk Buyer,False
+771,Emily Gallagher,Individual,Wagnerburgh,4916631678,4916631678,,True,Retail Consumer,False
+772,Cassandra Yoder,Charity,Danielfurt,+1-928-766-0621x673,19287660621,673,True,Community Bulk Buyer,False
+773,Hunter Richards,NGO,West Victoriaberg,001-581-778-1214,0015817781214,,True,Institutional Bulk Buyer,True
+774,Tracy Bass,NGO,South Jessicaburgh,461-258-4749x956,4612584749,956,True,Institutional Bulk Buyer,False
+775,Thomas Nelson,Charity,Donnamouth,+1-227-601-8962x271,12276018962,271,True,Community Bulk Buyer,True
+776,James Thompson,Shelter,Ronaldmouth,(121)732-7913x396,1217327913,396,True,Dark Store Replenishment,True
+777,Julie Dickerson,Shelter,Diazbury,383.138.2733x067,3831382733,067,True,Dark Store Replenishment,False
+778,Kristie Townsend,Shelter,Melissaberg,(167)438-9582x45761,1674389582,45761,True,Dark Store Replenishment,False
+779,James Turner,NGO,North Mallorystad,+1-700-709-7978x681,17007097978,681,True,Institutional Bulk Buyer,True
+780,Jacqueline Johnson,Shelter,Jeffreyland,+1-208-657-1423x44884,12086571423,44884,True,Dark Store Replenishment,True
+781,Jason Taylor,NGO,Reginaburgh,150-638-0354x9178,1506380354,9178,True,Institutional Bulk Buyer,False
+782,Timothy Burns,Charity,East Janetstad,(262)555-7560,2625557560,,True,Community Bulk Buyer,False
+783,Monica Phillips,Charity,New Phillipfurt,188-588-9838,1885889838,,True,Community Bulk Buyer,False
+784,Jill Harris,Shelter,Josephfurt,039-813-7188x11427,0398137188,11427,True,Dark Store Replenishment,True
+785,Melissa Lee,Charity,Brownport,(833)194-0479x719,8331940479,719,True,Community Bulk Buyer,False
+786,Robert Kim,Shelter,Port Gabrielleborough,513-156-7998x53487,5131567998,53487,True,Dark Store Replenishment,False
+787,Rachel Rios,NGO,Sarahaven,319-104-8885,3191048885,,True,Institutional Bulk Buyer,False
+788,Beth Phillips,NGO,Zacharyview,(293)383-2279x8386,2933832279,8386,True,Institutional Bulk Buyer,False
+789,Laura Robertson,NGO,Hansonfurt,616-851-6533x67759,6168516533,67759,True,Institutional Bulk Buyer,False
+790,Stephanie Smith,Charity,West Carrieport,001-028-411-5954x38730,0010284115954,38730,True,Community Bulk Buyer,True
+791,David Kennedy,Charity,Port Caleb,001-061-612-9715x40982,0010616129715,40982,True,Community Bulk Buyer,False
+792,Tamara Frey,Shelter,Deanfort,(976)168-5693x615,9761685693,615,True,Dark Store Replenishment,True
+793,Renee Anderson,Charity,Princehaven,040.132.4956,0401324956,,True,Community Bulk Buyer,True
+794,Lee Nunez,Individual,Andersonfort,468.857.1870x688,4688571870,688,True,Retail Consumer,False
+795,Caitlin Cobb,Charity,North Andresport,+1-968-871-4930,19688714930,,True,Community Bulk Buyer,False
+796,Lisa Carroll,NGO,South Jamesfort,+1-223-842-8919x643,12238428919,643,True,Institutional Bulk Buyer,True
+797,Robert Becker,Charity,Danielland,060.756.0612,0607560612,,True,Community Bulk Buyer,False
+798,James Estrada,Individual,Westport,001-020-450-8542x5607,0010204508542,5607,True,Retail Consumer,True
+799,Adam Moore,Charity,East Josephview,+1-119-080-3260x81212,11190803260,81212,True,Community Bulk Buyer,False
+800,Anthony Garcia,Individual,Brownbury,+1-845-541-9687x513,18455419687,513,True,Retail Consumer,False
+801,Samantha Simpson,Shelter,West Meganmouth,001-030-832-3866x065,0010308323866,065,True,Dark Store Replenishment,True
+802,Lisa Cruz,Charity,Stevenmouth,(372)091-7748x36631,3720917748,36631,True,Community Bulk Buyer,False
+803,Joseph Stafford,Shelter,Lake Lindseystad,8127825617,8127825617,,True,Dark Store Replenishment,True
+804,Elizabeth Cochran,NGO,Theresabury,7711350025,7711350025,,True,Institutional Bulk Buyer,False
+805,Sharon Martin,Individual,South Michelleport,885.889.2008x8858,8858892008,8858,True,Retail Consumer,False
+806,James Miller,NGO,Lisabury,+1-499-819-6868x6637,14998196868,6637,True,Institutional Bulk Buyer,False
+807,Taylor Miller,NGO,Josephside,+1-022-270-5486x316,10222705486,316,True,Institutional Bulk Buyer,False
+808,Pamela Finley,Individual,Harrisfurt,001-160-542-5380x55508,0011605425380,55508,True,Retail Consumer,False
+809,Karen Cain,Individual,East Daisybury,506-960-4185x0865,5069604185,0865,True,Retail Consumer,False
+810,Cody Meyer,NGO,Westshire,415.147.2095x47370,4151472095,47370,True,Institutional Bulk Buyer,False
+811,Scott Schroeder,Shelter,Markfurt,001-229-042-2531x276,0012290422531,276,True,Dark Store Replenishment,False
+812,Sabrina Klein MD,Individual,Shawhaven,071.615.4555x80217,0716154555,80217,True,Retail Consumer,True
+813,Amber Hale,Individual,Comptonside,001-750-235-2728,0017502352728,,True,Retail Consumer,True
+814,Michael Petersen,NGO,Maryside,+1-454-301-1932x97038,14543011932,97038,True,Institutional Bulk Buyer,False
+815,James Miller,NGO,North Dawn,001-359-139-7284x11773,0013591397284,11773,True,Institutional Bulk Buyer,False
+816,Jeremiah Hampton,Charity,South Sheryl,(837)048-4121,8370484121,,True,Community Bulk Buyer,True
+817,Victoria Torres,Charity,Martinchester,+1-624-780-9445x7755,16247809445,7755,True,Community Bulk Buyer,False
+818,Danielle Hayes,NGO,Andreaberg,1310927379,1310927379,,True,Institutional Bulk Buyer,True
+819,Christina Lambert,Shelter,Delgadofort,637.516.9143x5014,6375169143,5014,True,Dark Store Replenishment,True
+820,Patrick Velasquez,Individual,West Jacob,606-166-7246x746,6061667246,746,True,Retail Consumer,True
+821,Jeffrey Wilson,Charity,Davisport,001-245-390-7219x847,0012453907219,847,True,Community Bulk Buyer,False
+822,Aaron Malone,Shelter,East Mark,+1-803-136-6978x6095,18031366978,6095,True,Dark Store Replenishment,True
+823,James Rose,Shelter,East Amandaberg,658-204-7743,6582047743,,True,Dark Store Replenishment,True
+824,Madison Myers,Shelter,Cruzland,(123)500-8333x8386,1235008333,8386,True,Dark Store Replenishment,False
+825,Charles Morris,Charity,New Olivia,(006)107-4825x44414,0061074825,44414,True,Community Bulk Buyer,False
+826,Mr. Steven Reeves MD,Individual,West Jacquelinefort,+1-263-739-4608x1451,12637394608,1451,True,Retail Consumer,True
+827,John Simmons,NGO,North Tanner,797-388-6145x650,7973886145,650,True,Institutional Bulk Buyer,True
+828,Jason Mcpherson,Shelter,Michaelside,403.693.4197x409,4036934197,409,True,Dark Store Replenishment,True
+829,Mr. Brian Fox,Charity,Scottbury,(301)316-4760x229,3013164760,229,True,Community Bulk Buyer,True
+830,Jeffrey Cooper,Shelter,Lake Christian,001-877-245-5095,0018772455095,,True,Dark Store Replenishment,False
+831,Samantha Ellison,Individual,New Kimberly,522.437.7292x9078,5224377292,9078,True,Retail Consumer,False
+832,Kylie Young,Shelter,Ginaview,9131186244,9131186244,,True,Dark Store Replenishment,False
+833,Kelly Pierce,Shelter,West Josephland,370.467.1150x479,3704671150,479,True,Dark Store Replenishment,False
+834,Renee Flynn,Individual,South Mark,093.501.8423,0935018423,,True,Retail Consumer,True
+835,Jennifer Wright,Shelter,Lauratown,(257)556-3261x76228,2575563261,76228,True,Dark Store Replenishment,False
+836,Scott Craig,Shelter,South Lisa,118.382.6136,1183826136,,True,Dark Store Replenishment,False
+837,Michelle Reed,Shelter,West John,1072168815,1072168815,,True,Dark Store Replenishment,False
+838,Jessica Stephens,Charity,West Michaelton,358-977-8320,3589778320,,True,Community Bulk Buyer,False
+839,Michael Cox,NGO,North Kelly,001-953-739-5146x845,0019537395146,845,True,Institutional Bulk Buyer,False
+840,Mary Anderson,Shelter,South Mirandamouth,+1-148-126-0133x15456,11481260133,15456,True,Dark Store Replenishment,False
+841,Brian Reed,NGO,Amandaburgh,640.564.9498x1956,6405649498,1956,True,Institutional Bulk Buyer,False
+842,Robert Stewart,Shelter,New Laura,873-501-6244x4712,8735016244,4712,True,Dark Store Replenishment,False
+843,Glenn Anthony,Charity,Halltown,502-960-7549,5029607549,,True,Community Bulk Buyer,False
+844,Andrew Gray,Individual,Lake Dustin,(448)005-7192x2140,4480057192,2140,True,Retail Consumer,False
+845,Adam Horton,NGO,Ramosberg,364-423-0076x300,3644230076,300,True,Institutional Bulk Buyer,True
+846,Charles Aguilar,NGO,Johnsonchester,+1-148-261-9107x10033,11482619107,10033,True,Institutional Bulk Buyer,True
+847,Wesley Myers,Shelter,Meganburgh,(285)991-7532x0243,2859917532,0243,True,Dark Store Replenishment,True
+848,Terrence Wagner,Individual,Taraside,001-832-246-7583,0018322467583,,True,Retail Consumer,False
+849,Kyle Johnson,Shelter,Ellisshire,001-887-766-6073,0018877666073,,True,Dark Store Replenishment,False
+850,Kristopher Mendoza,Individual,Bradfurt,(678)116-6339x54475,6781166339,54475,True,Retail Consumer,False
+851,Christina Brown,NGO,Wyattton,(983)034-7865,9830347865,,True,Institutional Bulk Buyer,True
+852,Jo Martinez,Charity,Port Williamtown,+1-264-342-6012x6505,12643426012,6505,True,Community Bulk Buyer,False
+853,Tanya Lowe,Charity,Crawfordchester,(677)596-9794,6775969794,,True,Community Bulk Buyer,True
+854,Christopher Diaz,Individual,Lorifurt,001-442-106-2480x735,0014421062480,735,True,Retail Consumer,False
+855,Robert Abbott,NGO,Collierburgh,+1-114-532-8181x037,11145328181,037,True,Institutional Bulk Buyer,False
+856,Amanda Brown,Individual,New Larryshire,176.330.5060,1763305060,,True,Retail Consumer,False
+857,Jennifer Taylor,Individual,Lake Kaylamouth,001-024-241-1359,0010242411359,,True,Retail Consumer,True
+858,Ashley Harris,Individual,Lake Stephenchester,001-680-582-4607x74285,0016805824607,74285,True,Retail Consumer,False
+859,Dana Williams,Charity,Cookstad,5259995693,5259995693,,True,Community Bulk Buyer,False
+860,James Knight,Charity,Kirkfort,+1-001-504-4343x556,10015044343,556,True,Community Bulk Buyer,True
+861,Ashley Clark,NGO,Poolebury,518.622.6804x900,5186226804,900,True,Institutional Bulk Buyer,False
+862,Justin Martinez,Individual,New Erikamouth,697-357-7122x04253,6973577122,04253,True,Retail Consumer,True
+863,Jessica Camacho,Individual,Billyland,(190)674-9988x688,1906749988,688,True,Retail Consumer,False
+864,Justin Anderson,NGO,South Craigborough,+1-967-629-8865x504,19676298865,504,True,Institutional Bulk Buyer,False
+865,Katherine Houston,Individual,Lake Joshuabury,(935)420-0196x9064,9354200196,9064,True,Retail Consumer,False
+866,Jose Cooper,Shelter,Pooleside,(083)601-2157,0836012157,,True,Dark Store Replenishment,False
+867,Tara Williams,Individual,New Dakotahaven,7246108348,7246108348,,True,Retail Consumer,True
+868,Kayla Erickson,Shelter,West Lindseyside,213.752.6967x0263,2137526967,0263,True,Dark Store Replenishment,True
+869,David Mendoza,Charity,North Shawnastad,001-517-864-9061x969,0015178649061,969,True,Community Bulk Buyer,False
+870,Joshua Mendoza,Charity,North Amy,(842)876-7043x953,8428767043,953,True,Community Bulk Buyer,False
+871,Veronica Adams,Individual,Natalieside,3857123680,3857123680,,True,Retail Consumer,False
+872,Lori Peters,Individual,Annaborough,270.652.6057x691,2706526057,691,True,Retail Consumer,False
+873,Darius Reid,Charity,Port Philipmouth,(306)939-5162,3069395162,,True,Community Bulk Buyer,False
+874,Danny Brown,Individual,East Shirley,829.371.2280x79605,8293712280,79605,True,Retail Consumer,False
+875,Scott Smith,Individual,New Donnahaven,001-376-965-5711,0013769655711,,True,Retail Consumer,False
+876,Jeremy Robinson,NGO,Jamesview,001-097-198-3229x7777,0010971983229,7777,True,Institutional Bulk Buyer,False
+877,Jeffrey Stafford,Shelter,North Nicholasborough,454.460.2468x7969,4544602468,7969,True,Dark Store Replenishment,False
+878,Cory Johnson,NGO,Port Robertmouth,(944)311-5766,9443115766,,True,Institutional Bulk Buyer,False
+879,Bridget Hill,Charity,South Emily,868-465-2331x6437,8684652331,6437,True,Community Bulk Buyer,False
+880,Kristen Foster,Shelter,North Ricardo,749.252.8592,7492528592,,True,Dark Store Replenishment,False
+881,Alan Riley,NGO,Tylermouth,+1-191-620-2120x274,11916202120,274,True,Institutional Bulk Buyer,True
+882,Steven Shaffer,Shelter,Rodneyport,(799)793-9460,7997939460,,True,Dark Store Replenishment,False
+883,Aaron Rios,NGO,New Jeffreyhaven,543-629-4859x81093,5436294859,81093,True,Institutional Bulk Buyer,False
+884,Mary Evans,Shelter,North Josephmouth,248-457-5683,2484575683,,True,Dark Store Replenishment,False
+885,James Hardin,Individual,East Robert,716.035.6813x982,7160356813,982,True,Retail Consumer,True
+886,Amber Cruz,Shelter,Allenborough,+1-077-073-1734x206,10770731734,206,True,Dark Store Replenishment,False
+887,Jean Woods,Shelter,Fernandezchester,+1-688-546-8304x8077,16885468304,8077,True,Dark Store Replenishment,False
+888,Matthew Davis,Charity,Birdview,1367475533,1367475533,,True,Community Bulk Buyer,False
+889,Holly Aguilar,NGO,West Sara,799.506.2068,7995062068,,True,Institutional Bulk Buyer,False
+890,Joseph Whitaker,NGO,Jamesborough,001-059-271-8576,0010592718576,,True,Institutional Bulk Buyer,True
+891,Thomas Myers,Shelter,North Haleyhaven,579-856-5722,5798565722,,True,Dark Store Replenishment,False
+892,Brian Hardy,NGO,Lake Williamhaven,(062)642-7542x67155,0626427542,67155,True,Institutional Bulk Buyer,False
+893,Carrie Hess,Charity,Jarvisshire,+1-828-067-9673x188,18280679673,188,True,Community Bulk Buyer,False
+894,Tammy Fletcher,Charity,New Adrian,219-550-2711,2195502711,,True,Community Bulk Buyer,False
+895,Ms. Deborah Campos,Individual,West Barry,001-579-948-5058,0015799485058,,True,Retail Consumer,True
+896,Jennifer Smith,Shelter,Josephton,179-728-0744,1797280744,,True,Dark Store Replenishment,True
+897,Shelby Rice,Shelter,New Loriberg,+1-213-470-2112x7474,12134702112,7474,True,Dark Store Replenishment,False
+898,Emily Ramos,Shelter,East Michaelview,033-795-7197x362,0337957197,362,True,Dark Store Replenishment,True
+899,Rachel Pena,NGO,Grossport,(523)668-5935x836,5236685935,836,True,Institutional Bulk Buyer,False
+900,Hannah Reynolds,Charity,East Kevinberg,731-040-5330x77836,7310405330,77836,True,Community Bulk Buyer,False
+901,Donald Caldwell,Shelter,Dawsonberg,001-191-071-2217x6177,0011910712217,6177,True,Dark Store Replenishment,False
+902,Michelle Riley,NGO,New Juliaton,001-012-497-9466x8873,0010124979466,8873,True,Institutional Bulk Buyer,False
+903,Cindy Robinson DDS,Shelter,Franklinview,4186239588,4186239588,,True,Dark Store Replenishment,False
+904,Amanda Kline,Shelter,East Travis,001-265-376-3204x275,0012653763204,275,True,Dark Store Replenishment,False
+905,Ann Odonnell,Charity,East Michael,(926)345-7660x29567,9263457660,29567,True,Community Bulk Buyer,False
+906,Christopher Gonzalez,Shelter,Payneland,+1-510-241-2999x765,15102412999,765,True,Dark Store Replenishment,False
+907,Jamie Jenkins,NGO,New Melanie,001-676-903-9528x783,0016769039528,783,True,Institutional Bulk Buyer,True
+908,Abigail Crawford,NGO,Lake Shawn,(010)152-8668,0101528668,,True,Institutional Bulk Buyer,False
+909,Matthew Cordova,NGO,Rubioborough,001-905-589-8944x09730,0019055898944,09730,True,Institutional Bulk Buyer,False
+910,Tina Donaldson,Shelter,Lake Brandibury,736-446-4714,7364464714,,True,Dark Store Replenishment,True
+911,Devon Martinez,Individual,Jessicaland,(861)258-2469x860,8612582469,860,True,Retail Consumer,True
+912,Katelyn Proctor,Charity,Williamsborough,001-949-271-7461x8101,0019492717461,8101,True,Community Bulk Buyer,False
+913,Jeffrey Jones,NGO,Kennethmouth,2972292136,2972292136,,True,Institutional Bulk Buyer,True
+914,Jeffrey Walker,Individual,Woodardview,0284721603,0284721603,,True,Retail Consumer,True
+915,Deborah Garza,Shelter,South Alanville,695-589-2656,6955892656,,True,Dark Store Replenishment,True
+916,Lindsey Mathis,Shelter,Ianland,816.558.5061,8165585061,,True,Dark Store Replenishment,False
+917,Michael Townsend,Shelter,East Kevin,034.803.8502x33851,0348038502,33851,True,Dark Store Replenishment,False
+918,Katrina Cruz,Charity,Jenkinsfurt,709-191-5616x88772,7091915616,88772,True,Community Bulk Buyer,False
+919,Sarah Brown,Shelter,North Christina,001-119-880-7367x9899,0011198807367,9899,True,Dark Store Replenishment,True
+920,Gregory Rodriguez,Charity,West Davidview,671.667.1616,6716671616,,True,Community Bulk Buyer,False
+921,Kelly Walls,Individual,Lake Victoriaton,857-517-5280,8575175280,,True,Retail Consumer,False
+922,Savannah Holland,Individual,Kelleystad,4876887575,4876887575,,True,Retail Consumer,True
+923,Victor Diaz,Shelter,Darinview,561.923.0470x922,5619230470,922,True,Dark Store Replenishment,False
+924,Sarah Roberts,Shelter,North Janetland,001-513-459-3188x9757,0015134593188,9757,True,Dark Store Replenishment,True
+925,Cassidy Davis,Individual,West Donaldmouth,001-815-359-4471,0018153594471,,True,Retail Consumer,True
+926,Kimberly Ware,Individual,East Sheriton,001-078-266-0266,0010782660266,,True,Retail Consumer,False
+927,Mary Escobar,Individual,Gloriaview,(663)863-6846x9153,6638636846,9153,True,Retail Consumer,False
+928,Barbara Richards,Charity,Carlostown,524-811-9365x51761,5248119365,51761,True,Community Bulk Buyer,True
+929,Donna Terry,Charity,Mathistown,(104)858-7570,1048587570,,True,Community Bulk Buyer,False
+930,Joseph Smith,Shelter,Dunnbury,909.913.1799,9099131799,,True,Dark Store Replenishment,True
+931,Rhonda Lewis,Individual,South Michael,001-068-151-1254x26821,0010681511254,26821,True,Retail Consumer,True
+932,Justin Stevens,Charity,South Mary,001-756-051-1371x9827,0017560511371,9827,True,Community Bulk Buyer,True
+933,Jodi Lee,NGO,West Paulfort,3517962649,3517962649,,True,Institutional Bulk Buyer,False
+934,Dr. Wendy Terrell,Charity,Erikashire,566-236-8791,5662368791,,True,Community Bulk Buyer,False
+935,John Harris,NGO,Riverafort,+1-827-545-0294x5697,18275450294,5697,True,Institutional Bulk Buyer,False
+936,Jacob Horton,NGO,Port Douglasland,+1-286-744-5283x04031,12867445283,04031,True,Institutional Bulk Buyer,False
+937,Mark Ward,NGO,Port Jonathanton,0384311430,0384311430,,True,Institutional Bulk Buyer,False
+938,Matthew Thornton,NGO,Hayesfort,1084069823,1084069823,,True,Institutional Bulk Buyer,False
+939,Chad Vaughn,Charity,Lake Brandonborough,(565)199-2977x36531,5651992977,36531,True,Community Bulk Buyer,False
+940,Lynn Lucas,Charity,Elizabethberg,689-129-0146,6891290146,,True,Community Bulk Buyer,True
+941,Jessica Boyd,NGO,South Heather,001-758-410-5626x844,0017584105626,844,True,Institutional Bulk Buyer,True
+942,Earl Hess,Charity,Rodneyborough,(009)175-1556,0091751556,,True,Community Bulk Buyer,True
+943,Rebecca Lucas,Charity,New Jessicabury,721.446.3873x3399,7214463873,3399,True,Community Bulk Buyer,False
+944,Sharon Wood,Charity,New Melindashire,5282176863,5282176863,,True,Community Bulk Buyer,False
+945,Alex Leon,Individual,Caitlynhaven,(667)114-0630x55873,6671140630,55873,True,Retail Consumer,False
+946,Taylor Mann,Charity,North Lawrence,001-766-748-2534x468,0017667482534,468,True,Community Bulk Buyer,False
+947,Debra Webster,Charity,East Debramouth,(930)291-9053x13757,9302919053,13757,True,Community Bulk Buyer,False
+948,Thomas Castaneda,NGO,West Ashleymouth,182.504.4729x4296,1825044729,4296,True,Institutional Bulk Buyer,True
+949,Allison Pennington,Individual,North Lydiaberg,+1-586-713-6798,15867136798,,True,Retail Consumer,False
+950,Caitlin Bennett,NGO,Delacruzborough,(351)050-3132x9588,3510503132,9588,True,Institutional Bulk Buyer,False
+951,Brittany Mcclain,Individual,Robertville,(811)036-2093x7533,8110362093,7533,True,Retail Consumer,True
+952,Sarah Morgan,Charity,Gilbertfurt,+1-630-809-8000,16308098000,,True,Community Bulk Buyer,True
+953,Tina Anderson,Charity,Port Jonathanhaven,102-168-5649,1021685649,,True,Community Bulk Buyer,True
+954,Mark Russell,NGO,Nathanstad,(381)175-3680,3811753680,,True,Institutional Bulk Buyer,True
+955,Christopher Wong,Charity,Jacquelineshire,(745)135-7397,7451357397,,True,Community Bulk Buyer,True
+956,Jacqueline Fernandez,Charity,Kennethside,+1-573-412-8522x8213,15734128522,8213,True,Community Bulk Buyer,True
+957,Angela Hall,Charity,Greenville,2576243615,2576243615,,True,Community Bulk Buyer,False
+958,Scott Brown,Individual,Oneillland,001-879-448-7571x7987,0018794487571,7987,True,Retail Consumer,True
+959,Samantha Gomez,Charity,Suzanneton,001-955-495-8534x09912,0019554958534,09912,True,Community Bulk Buyer,False
+960,Jason Hughes,Shelter,Myerstown,851-627-0395x00955,8516270395,00955,True,Dark Store Replenishment,False
+961,Tyler Gray,NGO,West Dustinberg,(374)850-8848,3748508848,,True,Institutional Bulk Buyer,True
+962,Donald Anderson,Shelter,North Stephanieborough,+1-224-951-1888x539,12249511888,539,True,Dark Store Replenishment,False
+963,Victor Ward,NGO,Johnhaven,628-048-2026x3385,6280482026,3385,True,Institutional Bulk Buyer,False
+964,Donald Moore,Individual,Davisfort,001-742-164-8768x9906,0017421648768,9906,True,Retail Consumer,False
+965,Ashley Silva,NGO,Port Thomas,(553)048-3123x8350,5530483123,8350,True,Institutional Bulk Buyer,False
+966,Sheila Lang,NGO,Lake Larryborough,001-585-286-2289,0015852862289,,True,Institutional Bulk Buyer,True
+967,Samantha Sherman,Individual,Port Cindyberg,(659)277-6748x37772,6592776748,37772,True,Retail Consumer,False
+968,Mr. Joseph Herring,Individual,Mariefurt,839.044.2094,8390442094,,True,Retail Consumer,False
+969,Leon Foster,NGO,Bennettton,198-936-9076,1989369076,,True,Institutional Bulk Buyer,True
+970,Brandon Rice,Shelter,South Benjamin,+1-563-122-2255,15631222255,,True,Dark Store Replenishment,False
+971,Teresa Estrada,Individual,Mayburgh,320-778-4104,3207784104,,True,Retail Consumer,True
+972,Patricia Joseph,Individual,Lauraport,611-927-6696x43169,6119276696,43169,True,Retail Consumer,False
+973,Brian Johnson,NGO,Patrickfort,001-751-479-5501x9929,0017514795501,9929,True,Institutional Bulk Buyer,False
+974,Mark Miller,NGO,North Joshua,011.361.1154x694,0113611154,694,True,Institutional Bulk Buyer,False
+975,Danielle Bullock,Individual,Amandafurt,(888)253-9476x2056,8882539476,2056,True,Retail Consumer,False
+976,Tammy Patrick,Individual,Clarkton,001-671-552-9014x817,0016715529014,817,True,Retail Consumer,True
+977,Pamela Scott,Charity,South Paul,310-642-0442,3106420442,,True,Community Bulk Buyer,False
+978,Adam Evans,Individual,Lake Sonya,484-398-0067x44415,4843980067,44415,True,Retail Consumer,True
+979,Rebecca Wright,Charity,Teresastad,+1-707-387-4410x419,17073874410,419,True,Community Bulk Buyer,True
+980,Elizabeth Fisher,Shelter,Carrborough,(298)908-3776x9550,2989083776,9550,True,Dark Store Replenishment,True
+981,Dawn Jennings,Shelter,Port Cody,085-759-6512x5392,0857596512,5392,True,Dark Store Replenishment,True
+982,Thomas Villanueva,NGO,Gutierrezmouth,001-338-603-9644,0013386039644,,True,Institutional Bulk Buyer,False
+983,Joanna Black,NGO,North Jacobhaven,781.950.5825,7819505825,,True,Institutional Bulk Buyer,False
+984,Steve Kirby,Charity,Travishaven,815.195.8711x59256,8151958711,59256,True,Community Bulk Buyer,False
+985,Thomas Sanchez,NGO,Rodneyfurt,231.592.1072x512,2315921072,512,True,Institutional Bulk Buyer,False
+986,Rita Kane,Shelter,South Jamie,+1-347-306-2056,13473062056,,True,Dark Store Replenishment,True
+987,Becky Smith,Shelter,East Renee,7907087489,7907087489,,True,Dark Store Replenishment,True
+988,Kristi Rodriguez,Charity,Nielsenberg,349.864.5409x08379,3498645409,08379,True,Community Bulk Buyer,False
+989,Timothy Bradshaw,Individual,North Laura,451-260-5312,4512605312,,True,Retail Consumer,True
+990,Patricia Hardy,Shelter,Thomasport,076.687.3532x03467,0766873532,03467,True,Dark Store Replenishment,False
+991,Lindsey Wagner,Shelter,Jessicaburgh,(401)052-7584,4010527584,,True,Dark Store Replenishment,True
+992,James Curry,Individual,Port Johnside,(223)043-8999x392,2230438999,392,True,Retail Consumer,True
+993,Alexis Hayes,Shelter,Matthewmouth,543-812-0534x6473,5438120534,6473,True,Dark Store Replenishment,False
+994,Angelica Simmons,NGO,Port Kellifort,(902)942-8232,9029428232,,True,Institutional Bulk Buyer,False
+995,Brittany Taylor,Individual,Andrewsport,296-568-7106x4981,2965687106,4981,True,Retail Consumer,False
+996,Matthew Curtis,Shelter,Lanechester,127-889-4442x1289,1278894442,1289,True,Dark Store Replenishment,False
+997,Amanda Cain,NGO,New Steven,+1-001-491-5601x5316,10014915601,5316,True,Institutional Bulk Buyer,False
+998,Theodore Briggs,Individual,South Sandra,930-609-9442x5031,9306099442,5031,True,Retail Consumer,True
+999,Cheyenne Ramsey,NGO,Lake Jeffery,001-326-320-4816x15300,0013263204816,15300,True,Institutional Bulk Buyer,False
+1000,April Miller,Shelter,Shelbychester,894-873-2652x23999,8948732652,23999,True,Dark Store Replenishment,False

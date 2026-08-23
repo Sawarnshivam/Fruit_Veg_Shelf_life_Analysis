@@ -1,0 +1,92 @@
+// ===========================================================================
+// FreshIQ | Calculated columns and tables
+// ---------------------------------------------------------------------------
+// A note on the choice between these and Power Query:
+//
+// Anything that CAN be computed upstream SHOULD be. Columns created in M (or
+// better, in the Python pipeline) compress in VertiPaq and cost nothing at
+// query time. A DAX calculated column is evaluated at refresh and stored
+// uncompressed, so it is reserved for the cases that genuinely need the model
+// to exist first - relationships, or a value that depends on another table.
+//
+// Most of FreshIQ's derived fields are therefore computed in Python, not here.
+// What remains is the short list below.
+// ===========================================================================
+
+
+// ---------------------------------------------------------------------------
+// Calculated tables
+// ---------------------------------------------------------------------------
+
+// Disconnected table driving the page navigator. Deliberately has no
+// relationships - it feeds bookmark buttons, not filters.
+Page Navigation =
+DATATABLE(
+    "Page_Order", INTEGER,
+    "Page_Name", STRING,
+    "Icon", STRING,
+    {
+        {1, "Executive",        "▣"},
+        {2, "Inventory Health", "▦"},
+        {3, "Shelf Life",       "◷"},
+        {4, "Demand",           "◈"},
+        {5, "Suppliers",        "◉"},
+        {6, "Waste",            "◭"},
+        {7, "Category",         "◫"},
+        {8, "Operations",       "◎"}
+    }
+)
+
+// Field parameter, so one chart can switch measures instead of five charts
+// stacking on top of each other behind bookmarks.
+// Create via Modeling > New parameter > Fields.
+Metric Selector = {
+    ("Estimated Revenue", NAMEOF('_Measures'[Est. Revenue]), 0),
+    ("Estimated Waste Cost", NAMEOF('_Measures'[Est. Waste Cost]), 1),
+    ("Units Sold", NAMEOF('_Measures'[Units Sold]), 2),
+    ("Fill Rate %", NAMEOF('_Measures'[Fill Rate %]), 3),
+    ("Sell Through %", NAMEOF('_Measures'[Sell Through %]), 4)
+}
+
+
+// ---------------------------------------------------------------------------
+// Calculated columns
+// ---------------------------------------------------------------------------
+
+// On fact_Inventory. Needs the model because it reads from dim_Product across
+// a relationship, which is exactly the case DAX columns are for.
+fact_Inventory[Days_Of_Life_Used] =
+VAR ShelfLife = RELATED(dim_Product[Shelf_Life_Days])
+RETURN DIVIDE(fact_Inventory[Inventory_Age_Days], ShelfLife, 0) * 100
+
+// Value banding for a histogram axis. Kept in DAX rather than M only because
+// the band edges are a reporting choice that a report author may want to tune.
+fact_Inventory[Value_Band] =
+VAR BatchValue = fact_Inventory[Estimated_Revenue]
+RETURN
+SWITCH(
+    TRUE(),
+    BatchValue = 0, "No revenue",
+    BatchValue < 500, "Under ₹500",
+    BatchValue < 2000, "₹500 - ₹2k",
+    BatchValue < 5000, "₹2k - ₹5k",
+    "Over ₹5k"
+)
+
+// On dim_Supplier. Sorts the tier axis by severity rather than alphabetically,
+// which would otherwise put "Exit candidate" first and read as best-to-worst.
+dim_Supplier[Tier_Sort_Order] =
+SWITCH(
+    dim_Supplier[Supplier_Tier],
+    "Strategic partner", 1,
+    "Reliable", 2,
+    "Needs coaching", 3,
+    "Exit candidate", 4,
+    5
+)
+
+// On dim_Date. Relative day index, useful for aligning series when more
+// history eventually arrives.
+dim_Date[Day_Index] =
+VAR FirstDay = CALCULATE(MIN(dim_Date[Date]), ALL(dim_Date))
+RETURN DATEDIFF(FirstDay, dim_Date[Date], DAY) + 1
